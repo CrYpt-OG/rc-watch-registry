@@ -832,6 +832,32 @@
    "status": "current",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "address": "0x88D25C861938a91AF4ad57aD964a8fCc6c6351d3",
+   "network": "robinhood-mainnet",
+   "owner": "KuCoin",
+   "kind": "cex",
+   "name": "KuCoin: Verified Wallets",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "read_at": "2026-12-09T21:0xZ",
+   "status": "current",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Robinhood\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "address": "0xD0A1F16bf2010985D861671293420D61F1d9130a",
+   "network": "robinhood-mainnet",
+   "owner": "KuCoin",
+   "kind": "cex",
+   "name": "KuCoin: Verified Wallets",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "read_at": "2026-12-09T21:0xZ",
+   "status": "current",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Robinhood\" in the report. The report does not say hot, cold or deposit"
   }
  ]
 }

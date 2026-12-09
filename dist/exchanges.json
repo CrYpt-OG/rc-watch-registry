@@ -7,6 +7,28 @@
  "entries": [
   {
    "network": "arb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x00F3e09Abe73AeC2D6AD7B8820049B60eBc73f94",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Arbitrum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x03E6FA590CAdcf15A38e86158E9b3D06FF3399Ba",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Arbitrum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -26,6 +48,17 @@
    "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ARB, CHIP, USDC"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x17A30350771d02409046A683b18Fe1C13cCFC4A8",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Arbitrum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "arb-mainnet",
@@ -73,6 +106,17 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0x240Ed9Fe4F9BAc21ce4fD9233ba077Ab3FBf2Cd1",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: USDC-ARBITRUM"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -103,6 +147,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2677C4c8757dA1857CC7cc4071E0E0Dd32ccb975",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Arbitrum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2933782B5A8d72f2754103D1489614F29bfA4625",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Arbitrum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "arb-mainnet",
@@ -491,6 +557,17 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xb8e6D31e7B212b2b7250EE9c26C56cEBBFBe6B23",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Arbitrum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves (Ceffu custody)",
    "kind": "cex",
@@ -590,6 +667,17 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xD6216fC19DB775Df9774a6E33526131dA7D19a2c",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Arbitrum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -678,6 +766,17 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xF3F094484eC6901FfC9681bCb808B96bAFd0b8a8",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Arbitrum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -733,6 +832,17 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x17A30350771d02409046A683b18Fe1C13cCFC4A8",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Avalanche C-Chain\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -752,6 +862,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0x25ce2c2c2E51D7009907Cf24057935d2BFE31388",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: USDT-AVA_C"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2677C4c8757dA1857CC7cc4071E0E0Dd32ccb975",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Avalanche C-Chain\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2933782B5A8d72f2754103D1489614F29bfA4625",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Avalanche C-Chain\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "avax-mainnet",
@@ -843,6 +986,17 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x4E75e27e5Aa74F0c7A9D4897dC10EF651f3A3995",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Avalanche C-Chain\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -851,6 +1005,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x58a1C909C5Ec6cbF9c1df9aB3e9E2301Ff707b6b",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Avalanche C-Chain\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "avax-mainnet",
@@ -1096,6 +1261,17 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xb8e6D31e7B212b2b7250EE9c26C56cEBBFBe6B23",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Avalanche C-Chain\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Backpack",
    "name": "Backpack: Wallets",
    "kind": "cex",
@@ -1181,6 +1357,17 @@
    "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xD6216fC19DB775Df9774a6E33526131dA7D19a2c",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Avalanche C-Chain\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "avax-mainnet",
@@ -1283,6 +1470,17 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x17A30350771d02409046A683b18Fe1C13cCFC4A8",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -1305,6 +1503,17 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x18b0F4547A89fe4C5FE84F258BeA3601FA281e9f",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -1324,6 +1533,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2677C4c8757dA1857CC7cc4071E0E0Dd32ccb975",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x26c8E06590f73c2571d68a41ebCcEc38e12ddd9f",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2933782B5A8d72f2754103D1489614F29bfA4625",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "base-mainnet",
@@ -1426,6 +1668,17 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x69be413D648ae00f0Fbd9856F1355E22B36Ee5e0",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves (Ceffu custody)",
    "kind": "cex",
@@ -1470,6 +1723,17 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0x979F7b3c19118ea975f9c16bB73d05d599B299b4",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: USDC-BASE"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -1492,6 +1756,17 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0xaF64f47F6b27C8D69AE2950c71bb4899387e0139",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: USDC-BASE"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -1500,6 +1775,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xb8e6D31e7B212b2b7250EE9c26C56cEBBFBe6B23",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "base-mainnet",
@@ -1580,6 +1866,17 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xd2cB829848f8857A589B03fa8B567c5ff0742E18",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves (Ceffu custody)",
    "kind": "cex",
@@ -1588,6 +1885,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15. thirdPartyCustodianName: Ceffu"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xD6216fC19DB775Df9774a6E33526131dA7D19a2c",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Base\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "base-mainnet",
@@ -1701,6 +2009,28 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x175ce6204bFDA2A509C7e9c786B74407F569c9cC",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x17A30350771d02409046A683b18Fe1C13cCFC4A8",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -1778,6 +2108,17 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2677C4c8757dA1857CC7cc4071E0E0Dd32ccb975",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -1800,6 +2141,17 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2933782B5A8d72f2754103D1489614F29bfA4625",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -1808,6 +2160,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2d964eE844c35a72c6a9d498D54C8a9910cF6914",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "bnb-mainnet",
@@ -1841,6 +2204,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x3aD7D43702Bc2177cc9EC655b6ee724136891EF4",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "bnb-mainnet",
@@ -1910,6 +2284,17 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x46d85c2e20c4EaA7f60c5E64f8134091CB1B9679",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -1965,6 +2350,17 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x53f78A071d04224B8e254E243fFfc6D9f2f3Fa23",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2009,6 +2405,17 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x635308e731A878741bfeC299e67f5fD28c7553D9",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2020,6 +2427,28 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x69be413D648ae00f0Fbd9856F1355E22B36Ee5e0",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0x6a4a107286bA9B1503bF016dBd2d2a116F583bE5",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: USDT-BSC"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2028,6 +2457,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x6D6CC65E2060D0A280FCd47b6c22Ec5636797FEc",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "bnb-mainnet",
@@ -2160,6 +2600,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x8dac80CE96F69F9762Bc450faa4d7FBd5891Ae18",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "bnb-mainnet",
@@ -2306,6 +2757,28 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0xb81bE888587704aA77c581E01299abE3667A7897",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: USDT-BSC"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xb8e6D31e7B212b2b7250EE9c26C56cEBBFBe6B23",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2372,6 +2845,17 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xCdED3bb9d2dc98F6e4E772095b48051AcFb84df9",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Bitstamp",
    "name": "Bitstamp: Wallet Transparency",
    "kind": "cex",
@@ -2402,6 +2886,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15. thirdPartyCustodianName: Ceffu"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xD6216fC19DB775Df9774a6E33526131dA7D19a2c",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "bnb-mainnet",
@@ -2490,6 +2985,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xf8Ba3EC49212Ca45325A2335a8Ab1279770dF6c0",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"BSC\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "bnb-mainnet",
@@ -2746,6 +3252,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x061F7937B7b2bc7596539959804F86538b6368dC",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -2754,6 +3271,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x0669bcDC8ede4A973eD9B3480Aff984DE15d2d65",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -2845,6 +3373,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0x0AFB636c74Df66B72B4cBF14F0Ec9F79d42e90C4",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x0C32131B67a9306a42E5B66F869bc213D40e43f0",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -2853,6 +3403,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0x0cBfA0f27f43222eE92245d93742E5cAf3741Efb",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: ETH, USDC-ERC20, CET-ERC20"
   },
   {
    "network": "eth-mainnet",
@@ -2955,6 +3516,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x1692E170361cEFD1eb7240ec13D048Fd9aF6d667",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0x16c373A363E0e75D423319b736bbB794eb54eAb6",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -2963,6 +3546,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH, LINK, UNI, USDT-ERC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x175ce6204bFDA2A509C7e9c786B74407F569c9cC",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -3007,6 +3601,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "0x18709E89BD403F470088aBDAcEbE86CC60dda12e",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: ERC20-USDD. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x189b24f3EB15dc71b4Fc57C5914e7e9B3246E449",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -3073,6 +3689,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH, USDT-ERC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x1B14376ee2d46aE5c27A43D902d96D4F3F264B83",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -3219,6 +3846,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2677C4c8757dA1857CC7cc4071E0E0Dd32ccb975",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3263,6 +3901,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2933782B5A8d72f2754103D1489614F29bfA4625",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 41",
    "kind": "cex",
@@ -3304,6 +3953,17 @@
    "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0x2c3Ad9dC8b0205Dc5B8b095ebDAca7767B04aE97",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
   },
   {
    "network": "eth-mainnet",
@@ -3494,6 +4154,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x37E4D1cD3FE31EdF473EbCF3b6A75f419C8839D1",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3524,6 +4195,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15. thirdPartyCustodianName: Ceffu"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x3B6D76719a4EA8c53A7A26b50175B8dE23C8e956",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -3670,6 +4352,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x41e29c02713929F800419AbE5770fAa8A5b4dADC",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -3711,6 +4404,39 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: USDC. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x446B86A33E2a438f569B15855189e3dA28d027ba",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x44f1B02d78ed39962600Df6440cF8eEd3E02A96b",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x45300136662dD4e58fc0DF61E6290DFfD992B785",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -4000,6 +4726,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0x50eF5ed097913C223827636890Cfb9Ed492f5955",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: ETH, USDT-ERC20"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -4008,6 +4745,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH, USDC. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet",
+   "kind": "cex-cold",
+   "address": "0x548054687ef6C56C6D82e8269e5FD93d8B88FCB2",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section. Rows: ETH, USDT-ERC20, CET-ERC20. Also the withdrawal_address of all 24 validators in the file's \"ETH Staking\" section"
   },
   {
    "network": "eth-mainnet",
@@ -4099,6 +4847,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x58edF78281334335EfFa23101bBe3371b6a36A51",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Bitstamp",
    "name": "Bitstamp: Wallet Transparency",
    "kind": "cex",
@@ -4107,6 +4866,17 @@
    "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, APE, AXS, BAT, CHZ, COMP, CRV, ETH, FET, GRT, IMX, LINK, MANA, ONDO, PEPE, SAND, SHIB, SNX, TRAC, UNI, USDC, USDT, WECAN, ZRX"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0x5980F6358774489C77611ce2A7c029aA91ea209c",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
   },
   {
    "network": "eth-mainnet",
@@ -4129,6 +4899,17 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance: Cold Wallet 28\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x5B234AAab0F61d346A3eF8FACA474c1C19F80c1f",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -4253,6 +5034,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0x61446a584643c04e0eE59b318061391F94c86E8d",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -4286,6 +5078,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x651f1d419C548125D7E5456FB61F3dF47c29600D",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -4305,6 +5108,28 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH, USDT-ERC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "0x663d98059D1c77E4D185f28b36e94f11120e5826",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"King will be back!\". Coins listed: ETH. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "0x6663613FbD927cE78abBF7F5Ca7e2c3FE0d96d18",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Not signed in the file (message \"-\"). Coins listed: stETH. The file does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -4396,6 +5221,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x69be413D648ae00f0Fbd9856F1355E22B36Ee5e0",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Backpack",
    "name": "Backpack: Wallets",
    "kind": "cex",
@@ -4462,6 +5298,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x6D6CC65E2060D0A280FCd47b6c22Ec5636797FEc",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -4525,6 +5372,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x7491f26A0FCb459111b3a1db2fbFC4035D096933",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -4613,6 +5471,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x7b915c27a0Ed48E2Ce726Ee40F20B2bF8a88a1b3",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -4770,6 +5639,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0x803C499a17F043CF55713641AaCf5731261EA58E",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -4811,6 +5691,17 @@
    "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x83C41363cBee0081dab75cB841FA24f3dB46627e",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -4946,6 +5837,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x8dac80CE96F69F9762Bc450faa4d7FBd5891Ae18",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -4965,6 +5867,17 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 13\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0x901c06088f7A8ACB75F8076a06c89F40660EC4f6",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
   },
   {
    "network": "eth-mainnet",
@@ -5100,6 +6013,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "0x9Be5b8A7314552FA47FeB1355CD5b4ADC7Bb7516",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"King will be back!\". Coins listed: USDC-ERC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -5188,6 +6112,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x9f4Cf329f4cF376B7ADED854D6054859dd102a2A",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Bitstamp",
    "name": "Bitstamp: Wallet Transparency",
    "kind": "cex",
@@ -5218,6 +6153,17 @@
    "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xa152F8bb749c55E9943A3a0A3111D18ee2B3f94E",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -5375,6 +6321,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xAA10db8804D076601999c7cD769e02E44a99d5B2",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xaA99fC695eb1bbFb359FbAD718C7C6dAFc03a839",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Bitstamp",
    "name": "Bitstamp: Wallet Transparency",
    "kind": "cex",
@@ -5507,6 +6475,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xB514C67824443868D3A70352398f524eF6aF6207",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Bitstamp",
    "name": "Bitstamp: Wallet Transparency",
    "kind": "cex",
@@ -5548,6 +6527,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0xb7D84Ff7125553143ff7641dc6eb5C71c1395893",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xb8e6D31e7B212b2b7250EE9c26C56cEBBFBe6B23",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0xb9391e439f7F64622732F04bB82C8fA5017264e6",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -5617,6 +6629,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xBeE64116bd2b1b6373273D01664fbC5532dad06D",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -5636,6 +6659,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH, USDC, USDT-ERC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0xBfBE5Ae8BDBD0c4E349B717da501e8a159BCFdC9",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -5746,6 +6780,17 @@
    "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0xC5D3D8Fbad6480F1234E7511A735f5718f2231Bd",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -5878,6 +6923,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xcE0d2213A0eAFF4176D90B39879b7B4F870fA428",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0xcE1Fac81236f14470ccd468d5739EE3A6C5769E1",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: ETH, USDT-ERC20"
   },
   {
    "network": "eth-mainnet",
@@ -6090,6 +7157,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xD6216fC19DB775Df9774a6E33526131dA7D19a2c",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -6134,6 +7212,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xd91eFec7E42f80156d1D9f660a69847188950747",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -6153,6 +7242,17 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 35\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "0xdAA4393013F359fD63a133A3b893D311Aba4e471",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Not signed in the file (message \"-\"). Coins listed: USDS-ERC20. The file does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -6197,6 +7297,28 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH, USDT-ERC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "0xDd0A5FF8670abef3BA9dFF9a46f1489dCdC6D999",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: ETH (owner_address), USDT-ERC20 (owner_address), CET-ERC20 (owner_address)"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xdD276dc5223d0120F9BF1776F38957CC8DA23Cb0",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "eth-mainnet",
@@ -6376,6 +7498,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xE8C15AAd9D4CD3f59c9DfA18828B91a8B2C49596",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -6552,6 +7685,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xf16E9B0D03470827A95CDfd0Cb8a8A3b46969B91",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -6684,6 +7828,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xf97DeB1C0BB4536ff16617D29E5F4B340fE231Df",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Ethereum\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -6813,6 +7968,39 @@
    "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
    "logo_key": "backpack",
    "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x245654d7Db653FF134EA032f671eF2730333F42c",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Optimism\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2677C4c8757dA1857CC7cc4071E0E0Dd32ccb975",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Optimism\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2933782B5A8d72f2754103D1489614F29bfA4625",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Optimism\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "opt-mainnet",
@@ -7069,6 +8257,17 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xa3f45e619cE3AAe2Fa5f8244439a66B203b78bCc",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Optimism\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -7099,6 +8298,28 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: USDT-OPTIMISM. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xb8e6D31e7B212b2b7250EE9c26C56cEBBFBe6B23",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Optimism\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xC1274c580C5653cDF8246695c2E0112492a99D6F",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Optimism\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "opt-mainnet",
@@ -7146,6 +8367,17 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xD6216fC19DB775Df9774a6E33526131dA7D19a2c",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Optimism\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -7165,6 +8397,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xEBb8EA128BbdFf9a1780A4902A9380022371d466",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Optimism\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "opt-mainnet",
@@ -7245,6 +8488,17 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x17A30350771d02409046A683b18Fe1C13cCFC4A8",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Polygon\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -7275,6 +8529,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x2933782B5A8d72f2754103D1489614F29bfA4625",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Polygon\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "polygon-mainnet",
@@ -7487,6 +8752,17 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x9AC5637d295FEA4f51E086C329d791cC157B1C84",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Polygon\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -7495,6 +8771,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "0xA6380bFda5986782A15E3E285a1743AeE8523f97",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: USDC-MATIC"
   },
   {
    "network": "polygon-mainnet",
@@ -7542,6 +8829,17 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xb8e6D31e7B212b2b7250EE9c26C56cEBBFBe6B23",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Polygon\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -7583,6 +8881,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15. thirdPartyCustodianName: Ceffu"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xD6216fC19DB775Df9774a6E33526131dA7D19a2c",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Polygon\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xe58c8d45477d894bB9A1501Bb0d0A32Af8419Eda",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Polygon\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "polygon-mainnet",
@@ -7651,6 +8971,17 @@
    "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
+   "network": "polygon-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xfe5bf6a8BEb26D9cFbce4c5ad3feC8EA844b5bc9",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Polygon\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
    "network": "robinhood-mainnet",
    "owner": "Bitstamp",
    "name": "Bitstamp: Wallet Transparency",
@@ -7696,6 +9027,17 @@
   },
   {
    "network": "robinhood-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0x88D25C861938a91AF4ad57aD964a8fCc6c6351d3",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Robinhood\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "robinhood-mainnet",
    "owner": "Backpack",
    "name": "Backpack: Wallets",
    "kind": "cex",
@@ -7726,6 +9068,17 @@
    "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAOI, AAPL, ABCL, ADBE, AEHR, AEIS, ALAB, AMAT, AMBA, AMC, AMD, AMKR, AMZN, ANET, ANT, APLD, APP, ASML, ASTS, AUR, AVAV, AVGO, AXON, AXTI, BA, BABA, BB, BE, BMNR, BULL, CBRS, CCL, CEG, CELH, CIEN, CLOV, CLS, CLSK, COHR, COIN, COST, CRCL, CRDO, CRM, CRWD, CRWV, CSCO, CTSH, CVNA, DDOG, DELL, DIS, DJT, DOCN, ELF, ETH, EWT, EWY, F, FICO, FIG, FISV, FIX, FLNC, FLY, FTNT, FUTU, GDX, GE, GEV, GLD, GLW, GLXY, GME, GOOGL, HII, HIMS, HPE, HWM, IBM, IBRX, INDA, INFQ, INOD, INTC, INTU, IONQ, IREN, JBL, JNJ, JOBY, JPM, KLAC, KSS, KTOS, LHX, LITE, LLY, LMT, LRCX, LULU, LUNR, MCD, MDB, META, MOD, MPWR, MRNA, MRVL, MSFT, MSTR, MTSI, MU, MXL, NAVN, NBIS, NET, NFLX, NNE, NOW, NU, NVDA, NVTS, OKLO, ON, ONTO, ORCL, OUST, P, PANW, PATH, PENG, PFE, PL, PLTR, POET, POWL, PR, PWR, PYPL, QBTS, QCOM, QQQ, QUBT, RBLX, RCAT, RDDT, RDW, RGTI, RIVN, RKLB, RUN, SCHD, SGOV, SHOP, SHY, SIMO, SKHY, SLS, SLV, SMCI, SMH, SMR, SNAP, SNDK, SNOW, SOFI, SOUN, SOXX, SPCX, SPMO, SPY, TE, TEAM, TEM, TER, TSEM, TSLA, TSM, TTD, TTEQ, TTWO, UBER, UMC, UNH, UPS, USAR, USDG, USO, V, VICR, VRT, VSAT, VST, VTI, WDAY, WDC, WEEK, WULF, WYFI, XLK, XNDU, XOM, ZM, ZS"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "0xD0A1F16bf2010985D861671293420D61F1d9130a",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Robinhood\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -7762,6 +9115,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TAuUCiH4JVNBZmDnEDZkXEUXDARdGpXTmX",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: TRX. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -7781,6 +9145,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TB5s4duG2LqfnkF1VgX4fWdvtYcmf1WELk",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"htx\". Coins listed: BTC-TRC20, HTX-TRC20, U-TRC20, TRC20-USDD. The file does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -7817,6 +9192,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TBuzWQynfzershAsPfGjo4A9sXUfZf8wsq",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: USDT-TRC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -7850,6 +9236,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TCiRCBNFrL6bFKWL94yWQi5hNMGNp1Nu27",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: jsTRX. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -7858,6 +9255,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-12-19"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TCpS15YF8x2bY8HgjEeQJgSuujAMuNKuy2",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
   },
   {
    "network": "tron-mainnet",
@@ -7916,6 +9324,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet",
+   "kind": "cex-cold",
+   "address": "TDCx6xCJQoo3ZohxnDxkB1PnDe5fDfUkcx",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section. Rows: USDT-TRC20"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -7949,6 +9368,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TDToUxX8sH4z6moQpK3ZLAN24eupu2ivA4",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: BTC-TRC20, jWBTC-TRC20, HTX-TRC20, TRC20-USDD, jUSDD-TRC20, stUSDT-TRC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -7968,6 +9398,28 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: TRX, USDT-TRC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TEWzF5ZsaWMh6sTNDPrYaPJrK8TTMGfwCC",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TF2fmSbg5HAD34KPUH7WtWCxxvgXHohzYM",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: TRX. The file does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -8015,6 +9467,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TGeCMTmmQKBrs8Vmx7YNGbPa2d3ZspDLNN",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -8023,6 +9486,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TGn1uvntAVntT1pG8o7qoKkbViiYfeg6Gj",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: TRX. The file does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -8059,6 +9533,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TGqfrS2feBuYhhAWKbE9wvhcfm39vy1e84",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -8067,6 +9552,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-09-21"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "THBF3NdL2qRJc19eDCrC5atW3Tdkcg4oMB",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"htx\". Coins listed: BTC-TRC20, HTX-TRC20, U-TRC20, TRC20-USDD. The file does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -8111,6 +9607,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: TRX. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "THZovMcKoZaV9zzFTWteQYd2f3NEvnzxAM",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: TRX. The file does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -8169,6 +9676,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TJGb9THu7KGVN6V7Rm33QMvCHuAjFrkoSi",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -8202,6 +9720,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TK1U4Hym23Jz9fP3p8oker4A8VQdoq88Ms",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -8213,6 +9742,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TK86Qm97uM848dMk8G7xNbJB7zG1uW3h1n",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Not signed in the file (message \"-\"). Coins listed: BTC-TRC20, HTX-TRC20, U-TRC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves (Ceffu custody)",
    "kind": "cex",
@@ -8221,6 +9761,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15. thirdPartyCustodianName: Ceffu"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TKpn4QSQ6Q1fKkF67Ljz2qmnskrLXGi9tP",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TL17qUCWc9ZRjYvxyihC3uteUCYBn48S3S",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TL2sgLuPTCKs17Thok4NsVi9nm7U1oVUUS",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
   },
   {
    "network": "tron-mainnet",
@@ -8378,6 +9951,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TNYEPjMiVJiggES7AYL7mtmuen2oXicbXk",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -8408,6 +9992,50 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-12-18"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TQ9HoG5FXfrfJbLUhAoZMqSzZ2sodTHiqp",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TQC3qCvufPEPwrUTribhup1eodoEv4WywG",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TQeNNo5zVarhdKm5EiJSekfNXg6H1tRN4n",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TQMebhx3htJJTjdVTzDtAHuvfJWWjGYDhP",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
   },
   {
    "network": "tron-mainnet",
@@ -8455,6 +10083,28 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TRmbkYKQ321b3YXbyzQAUynAEFGftfxnrB",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TRSXRWudzfzY4jH7AaMowdMNUXDkHisbcd",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: TRX. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "OKX",
    "name": "OKX: Proof of Reserves (Non Staking)",
    "kind": "cex",
@@ -8463,6 +10113,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: USDT-TRC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TRYL7PKCG4b4xRCM554Q5J6o8f1UjUmfnY",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -8488,6 +10149,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TSGEXDSRMtzt9swPSgzr8MKefcgEawEdmb",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -8496,6 +10168,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Hot Wallet",
+   "kind": "cex-hot",
+   "address": "TT8M2QxAtdhAvZSZppDSmMdsDSWx9zThY1",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Hot Wallet\" section. Rows: USDT-TRC20"
   },
   {
    "network": "tron-mainnet",
@@ -8521,6 +10204,28 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TTv4ytpheAqyzpnLgBx91AifprG73PuaEG",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TUFhdQLH8MLCN9fVpiJ5pHVPbED3x8ZF5V",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves (Ceffu custody)",
    "kind": "cex",
@@ -8529,6 +10234,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11. thirdPartyCustodianName: Ceffu"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "KuCoin",
+   "name": "KuCoin: Verified Wallets",
+   "kind": "cex",
+   "address": "TUpHuDkiCCmwaTZBHZvQdwWzGNm5t8J2b9",
+   "basis": "owner-published",
+   "source": "KuCoin's own Proof of Reserves page kucoin.com/proof-of-reserves, Download File: Hacken's 'Proof of Reserves Verification Report' for KuCoin (technical verification 31 Oct 2026, report 4 Nov 2026), section 'Verified Wallets', file sha256 9f04c97e1adf",
+   "logo_key": "kucoin",
+   "note": "Listed under network \"Tron\" in the report. The report does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -8609,6 +10325,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "CoinEx",
+   "name": "CoinEx: Cold Wallet owner_address",
+   "kind": "cex-cold",
+   "address": "TWcvhnrh7Efd573Nn61VTA7xeEJChbpQG5",
+   "basis": "owner-published",
+   "source": "CoinEx's own Proof of Reserve page coinex.com/en/reserve-proof, 'Download CoinEx wallet audit address': file.coinexstatic.com/CoinEx_Address_2026-9-14.xlsx (snapshot 14 Sep 2026, the newest listed), sha256 eae539bb5f11",
+   "logo_key": "coinex",
+   "note": "Listed in the file's \"Cold Wallet\" section, column owner_address (a signer of that cold wallet). Rows: USDT-TRC20 (owner_address)"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -8628,6 +10355,17 @@
    "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
    "logo_key": "okx",
    "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: TRX, USDT-TRC20. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TWN6yGR6VzYmThSy2CmkpEASyvwV4VKRDs",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"htx\". Coins listed: BTC-TRC20, HTX-TRC20, U-TRC20, TRC20-USDD. The file does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
@@ -8697,6 +10435,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TYh6mgoMNZTCsgpYHBz7gttEfrQmDMABub",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: TRX. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -8705,6 +10454,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TYYu2LkRMmd6mH2gCHAQpP8KRSu7CyoHgV",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"htx\". Coins listed: BTC-TRC20, HTX-TRC20, U-TRC20, TRC20-USDD. The file does not say hot, cold or deposit"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HTX",
+   "name": "HTX: Proof of Reserves",
+   "kind": "cex",
+   "address": "TZ1SsapyhKNWaVLca6P2qgVzkHTdk6nkXa",
+   "basis": "owner-published",
+   "source": "HTX's own Proof of Reserves file huobi_por.csv (snapshot of 1 Nov 2026, commit 0774c876e6df 'merkle_proof_20261101'), linked as 'the Proof of Reserves file' from HTX's support article htx.com/support/44924880373629; raw.githubusercontent.com/huobiapi/Tool-Node.js-VerifyAddress/main/snapshot/huobi_por.csv, sha256 d34bc67a6441",
+   "logo_key": "htx",
+   "note": "Signed in the file with the message \"huobi\". Coins listed: TRX. The file does not say hot, cold or deposit"
   },
   {
    "network": "tron-mainnet",
