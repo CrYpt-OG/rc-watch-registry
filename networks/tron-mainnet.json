@@ -366,6 +366,97 @@
    "logo_key": "sunpump",
    "hex": "0xb7bc8fc76af164029c27d4104b09f83b607e45bb",
    "note": ""
+  },
+  {
+   "address": "TLPEEE4DuxS8skpYZe6nF14Ye5Aq5QvLDk",
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "kind": "bridge",
+   "name": "Across AdminWithdrawManager",
+   "basis": "owner-published",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "read_at": "2026-12-09T15:28Z",
+   "status": "current",
+   "logo_key": "across",
+   "note": "Deployed at block 84609769."
+  },
+  {
+   "address": "TXjHNUWoWRQ42UvMvLgg9WvLCyjL8VnrD8",
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "kind": "bridge",
+   "name": "Across CounterfactualDeposit",
+   "basis": "owner-published",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "read_at": "2026-12-09T15:28Z",
+   "status": "current",
+   "logo_key": "across",
+   "note": "Deployed at block 84489121."
+  },
+  {
+   "address": "TUoGXCRHSeAVTVBkdqHMbtNpxj19yXGUuB",
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "kind": "bridge",
+   "name": "Across CounterfactualDepositFactoryTron",
+   "basis": "owner-published",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "read_at": "2026-12-09T15:28Z",
+   "status": "current",
+   "logo_key": "across",
+   "note": "Deployed at block 84491372."
+  },
+  {
+   "address": "TGKe2aRJ4CJ3orUKFTSpDuCEePPSKgZ9U3",
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "kind": "bridge",
+   "name": "Across CounterfactualDepositSpokePoolTr",
+   "basis": "owner-published",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "read_at": "2026-12-09T15:28Z",
+   "status": "current",
+   "logo_key": "across",
+   "note": "Deployed at block 84609737."
+  },
+  {
+   "address": "TTbCVPfUZmPhrB9sYC8GKgGBQQEdZovkmS",
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "kind": "bridge",
+   "name": "Across SpokePool",
+   "basis": "owner-published",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "read_at": "2026-12-09T15:28Z",
+   "status": "current",
+   "logo_key": "across",
+   "note": "Deployed at block 82680434."
+  },
+  {
+   "address": "TAk5pzSAt5fezv65V5V3Xdp4LfmDXMx7Vr",
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "kind": "bridge",
+   "name": "Across SpokePoolPeriphery",
+   "basis": "owner-published",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "read_at": "2026-12-09T15:28Z",
+   "status": "current",
+   "logo_key": "across",
+   "note": "Deployed at block 88065228."
+  },
+  {
+   "address": "TQF7owwqj9TvJioDoJpGnjir9hrNZCfMDZ",
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "kind": "bridge",
+   "name": "Across TronMulticallHandler",
+   "basis": "owner-published",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "read_at": "2026-12-09T15:28Z",
+   "status": "current",
+   "logo_key": "across",
+   "note": "Deployed at block 83478629."
   }
  ]
 }

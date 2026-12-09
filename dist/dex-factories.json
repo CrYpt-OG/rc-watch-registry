@@ -618,6 +618,33 @@
    "tier": ""
   },
   {
+   "network": "robinhood-mainnet",
+   "dex": "Uniswap",
+   "kind": "V3",
+   "read": "factory() (not yet confirmed on chain)",
+   "address": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "tier": ""
+  },
+  {
+   "network": "robinhood-mainnet",
+   "dex": "Uniswap",
+   "kind": "V4",
+   "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
+   "address": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "tier": ""
+  },
+  {
+   "network": "robinhood-mainnet",
+   "dex": "Uniswap",
+   "kind": "V2",
+   "read": "factory() (not yet confirmed on chain)",
+   "address": "0x8bcEaA40B9AcdfAedF85AdF4FF01F5Ad6517937f",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "tier": ""
+  },
+  {
    "network": "tron-mainnet",
    "dex": "SunSwap",
    "kind": "V2",

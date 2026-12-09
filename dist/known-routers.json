@@ -7,6 +7,46 @@
  "entries": [
   {
    "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "Permit2",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapProxy",
+   "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across TransferProxy",
+   "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 443402146.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across MulticallHandler",
+   "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 360020909.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "1inch",
    "name": "Aggregation Router v6",
    "address": "0x111111125421cA6dc452d289314280a0f8842A65",
@@ -24,6 +64,16 @@
    "note": "source is 1inch's own SDK code, not a docs table",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMessenger (deprecated)",
+   "address": "0x19330d10D9Cc8751218eaf51E8885D058642E08A",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -57,6 +107,26 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositCCTP",
+   "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 471892779.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerV2",
+   "address": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter",
    "address": "0x2d01411773c8C24805306E89A41F7855C3c4Fe65",
@@ -77,6 +147,26 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredOFTSrcPeriphery",
+   "address": "0x39E4a5a7dED068831ea8D1c1012CEa07a811F624",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 431835607.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolVerifier",
+   "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 333624754.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Uniswap",
    "name": "V2Router02",
    "address": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
@@ -87,6 +177,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 524854054.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Camelot",
    "name": "AMMv4 SwapRouter",
    "address": "0x4ee15342d6Deb297c3A2aA7CFFd451f788675F53",
@@ -94,6 +194,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 485618455.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -127,6 +237,36 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerWithFees",
+   "address": "0x71f54F818671cD0D7ea140Da213e5C8b5C92a408",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositVanillaCCTP",
+   "address": "0x7c91B9D7A20135C597D2c394C9Aaf7667f39272E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 485618369.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageTransmitterV2",
+   "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
@@ -157,6 +297,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositOFT",
+   "address": "0x9966fD5432ba1D085D23D4cda8fd6188d796D722",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 471892913.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Camelot",
    "name": "CamelotYakRouter",
    "address": "0x99D4e80DB0C023EFF8D25d8155E0dCFb5aDDeC5E",
@@ -164,6 +314,56 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactory",
+   "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 471891882.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "DutchV3OrderReactor",
+   "address": "0xB274d5F4b833b61B340b654d600A864fB604a87c",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 MessageTransmitter (deprecated)",
+   "address": "0xC30362313FBBA5cf9163F0bb16a0e01f01A896ca",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "NonfungiblePositionManager",
+   "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across 1inch SwapAndBridge",
+   "address": "0xC456398D5eE3B93828252e48beDEDbc39e03368E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 211175795.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -177,6 +377,66 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPSrcPeriphery",
+   "address": "0xc9c54d789ebc18169d942E781C75bb4e3D19a27b",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 431818720.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePool",
+   "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 485618241.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 471891590.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "PositionManager",
+   "address": "0xd88F38F930b7952f2DB2432Cb002E7abbF3dD869",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 Message (deprecated)",
+   "address": "0xE189BDCFbceCEC917b937247666a44ED959D81e4",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled. Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "0xe35e9842fceaCA96570B734083f4a58e8F7C5f2A",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 83868041.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Uniswap",
    "name": "SwapRouter (deprecated)",
    "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
@@ -184,6 +444,86 @@
    "note": "Marked deprecated in the owner's deployments.json.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMinter (deprecated)",
+   "address": "0xE7Ed1fa7f45D05C508232aa32649D89b73b8bA48",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageV2",
+   "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Across",
+   "name": "Across UniswapV3 SwapAndBridge",
+   "address": "0xF633b72A4C2Fb73b77A379bf72864A825aD35b6D",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 211175481.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMinterV2",
+   "address": "0xfd78EE919681417d192449715b2594ab58f5D002",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "Permit2",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapProxy",
+   "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "DutchV3OrderReactor",
+   "address": "0x00000000862cCF095823fc7576Fa6C7e6b7385ef",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPSrcPeriphery",
+   "address": "0x1037A21a30aEfF90c269b01c3933eB9a5285d9b8",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90212350.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "avax-mainnet",
@@ -237,6 +577,56 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 Message (deprecated)",
+   "address": "0x21F337db7A718F23e061262470Af8c1Fd01232D1",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled. Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositCCTP",
+   "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90408588.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerV2",
+   "address": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPDstPeriphery CCTP USDC",
+   "address": "0x40ad479382Ad2a5c3061487A5094a677B00f6Cb0",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90294594.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMinter (deprecated)",
+   "address": "0x420F5035fd5dC62a167E7e7f08B604335aE272b8",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "LFJ (Trader Joe)",
    "name": "Joe Aggregator",
    "address": "0x45A62B090DF48243F12A21897e7ed91863E2c86b",
@@ -257,6 +647,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 100508010.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Pangolin",
    "name": "V3 SwapRouter",
    "address": "0x5485A0751a249225D3bA2f6f296551507e22547f",
@@ -267,6 +667,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across DonationBox CCTP USDC",
+   "address": "0x56D0707d97D30d3D187b685adCad9B4fEF5C46fF",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90294593.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Pharaoh",
    "name": "UniversalRouter",
    "address": "0x5AcC35397D2ce81Ac54A4B1c6D9e1FB29F8EC6C6",
@@ -274,6 +684,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90736619.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across TransferProxy",
+   "address": "0x5dDA0da4f35826ec9426008155a912C756009252",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90301225.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "avax-mainnet",
@@ -297,6 +727,26 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across PermissionedMulticallHandler",
+   "address": "0x64A14B477d16F1E9D490B00218ada0c142C885dd",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90294361.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "NonfungiblePositionManager",
+   "address": "0x655C406EBFa14EE2006250925e54ec43AD184f8B",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter",
    "address": "0x661E93cca42AfacB172121EF892830cA3b70F08d",
@@ -314,6 +764,56 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMessenger (deprecated)",
+   "address": "0x6B25532e1060CE10cc3B0A99e5683b91BFDe6982",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerWithFees",
+   "address": "0x71f54F818671cD0D7ea140Da213e5C8b5C92a408",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositVanillaCCTP",
+   "address": "0x7c91B9D7A20135C597D2c394C9Aaf7667f39272E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90736584.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 MessageTransmitter (deprecated)",
+   "address": "0x8186359aF5F57FbB40c6b14A588d2A59C0C29880",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageTransmitterV2",
+   "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "avax-mainnet",
@@ -337,6 +837,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across MulticallHandler",
+   "address": "0x9610954AcDCA5FF7905f051A040ce33fe613c60e",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 89365289.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Pharaoh",
    "name": "Router",
    "address": "0x9CEE04bDcE127DA7E448A333f006DEFb3d5e38cC",
@@ -347,6 +857,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactory",
+   "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90408451.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "LFJ (Trader Joe)",
    "name": "LBRouter v2.1",
    "address": "0xb4315e873dBcf96Ffd0acd8EA43f689D8c20fB30",
@@ -354,6 +874,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "PositionManager",
+   "address": "0xB74b1F14d2754AcfcbBe1a221023a5cf50Ab8ACD",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
   },
   {
    "network": "avax-mainnet",
@@ -377,6 +907,26 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePool",
+   "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90736536.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90408391.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "LFJ (Trader Joe)",
    "name": "LBRouter v2.0",
    "address": "0xE3Ffc583dC176575eEA7FD9dF2A7c65F7E23f4C3",
@@ -397,6 +947,36 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageV2",
+   "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMinterV2",
+   "address": "0xfd78EE919681417d192449715b2594ab58f5D002",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "0xFE9D541c92E4e90437C7152A00244886dE37a658",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 89364263.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Pharaoh",
    "name": "DLMMRouter",
    "address": "0xff2BEFC4ff86CB0f3e8D3d9D6200B7A05BF5D93d",
@@ -404,6 +984,86 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "Permit2",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "PriorityOrderReactor",
+   "address": "0x000000001Ec5656dcdB24D90DFa42742738De729",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapProxy",
+   "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "DutchV3OrderReactor",
+   "address": "0x000000008a8330B5d1F43A62Bf4C673A49f27ba0",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across TransferProxy",
+   "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 43563976.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "NonfungiblePositionManager",
+   "address": "0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "0x09aea4b2242abC8bb4BB78D537A67a245A7bEC64",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 2164878.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across MulticallHandler",
+   "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 33154505.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -427,6 +1087,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMessenger (deprecated)",
+   "address": "0x1682Ae6375C4E4A97e4B583BC394c861A46D8962",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "PancakeSwap",
    "name": "V3 SwapRouter",
    "address": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
@@ -447,6 +1117,36 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositCCTP",
+   "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 47128777.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerV2",
+   "address": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolVerifier",
+   "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 29844942.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v1.2",
    "address": "0x3fC91A3afd70395Cd496C647d5a6CC9D4B2b7FAD",
@@ -454,6 +1154,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across DonationBox CCTP USDC",
+   "address": "0x3ff139d8d5519555aA13b0eBd357B0Ba810f06Df",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 44959758.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -474,6 +1184,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 58360917.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 48853091.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -527,6 +1257,66 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerWithFees",
+   "address": "0x71f54F818671cD0D7ea140Da213e5C8b5C92a408",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "PositionManager",
+   "address": "0x7C5f5A4bBd8fD63184577525326123B519429bDc",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositVanillaCCTP",
+   "address": "0x7c91B9D7A20135C597D2c394C9Aaf7667f39272E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 48853075.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across 1inch SwapAndBridge",
+   "address": "0x7CFaBF2eA327009B39f40078011B0Fb714b65926",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 14450808.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageTransmitterV2",
+   "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 Message (deprecated)",
+   "address": "0x827ae40E55C4355049ab91e441b6e269e4091441",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled. Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "PancakeSwap",
    "name": "V2 Router",
    "address": "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb",
@@ -534,6 +1324,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPDstPeriphery CCTP USDC",
+   "address": "0x8dEDA155E446F5d90579C3DCe560e5b00e93F773",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 44959760.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -547,6 +1347,56 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactory",
+   "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 47128731.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPSrcPeriphery",
+   "address": "0xa30968D3468316D957B9115EAad3C1c8E450116d",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 42117817.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 MessageTransmitter (deprecated)",
+   "address": "0xAD09780d193884d503182aD4588450C416D6F9D4",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across PermissionedMulticallHandler CCTP USDC",
+   "address": "0xB6CAAfD8Ecf18385fFc7c020327E111a1D40A2D4",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 44959757.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across UniswapV3 SwapAndBridge",
+   "address": "0xbcfbCE9D92A516e3e7b0762AE218B4194adE34b4",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 14450714.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.2",
    "address": "0xBE2257d1aAfBE6B73F67A9ac971C2F0B344Bb3c5",
@@ -557,6 +1407,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePool",
+   "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 48853059.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Aerodrome",
    "name": "Router",
    "address": "0xcF77a3Ba9A5CA399B7c97c74d54e5b1Beb874E43",
@@ -564,6 +1424,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 47128695.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -587,6 +1457,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMinter (deprecated)",
+   "address": "0xe45B133ddc64bE80252b0e9c75A8E74EF280eEd6",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "QuickSwap",
    "name": "V4 SwapRouter",
    "address": "0xe6c9bb24ddB4aE5c6632dbE0DE14e3E474c6Cb04",
@@ -594,6 +1474,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageV2",
+   "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -607,6 +1497,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMinterV2",
+   "address": "0xfd78EE919681417d192449715b2594ab58f5D002",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0xFdf682F51FE81Aa4898F0AE2163d8A55c127fbC7",
@@ -614,6 +1514,46 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
+   "name": "Permit2",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapProxy",
+   "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
+   "name": "DutchV3OrderReactor",
+   "address": "0x00000000a55e50C71b70Db3C8B58749cd1E18eB2",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Across",
+   "name": "Across MulticallHandler",
+   "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 54800640.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -687,6 +1627,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolVerifier",
+   "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 49157612.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Uniswap",
    "name": "V2Router02",
    "address": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
@@ -694,6 +1644,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "0x4e8E101924eDE233C13e2D8622DC8aED2872d505",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 48762335.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 133995244.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 110959968.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -718,6 +1698,26 @@
   {
    "network": "bnb-mainnet",
    "owner": "Uniswap",
+   "name": "PositionManager",
+   "address": "0x7A4a5c919aE2541AeD11041A1AEeE68f1287f95b",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
+   "name": "NonfungiblePositionManager",
+   "address": "0x7b8A01B39D58278b5DE7e48c8449c9f4F5170613",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
@@ -737,6 +1737,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactory",
+   "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 108632073.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Uniswap",
    "name": "SwapRouter02",
    "address": "0xB971eF87ede563556b2ED4b1C0b0019111Dd85d2",
@@ -744,6 +1754,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePool",
+   "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 110959889.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 108631936.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -764,6 +1794,86 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "Permit2",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapProxy",
+   "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "V2DutchOrderReactor",
+   "address": "0x00000011F84B9aa48e5f8aA8B9897600006289Be",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across PolygonTokenBridger",
+   "address": "0x0330E9b4D0325cCfF515E81DFbc7754F2a02ac57",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 14819539.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across TransferProxy",
+   "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 24690994.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 MessageTransmitter (deprecated)",
+   "address": "0x0a992d191DEeC32aFe36203Ad87D7d289a738F81",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across MulticallHandler",
+   "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 22967417.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across DonationBox CCTP USDC",
+   "address": "0x109Db572e719Fa363dC53Fbaf3617422159060c9",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25050835.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "eth-mainnet",
@@ -797,6 +1907,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain Delayed Inbox",
+   "address": "0x1A07cc4BD17E0118BdB54D70990D2158AbAD7a2D",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "PancakeSwap",
    "name": "V3 SwapRouter",
    "address": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
@@ -804,6 +1924,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPDstPeriphery CCTP USDC",
+   "address": "0x214C19FBcdFb683F2c726B4BBAf24AB483bFaDf3",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25050837.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "eth-mainnet",
@@ -817,10 +1947,120 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain Rollup",
+   "address": "0x23A19d23e89166adedbDcB432518AB01e4272D94",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositCCTP",
+   "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25282769.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerV2",
+   "address": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across Optimism Adapter",
+   "address": "0x3562e309C6C79626E5F0Cf746FB5Bf4f6b8EebE5",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 23498500.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolVerifier",
+   "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 22420136.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x4C82D1fBFe28C977cBB58D8C7FF8FCF9F70a2cCA",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 26430119.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across Ethereum Adapter",
+   "address": "0x527E872a5c3f0C7c24Fe33F2593cFB890a285084",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 14704381.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across Polygon Adapter",
+   "address": "0x537abE038C223066B50312474409924487D2E655",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 23498649.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25569014.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 17117454.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "ExclusiveDutchOrderReactor",
+   "address": "0x6000da47483062A0D734Ba3dc7576Ce6A0B645C4",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
    "note": "",
    "basis": "owner-published",
    "kind": "router"
@@ -834,6 +2074,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across PermissionedMulticallHandler",
+   "address": "0x64a43393866DBA0044879979fAa7AD3d000622e9",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 24021499.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPSrcPeriphery",
+   "address": "0x6769155b16F25D317819eFef011E0A50A48e83c5",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 24451096.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "eth-mainnet",
@@ -857,6 +2117,36 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain L1 Gateway Router",
+   "address": "0x6a2E3a1e16FC29f27Ce61429746D558d656975bB",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerWithFees",
+   "address": "0x71f54F818671cD0D7ea140Da213e5C8b5C92a408",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across Base Adapter",
+   "address": "0x799BDC55d91864b14B2eD63A34DeF5d502AA897f",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 23498763.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Uniswap",
    "name": "V2Router02",
    "address": "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D",
@@ -864,6 +2154,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositVanillaCCTP",
+   "address": "0x7c91B9D7A20135C597D2c394C9Aaf7667f39272E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25569010.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageTransmitterV2",
+   "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain L1 ERC20 Gateway",
+   "address": "0x85001CC4867C5e1C22dA4B79BB8852B9e2a06da0",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "eth-mainnet",
@@ -887,6 +2207,36 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain L1 Arb-Custom Gateway",
+   "address": "0x9368EAEbFe6E063C69dcF8126711A6997E0eCeE1",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositOFT",
+   "address": "0x9966fD5432ba1D085D23D4cda8fd6188d796D722",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25282774.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactory",
+   "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25282754.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.2",
    "address": "0xab863E752Bf67D8DCDD929EaAe9Be9dc83Fb3BbB",
@@ -894,6 +2244,116 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 Message (deprecated)",
+   "address": "0xB2f38107A18f8599331677C14374Fd3A952fb2c8",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled. Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain Sequencer Inbox",
+   "address": "0xBd0D173EEb87D57A09521c24388a12789F33ba96",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "PositionManager",
+   "address": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMessenger (deprecated)",
+   "address": "0xBd3fa81B58Ba92a82136038B25aDec7066af3155",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across Arbitrum Adapter",
+   "address": "0xc0b6d2f794cc787C71f2cA5ceCD57102C32379B3",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 23498485.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across HubPool",
+   "address": "0xc186fA914353c44b2E33eBE05f21846F1048bEda",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 14819537.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "NonfungiblePositionManager",
+   "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMinter (deprecated)",
+   "address": "0xc4922d64a24675E16e1586e3e3Aa56C06fABe907",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredOFTSrcPeriphery",
+   "address": "0xc80B267469D509ae45Df65845B291CBbe1945CB9",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 24451418.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePool",
+   "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25569005.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25282747.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "eth-mainnet",
@@ -907,6 +2367,26 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Across",
+   "name": "Across PermissionedMulticallHandler CCTP USDC",
+   "address": "0xDd52f8134f85f3979fbA24387Ce0CEC05937259E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 25050834.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain Bridge",
+   "address": "0xDf8755334ce7A73cCF6b581C02eA649AE3E864b3",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Uniswap",
    "name": "SwapRouter (deprecated)",
    "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
@@ -914,6 +2394,16 @@
    "note": "Marked deprecated in the owner's deployments.json.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageV2",
+   "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "eth-mainnet",
@@ -926,6 +2416,66 @@
    "kind": "router"
   },
   {
+   "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain Outbox",
+   "address": "0xf0ce991ea4A0d2400A4AB49b20ae333f6Dce3DE9",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "Robinhood Chain L1 Weth Gateway",
+   "address": "0xF7e12b9614b509C747ab4423bC4ACF923759Cf1B",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "On Ethereum, for Robinhood Chain (chain 4663).",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMinterV2",
+   "address": "0xfd78EE919681417d192449715b2594ab58f5D002",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
+   "name": "Permit2",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapProxy",
+   "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across TransferProxy",
+   "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 149159192.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
    "network": "opt-mainnet",
    "owner": "Velodrome",
    "name": "Slipstream Swap Router",
@@ -934,6 +2484,16 @@
    "note": "README does not name the chain; Optimism assumed",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across MulticallHandler",
+   "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 138622548.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "opt-mainnet",
@@ -957,6 +2517,26 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositCCTP",
+   "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 152723526.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerV2",
+   "address": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "SushiSwap",
    "name": "V2 Router",
    "address": "0x2ABf469074dc0b54d793850807E6eb5Faf2625b1",
@@ -967,6 +2547,56 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMessenger (deprecated)",
+   "address": "0x2B4069517957735bE00ceE0fadAE88a26365528f",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMinter (deprecated)",
+   "address": "0x33E76C5C31cb928dc6FE6487AB3b2C0769B1A1e3",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
+   "name": "PositionManager",
+   "address": "0x3C3Ea4B57a46241e54610e5f022E5c45859A1017",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across 1inch SwapAndBridge",
+   "address": "0x3E7448657409278C9d6E192b92F2b69B234FCc42",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 120044846.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolVerifier",
+   "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 135440379.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Uniswap",
    "name": "V2Router02",
    "address": "0x4A7b5Da61326A6379179b40d00F57E5bbDC962c2",
@@ -974,6 +2604,46 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPSrcPeriphery",
+   "address": "0x4d11A23E4408eF08Ae1216B3917560e0001CD000",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 147713295.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 MessageTransmitter (deprecated)",
+   "address": "0x4D41f22c5a0e5c74090899E5a8Fb597a8842b3e8",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 159631887.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 154446315.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "opt-mainnet",
@@ -1007,6 +2677,56 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "0x6f26Bf09B1C792e3228e5467807a900A503c0281",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 93903076.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across UniswapV3 SwapAndBridge",
+   "address": "0x6f4A733c7889f038D77D4f540182Dda17423CcbF",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 120044742.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerWithFees",
+   "address": "0x71f54F818671cD0D7ea140Da213e5C8b5C92a408",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositVanillaCCTP",
+   "address": "0x7c91B9D7A20135C597D2c394C9Aaf7667f39272E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 154446304.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageTransmitterV2",
+   "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
@@ -1024,6 +2744,26 @@
    "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositOFT",
+   "address": "0x9966fD5432ba1D085D23D4cda8fd6188d796D722",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 154794099.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactory",
+   "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 152723487.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "opt-mainnet",
@@ -1058,12 +2798,142 @@
   {
    "network": "opt-mainnet",
    "owner": "Uniswap",
+   "name": "NonfungiblePositionManager",
+   "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePool",
+   "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 154446287.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 152723451.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 Message (deprecated)",
+   "address": "0xDB2831EaF163be1B564d437A97372deB0046C70D",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled. Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
    "name": "SwapRouter (deprecated)",
    "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "note": "Marked deprecated in the owner's deployments.json.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageV2",
+   "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMinterV2",
+   "address": "0xfd78EE919681417d192449715b2594ab58f5D002",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "Permit2",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapProxy",
+   "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 Message (deprecated)",
+   "address": "0x02d9fa3e7f870E5FAA7Ca6c112031E0ddC5E646C",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled. Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across PolygonTokenBridger",
+   "address": "0x0330E9b4D0325cCfF515E81DFbc7754F2a02ac57",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 28604258.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across TransferProxy",
+   "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 84398607.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across MulticallHandler",
+   "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 74229464.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMinter (deprecated)",
+   "address": "0x10f7835F827D6Cf035115E10c50A853d7FB2D2EC",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "polygon-mainnet",
@@ -1107,6 +2977,86 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "PositionManager",
+   "address": "0x1Ec2eBf4F37E7363FDfe3551602425af0B3ceef9",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositCCTP",
+   "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 88235308.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerV2",
+   "address": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolVerifier",
+   "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 71155996.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredOFTSrcPeriphery",
+   "address": "0x43e15Fb40DaDdA50E1d2BA300416811f6c28540c",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 82954450.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 97438060.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90524452.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across SponsoredCCTPSrcPeriphery",
+   "address": "0x6005CD9f10c0Dc654445f138350b2FA7370BE42d",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 82952908.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "KyberSwap",
    "name": "MetaAggregationRouterV2",
    "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
@@ -1137,6 +3087,36 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMessengerWithFees",
+   "address": "0x71f54F818671cD0D7ea140Da213e5C8b5C92a408",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositVanillaCCTP",
+   "address": "0x7c91B9D7A20135C597D2c394C9Aaf7667f39272E",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90524429.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageTransmitterV2",
+   "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
@@ -1157,6 +3137,26 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across UniswapV3 SwapAndBridge",
+   "address": "0x9220Fa27ae680E4e8D9733932128FA73362E0393",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 56675837.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "0x9295ee1d8C5b022Be115A2AD3c30C72E34e7F096",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 41908657.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "QuickSwap",
    "name": "V4 SwapRouter",
    "address": "0x96FeF39089380F4319e8eF01aA8338615C36f1BB",
@@ -1167,6 +3167,36 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositOFT",
+   "address": "0x9966fD5432ba1D085D23D4cda8fd6188d796D722",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 88235333.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 TokenMessenger (deprecated)",
+   "address": "0x9daF8c91AEFAE50b9c0E69629D3F6Ca40cA3B3FE",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactory",
+   "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 88235226.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "QuickSwap",
    "name": "V2 Router",
    "address": "0xa5E0829CaCEd8fFDD4De3c43696c57F7D7A678ff",
@@ -1174,6 +3204,56 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across 1inch SwapAndBridge",
+   "address": "0xaBa0F11D55C5dDC52cD0Cb2cd052B621d45159d5",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 56675429.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across UniswapV3 UniversalSwapAndBridge",
+   "address": "0xC2dCB88873E00c9d401De2CBBa4C6A28f8A6e2c2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 56529578.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "NonfungiblePositionManager",
+   "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePool",
+   "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 90524399.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 88235176.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "polygon-mainnet",
@@ -1197,6 +3277,16 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 MessageV2",
+   "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Uniswap",
    "name": "V2Router02",
    "address": "0xedf6066a2b290C185783862C7F4776A2C8077AD1",
@@ -1207,6 +3297,16 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V1 MessageTransmitter (deprecated)",
+   "address": "0xF3be9355363857F3e001be68856A2f96b4C39Ba9",
+   "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
+   "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "QuickSwap",
    "name": "V3 Swap router",
    "address": "0xf5b509bB0909a69B1c207E495f687a596C168E12",
@@ -1214,6 +3314,246 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Across",
+   "name": "Across 1inch UniversalSwapAndBridge",
+   "address": "0xF9735e425A36d22636EF4cb75c7a6c63378290CA",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 56529707.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Circle",
+   "name": "CCTP V2 TokenMinterV2",
+   "address": "0xfd78EE919681417d192449715b2594ab58f5D002",
+   "source": "https://developers.circle.com/cctp/references/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "ArbSys (precompile)",
+   "address": "0x0000000000000000000000000000000000000064",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "ArbRetryableTx (precompile)",
+   "address": "0x000000000000000000000000000000000000006E",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Uniswap",
+   "name": "Permit2",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Uniswap",
+   "name": "DutchV3OrderReactor",
+   "address": "0x000000007A1C8e570011EeDF86A2A35593013cBA",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapProxy",
+   "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "L2 WETH",
+   "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "Wrapped ETH on Robinhood Chain, as the owner's page lists it.",
+   "basis": "owner-published",
+   "kind": "issuer"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "L2 Weth Gateway",
+   "address": "0x1D187C3E2dA52D72BC9C41e3AbA0fdFa6a7bF055",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "L2 Gateway Router",
+   "address": "0x1E324B9316138CA9a73F960213621AD1aaf01B89",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1.2",
+   "address": "0x204FAca1764B154221e35c0d20aBb3c525710498",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Chain 4663 (Robinhood) in the owner's file.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Uniswap",
+   "name": "PositionManager",
+   "address": "0x58daec3116aae6D93017bAAea7749052E8a04fA7",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Chain 4663 (Robinhood) in the owner's file.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Uniswap",
+   "name": "NonfungiblePositionManager",
+   "address": "0x73991a25C818Bf1f1128dEAaB1492D45638DE0D3",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Uniswap",
+   "name": "UniswapV2Router02",
+   "address": "0x89e5DB8B5aA49aA85AC63f691524311AEB649eba",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "L2 Arb-Custom Gateway",
+   "address": "0x912285144fC0f6e89d3Ed16F5Ab72f87A1878959",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactory",
+   "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Chain 4663 (Robinhood) in the owner's file.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter02",
+   "address": "0xCaf681a66D020601342297493863E78C959E5cb2",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePool",
+   "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Chain 4663 (Robinhood) in the owner's file.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "0xD29C85F15DF544bA632C9E25829fd29d767d7978",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Chain 4663 (Robinhood) in the owner's file.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Chain 4663 (Robinhood) in the owner's file.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Robinhood Chain",
+   "name": "L2 ERC20 Gateway",
+   "address": "0xfd9b17206278C16DdaacF6AC8f05dBf97EdCb31e",
+   "source": "https://docs.robinhood.com/chain/protocol-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePoolPeriphery",
+   "address": "TAk5pzSAt5fezv65V5V3Xdp4LfmDXMx7Vr",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 88065228.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -1244,6 +3584,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositSpokePoolTr",
+   "address": "TGKe2aRJ4CJ3orUKFTSpDuCEePPSKgZ9U3",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 84609737.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -1297,6 +3647,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Across",
+   "name": "Across AdminWithdrawManager",
+   "address": "TLPEEE4DuxS8skpYZe6nF14Ye5Aq5QvLDk",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 84609769.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V3 NonfungiblePositionManager",
    "address": "TLSWrv7eC1AZCXkRjpqMZUmvgd99cj7pPF",
@@ -1347,6 +3707,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Across",
+   "name": "Across TronMulticallHandler",
+   "address": "TQF7owwqj9TvJioDoJpGnjir9hrNZCfMDZ",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 83478629.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SUN.io Universal Router",
    "address": "TQqgNg13s2DjvXhW1ky4v6TsR8wZGvb7Y4",
@@ -1374,6 +3744,16 @@
    "note": "Read-only helper; rarely a transfer party.",
    "basis": "owner-published",
    "kind": "quoter"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "name": "Across SpokePool",
+   "address": "TTbCVPfUZmPhrB9sYC8GKgGBQQEdZovkmS",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 82680434.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -1407,6 +3787,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDepositFactoryTron",
+   "address": "TUoGXCRHSeAVTVBkdqHMbtNpxj19yXGUuB",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 84491372.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V2 (deprecated) (deprecated)",
    "address": "TXF1xDbVGdxFGbovmmmXvBGu8ZiE3Lq4mR",
@@ -1414,6 +3804,16 @@
    "note": "The page lists it as a deprecated mainnet address without saying whether it was the factory or the router.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Across",
+   "name": "Across CounterfactualDeposit",
+   "address": "TXjHNUWoWRQ42UvMvLgg9WvLCyjL8VnrD8",
+   "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
+   "note": "Deployed at block 84489121.",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
