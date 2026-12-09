@@ -52,6 +52,15 @@
   },
   {
    "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x1FC7F1F84CFE61a04224AC8D3F87f56214FeC08c",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
    "dex": "Uniswap",
    "kind": "V4",
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
@@ -61,11 +70,92 @@
   },
   {
    "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x5C6fb490BDFD3246EB0bB062c168DeCAF4bD9FDd",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x64b7dfE8a3972639712EFA124D180DC3Ff0f5bcF",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x6b7DEd11F15D6AB9959c29cEd3Cd101D69A14c35",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
    "dex": "Camelot",
    "kind": "AMMv2",
    "read": "factory()",
    "address": "0x6EcCab422D763aC031210895C81787E87B43A652",
    "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x7f246E7Bab4CdC8C7AB41EaDA8290009a5b26E0D",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x83bf399FA3DC49Af8fb5c34031a50c7C93F56129",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x8A8B9f35765899B3a0291700141470D79EA2eA88",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -84,6 +174,24 @@
    "read": "factory()",
    "address": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
    "source": "https://docs.sushi.com/contracts/cpamm",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xc7E5ED1054A24Ef31D827E6F86caA58B3Bc168d7",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xe31715e75207acC8bfadd96902FF522058928479",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -115,11 +223,65 @@
   },
   {
    "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x16B50F6bF8C8Ca73C07e17762188c5DEEe7aE5Db",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x201efd508c8DfE9DE1a13c2452863A78CB2a86Cc",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x230a59F4d9ADc147480f03B0D3fFfeCd56c3289a",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x312600bc7645E47a4926dc658827398AF070D431",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
    "dex": "SushiSwap",
    "kind": "V3",
    "read": "factory()",
    "address": "0x3e603C14aF37EBdaD31709C4f848Fc6aD5BEc715",
    "source": "https://docs.sushi.com/contracts/clamm",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x6642863979e66d995717A2B836A121700595069A",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -147,6 +309,24 @@
    "read": "factory()",
    "address": "0x85448bF2F589ab1F56225DF5167c63f57758f8c1",
    "source": "https://docs.phar.gg/pages/contract-addresses",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x86a0E97eC0D5dB8DAE106D3067358d41968fD12c",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x8D217CB74f675B46cC2767C8cF0aAB53BE1c4818",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -196,6 +376,33 @@
   },
   {
    "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBDbADc891BB95DEE80eBC491699228EF0f7D6fF1",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "avax-mainnet",
    "dex": "SushiSwap",
    "kind": "V2",
    "read": "factory()",
@@ -241,12 +448,39 @@
   },
   {
    "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x22625eEDd92c81a219A83e1dc48f88d54786B017",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x312600bc7645E47a4926dc658827398AF070D431",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
    "dex": "Uniswap",
    "kind": "V3",
    "read": "factory()",
    "address": "0x33128a8fC17869897dcE68Ed026d694621f6FDfD",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "tier": "labs-supported"
+  },
+  {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
   },
   {
    "network": "base-mainnet",
@@ -268,6 +502,15 @@
   },
   {
    "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x4C32a8a8fDa4E24139B51b456B42290f51d6A1c4",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
    "dex": "Aerodrome",
    "kind": "Slipstream (CL)",
    "read": "factory()",
@@ -277,11 +520,38 @@
   },
   {
    "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x6623d1CEEaB236ae93aCAfB285dDFB77336B6981",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x6642863979e66d995717A2B836A121700595069A",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
    "dex": "SushiSwap",
    "kind": "V2",
    "read": "factory()",
    "address": "0x71524B4f93c58fcbF659783284E38825f0622859",
    "source": "https://docs.sushi.com/contracts/cpamm",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x86a0E97eC0D5dB8DAE106D3067358d41968fD12c",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -300,6 +570,42 @@
    "read": "CLPoolManager (singleton, like V4; RC Watch does not read Infinity yet)",
    "address": "0xa0FfB9c1CE1Fe56963B0321B32E7A0302114058b",
    "source": "https://developer.pancakeswap.finance/contracts/infinity/resources/addresses",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xb96524227c4B5Ab908FC3d42005FE3B07abA40E9",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBDbADc891BB95DEE80eBC491699228EF0f7D6fF1",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -330,6 +636,15 @@
    "tier": ""
   },
   {
+   "network": "base-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xFc2986feAB34713E659da84F3B1FA32c1da95832",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
    "network": "bnb-mainnet",
    "dex": "PancakeSwap",
    "kind": "V3",
@@ -345,6 +660,15 @@
    "read": "factory()",
    "address": "0x126555dd55a39328F69400d6aE4F782Bd4C34ABb",
    "source": "https://docs.sushi.com/contracts/clamm",
+   "tier": ""
+  },
+  {
+   "network": "bnb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x230a59F4d9ADc147480f03B0D3fFfeCd56c3289a",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/bsc.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -372,6 +696,15 @@
    "read": "CLPoolManager (singleton, like V4; RC Watch does not read Infinity yet)",
    "address": "0xa0FfB9c1CE1Fe56963B0321B32E7A0302114058b",
    "source": "https://developer.pancakeswap.finance/contracts/infinity/resources/addresses",
+   "tier": ""
+  },
+  {
+   "network": "bnb-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/bsc.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -421,6 +754,15 @@
   },
   {
    "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x04d584195a96DFfc7F8B695aA3C9D3c1606b69d1",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
    "dex": "PancakeSwap",
    "kind": "V3",
    "read": "factory()",
@@ -439,6 +781,15 @@
   },
   {
    "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x187a05fb9e4234Dd310ae74215743560D1BAA6Ac",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
    "dex": "Uniswap",
    "kind": "V3",
    "read": "factory()",
@@ -448,12 +799,93 @@
   },
   {
    "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x332694Ef46D880DF6Ea9593e04CB8ABEE5F81D99",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x4eFcd8bcE8AC9b94bd76648e2c85bEf6c40F3228",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
    "dex": "Uniswap",
    "kind": "V2",
    "read": "factory()",
    "address": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "tier": "labs-launched"
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x6642863979e66d995717A2B836A121700595069A",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x8902F9C211f91c84Da2076f633873F8266dCECC6",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x897888115Ada5773E02aA29F775430BFB5F34c51",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xA3d11a39dEA14d245659816d35456B89FfBfB744",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
   },
   {
    "network": "eth-mainnet",
@@ -474,6 +906,15 @@
    "tier": ""
   },
   {
+   "network": "eth-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xeb1AA94421aEcFB1dc17dDB1068E4609c4bE8758",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
    "network": "opt-mainnet",
    "dex": "Uniswap",
    "kind": "V2",
@@ -484,12 +925,84 @@
   },
   {
    "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x1780e8185199DAc45284039Bb3E3B64060D943AB",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x18CC3C68A5e64b40c846Aa6E45312cbcBb94f71b",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
    "dex": "Uniswap",
    "kind": "V3",
    "read": "factory()",
    "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "tier": "labs-launched"
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x230a59F4d9ADc147480f03B0D3fFfeCd56c3289a",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x254F3A2974b97dc2E675f6115c845567C55f83b0",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x53EFf5068A1A3b39a9157DA6eF5A18d555c479eF",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x6642863979e66d995717A2B836A121700595069A",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0x99364f84d1C68d87aEAD0CE92eB47409A0C52c58",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
   },
   {
    "network": "opt-mainnet",
@@ -507,6 +1020,24 @@
    "read": "factory()",
    "address": "0x9c6522117e2ed1fE5bdb72bb0eD5E3f2bdE7DBe0",
    "source": "https://docs.sushi.com/contracts/clamm",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -543,6 +1074,15 @@
    "read": "factory()",
    "address": "0xFbc12984689e5f15626Bad03Ad60160Fe98B303C",
    "source": "https://docs.sushi.com/contracts/cpamm",
+   "tier": ""
+  },
+  {
+   "network": "opt-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xFD214210587Fb84798cbE7F37235e12898f3128f",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -610,11 +1150,29 @@
   },
   {
    "network": "polygon-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "polygon-mainnet",
    "dex": "SushiSwap",
    "kind": "V2",
    "read": "factory()",
    "address": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
    "source": "https://docs.sushi.com/contracts/cpamm",
+   "tier": ""
+  },
+  {
+   "network": "polygon-mainnet",
+   "dex": "Balancer",
+   "kind": "",
+   "read": "",
+   "address": "0xFc8a407Bba312ac761D8BFe04CE1201904842B76",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {

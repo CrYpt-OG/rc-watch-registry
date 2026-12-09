@@ -107,6 +107,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Rhino.fi",
+   "name": "Rhino.fi bridge contract",
+   "address": "0x10417734001162Ea139e8b044DFe28DbB8B28ad0",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Rhino.fi",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "1inch",
    "name": "Aggregation Router v6",
    "address": "0x111111125421cA6dc452d289314280a0f8842A65",
@@ -257,6 +267,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BufferRouter",
+   "address": "0x311334883921Fb1b813826E585dF1C2be4358615",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "LayerZero",
    "name": "Executor",
    "address": "0x31CAe3B7fB82d847621859fb1585353c5720660D",
@@ -332,6 +352,16 @@
    "address": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorRouter",
+   "address": "0x4b979eD48F982Ba0baA946cB69c1083eB799729c",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -427,6 +457,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Orbiter Finance",
+   "name": "Orbiter OPool",
+   "address": "0x6285a466a98f513E1f6bE29ACad27d173d3b3c59",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Orbiter Finance",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "deBridge",
    "name": "DeBridgeRouter",
    "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
@@ -454,6 +494,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Orbiter Finance",
+   "name": "Orbiter OrbiterRouterV3",
+   "address": "0x6a065083886EC63d274b8E1fE19aE2ddF498bFDd",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Orbiter Finance. Orbiter makers (the wallets that fill transfers) are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -577,6 +627,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0x9B892E515D2Ab8869F17488d64B3b918731cc70d",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositFactory",
    "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
@@ -617,6 +677,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BatchRouter",
+   "address": "0xaD89051bEd8d96f045E8912aE1672c6C0bF8a85E",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "deBridge",
    "name": "ExternalCallExecutor",
    "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
@@ -634,6 +704,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorBatchRouter",
+   "address": "0xb21A277466e7dB6934556a1Ce12eb3F032815c8A",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "arb-mainnet",
@@ -664,6 +744,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 CompositeLiquidityRouter",
+   "address": "0xC1A64500E035D9159C8826E982dFb802003227f0",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "arb-mainnet",
@@ -847,6 +937,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 Router",
+   "address": "0xEAedc32a51c510d35ebC11088fD5fF2b47aACF2E",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageV2",
    "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
@@ -894,6 +994,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0xFE1862BdCAf17ADf2D83eEb0Da98dAE04492F4f7",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "avax-mainnet",
@@ -977,6 +1087,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 CompositeLiquidityRouter",
+   "address": "0x0C8f71D19f87c0bD1b9baD2484EcC3388D5DbB98",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Wormhole",
    "name": "Wormhole Token Bridge (WTT)",
    "address": "0x0e082F06FF657D94310cB8cE8B0D9a04541d8052",
@@ -1034,6 +1154,16 @@
    "note": "Stargate V2 (assetId 2, type POOL)",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorBatchRouter",
+   "address": "0x136f1EFcC3f8f88516B9E94110D56FDBfB1778d1",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "avax-mainnet",
@@ -1127,6 +1257,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BufferRouter",
+   "address": "0x22625eEDd92c81a219A83e1dc48f88d54786B017",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositCCTP",
    "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
@@ -1192,6 +1332,16 @@
    "address": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorRouter",
+   "address": "0x4b979eD48F982Ba0baA946cB69c1083eB799729c",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -1312,6 +1462,16 @@
    "address": "0x5dDA0da4f35826ec9426008155a912C756009252",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 90301225.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Rhino.fi",
+   "name": "Rhino.fi bridge contract",
+   "address": "0x5e023c31E1d3dCd08a1B3e8c96f6EF8Aa8FcaCd1",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Rhino.fi",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1537,6 +1697,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0xA084c11cb55e67C9becf9607f1DBB20ec4D5E7b2",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI ReceiverOIF",
    "address": "0xa2712aEecbff8a1542c78Cf49C4fE4CE4B09E1dB",
@@ -1647,6 +1817,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BatchRouter",
+   "address": "0xc9b36096f5201ea332Db35d6D195774ea0D5988f",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Relay",
    "name": "Relay ApprovalProxy v3",
    "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
@@ -1707,6 +1887,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0xE63e90EeC6860a0Bc163BB26f7333cbE55559fb5",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "deBridge",
    "name": "DlnDestination",
    "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
@@ -1734,6 +1924,16 @@
    "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 Router",
+   "address": "0xF39CA6ede9BF7820a952b52f3c94af526bAB9015",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "avax-mainnet",
@@ -1857,6 +2057,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorRouter",
+   "address": "0x013D4382F291be5688AFBcc741Ee8A24C66B2C92",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Across",
    "name": "Across TransferProxy",
    "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
@@ -1944,6 +2154,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Orbiter Finance",
+   "name": "Orbiter OrbiterRouterV3",
+   "address": "0x13E46b2a3f8512eD4682a8Fb8B560589fE3C2172",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Orbiter Finance. Orbiter makers (the wallets that fill transfers) are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -2037,6 +2257,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Rhino.fi",
+   "name": "Rhino.fi bridge contract",
+   "address": "0x2f59E9086ec8130E21BD052065a9E6B2497bb102",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Rhino.fi",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI ReceiverAcrossV4",
    "address": "0x33b255b5db44A78c34381f89f1a454bc0Ef49871",
@@ -2054,6 +2284,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 Router",
+   "address": "0x3f170631ed9821Ca51A59D996aB095162438DC10",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "base-mainnet",
@@ -2084,6 +2324,16 @@
    "note": "Deployed at block 44959758.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BufferRouter",
+   "address": "0x4132f7AcC9dB7A6cF7BE2Dd3A9DC8b30C7E6E6c8",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "base-mainnet",
@@ -2267,6 +2517,26 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0x7B25d5712fB49627534012327E46455b3fF7b26C",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0x7C3C773C878d2238a9b64d8CEE02377BF07ED06a",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Uniswap",
    "name": "PositionManager",
    "address": "0x7C5f5A4bBd8fD63184577525326123B519429bDc",
@@ -2324,6 +2594,16 @@
    "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled. Helper library; rarely a transfer party.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BatchRouter",
+   "address": "0x85a80afee867aDf27B50BdB7b76DA70f1E853062",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "base-mainnet",
@@ -2392,6 +2672,16 @@
    "address": "0x98dE828723F8aC654B79b8A1BB8E1E5D737F4F42",
    "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 CompositeLiquidityRouter",
+   "address": "0x9dA18982a33FD0c7051B19F0d7C76F2d5E7e017c",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -2687,6 +2977,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorBatchRouter",
+   "address": "0xF39CA6ede9BF7820a952b52f3c94af526bAB9015",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1",
    "address": "0xF3A4F4094BD2c6C06cA2F61789d8727B8d1e7259",
@@ -2807,6 +3107,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbMSTRB",
+   "address": "0x0a4723e502407Cf9E466150A619a911f83342c00",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (MSTRB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Across",
    "name": "Across MulticallHandler",
    "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
@@ -2867,6 +3177,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Orbiter Finance",
+   "name": "Orbiter OrbiterRouterV3",
+   "address": "0x13E46b2a3f8512eD4682a8Fb8B560589fE3C2172",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Orbiter Finance. Orbiter makers (the wallets that fill transfers) are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "PancakeSwap",
    "name": "Smart Router",
    "address": "0x13f4EA83D0bd40E75C8222255bc855a974568Dd4",
@@ -2884,6 +3204,26 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbSOXLB",
+   "address": "0x14B600755ea86265AcF68031067200c8e2193E72",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (SOXLB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbSKHYB",
+   "address": "0x1713F42374c52f8c26896E868Dc9cB31e19BF6Df",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (SKHYB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -2927,6 +3267,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbSNXXB",
+   "address": "0x218e8935B27d37462Da1983cD76E1657B87900ac",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (SNXXB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI ReceiverAcrossV3",
    "address": "0x22713FA768c255fd7A6186ad39896126EDCF7946",
@@ -2944,6 +3294,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbSNDKB",
+   "address": "0x30ca60A804af3853B85dE11c6E9D11Ce04561B0E",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (SNDKB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -2987,6 +3347,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "USDD",
+   "name": "USDD Flap",
+   "address": "0x3F8656BE9eF11192Fb9CE270446976806FA121c5",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolVerifier",
    "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
@@ -2994,6 +3364,16 @@
    "note": "Deployed at block 49157612.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbBEB",
+   "address": "0x45C2FB8040E440A09138e93d1208ea18769dD9d8",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (BEB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -3037,6 +3417,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbMRNAB",
+   "address": "0x4FBc4b2b584aFe4d7ABFC4C167ca88F316B9189c",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (MRNAB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI TokenWrapper",
    "address": "0x5215E9fd223BC909083fbdB2860213873046e45d",
@@ -3044,6 +3434,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbNVDAB",
+   "address": "0x52C617A7E1FfA6D83b0c022da59248b04C416565",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (NVDAB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -3077,6 +3477,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "BitTorrent Chain (BTTC)",
+   "name": "BTTC MintableERC721PredicateProxy",
+   "address": "0x5B0EFfA5bA0286cFC099724F8DF6261215c596f5",
+   "source": "BitTorrent Chain docs https://doc.bittorrentchain.io/docs/bridge/assets-mapping (mainnet rows; the page covers mintable-asset predicates only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "BTTC PoS bridge, mintable assets. RootChainManager and the main ERC20 predicate are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "KyberSwap",
    "name": "MetaAggregationRouterV2",
    "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
@@ -3094,6 +3504,26 @@
    "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Orbiter Finance",
+   "name": "Orbiter OPool",
+   "address": "0x6285a466a98f513E1f6bE29ACad27d173d3b3c59",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Orbiter Finance",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbSOXSB",
+   "address": "0x63f273029BEFB62dF19025Ab93Cc27ac532EFE66",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (SOXSB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -3117,6 +3547,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "USDD",
+   "name": "USDD USDD Join",
+   "address": "0x6b00039d76795Fd59bAf17e0c9C6d87011e7edac",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Stargate",
    "name": "Stargate V2 TokenMessaging",
    "address": "0x6E3d884C96d640526F273C61dfcF08915eBd7e2B",
@@ -3124,6 +3564,26 @@
    "note": "Stargate V2",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbSPCXB",
+   "address": "0x71bE2CdFFeE7B6F09a64E9d4f68053A19eB118E4",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (SPCXB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbCRCLB",
+   "address": "0x75b451B1c20e6B621Dd0852cE68bc6EA8795294b",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (CRCLB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -3187,6 +3647,26 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "USDD",
+   "name": "USDD MCD_PSM_USDT_A",
+   "address": "0x939d3FB56cd12d68CaA1125cc57a8d2391F7Ee29",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock MoolahProxy (market entrypoint)",
+   "address": "0x96086587fa22549431247B6A53c09C3421aF6652",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Stargate",
    "name": "Stargate V2 USDC pool",
    "address": "0x962Bd449E630b0d928f308Ce63f1A21F02576057",
@@ -3204,6 +3684,16 @@
    "note": "Wormhole Core Contracts",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbTQQQB",
+   "address": "0x9d59c5239f8C3B9E08f704983B0f2520b36944F7",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (TQQQB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -3227,6 +3717,26 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbTSLAB",
+   "address": "0xA321cE43c42924EaCdF6Ca4a5d17351cac783792",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (TSLAB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbNBISB",
+   "address": "0xa3Bd3f54ffe415CaC0444a2e4018Edd733FE89cb",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (NBISB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Relay",
    "name": "Relay RelayReceiver",
    "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
@@ -3234,6 +3744,16 @@
    "note": "Relay",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbGOOGLB",
+   "address": "0xAB8b013AF48bF09390198047781ed2F9F091B7E5",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (GOOGLB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -3262,6 +3782,16 @@
    "address": "0xB6F6D86a8f9879A9c87f643768d9efc38c1Da6E7",
    "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "Wormhole Wrapped Token Transfers",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Rhino.fi",
+   "name": "Rhino.fi bridge contract",
+   "address": "0xB80A582fa430645A043bB4f6135321ee01005fEf",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Rhino.fi",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3307,6 +3837,26 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbMUB",
+   "address": "0xC1250c76048DB74Ac80EaF77A9081B27b62097CA",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (MUB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "BitTorrent Chain (BTTC)",
+   "name": "BTTC MintableERC20PredicateProxy",
+   "address": "0xCa266910d92a313E5F9eb1AfFC462bcbb7d9c4A9",
+   "source": "BitTorrent Chain docs https://doc.bittorrentchain.io/docs/bridge/assets-mapping (mainnet rows; the page covers mintable-asset predicates only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "BTTC PoS bridge, mintable assets. RootChainManager and the main ERC20 predicate are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Relay",
    "name": "Relay ApprovalProxy v3",
    "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
@@ -3337,6 +3887,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "USDD",
+   "name": "USDD Flop",
+   "address": "0xD6bd489DeDF05dBCcb680304B3AF2df73d1D7De0",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "PancakeSwap",
    "name": "Infinity UniversalRouter",
    "address": "0xd9C500DfF816a1Da21A48A732d3498Bf09dc9AEB",
@@ -3344,6 +3904,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbQQQB",
+   "address": "0xdb824538fCBc5908Ffae4dB0f1cab1D71ec18967",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (QQQB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "bnb-mainnet",
@@ -3367,6 +3937,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "USDD",
+   "name": "USDD JOIN_PSM_USDT_A",
+   "address": "0xe229FdA620B8a9B98ef184830EE3063F0F86B790",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI ReceiverOIF",
    "address": "0xe6ee2a573047598B2452a879F2188B31d0442dbF",
@@ -3387,6 +3967,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbKORUB",
+   "address": "0xEF2Afb0A84a15E2e7B22082D5eA662CC95Ba3B39",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (KORUB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "deBridge",
    "name": "DlnSource",
    "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
@@ -3394,6 +3984,46 @@
    "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbAMDB",
+   "address": "0xF0Da786a660D080f496aBd236e549f8597aDAB03",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (AMDB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0xF27D53f21d024643d50de50183932F17638229F6",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/bsc.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend bStock jbINTCB",
+   "address": "0xF39c1113add6f9d7E74aF4a003169F294F722DE6",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend bStock on BSC (INTCB vault)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0xf41D6De4bbE9919d87BC1E5cc3335549e2A1A6c0",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/bsc.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "bnb-mainnet",
@@ -3527,6 +4157,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "USDD",
+   "name": "USDD Flap",
+   "address": "0x0B4adb8d896520Eb3fd4789B73463614DCf71b03",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across MulticallHandler",
    "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
@@ -3572,6 +4212,26 @@
    "address": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
    "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "USDD",
+   "name": "USDD MCD_PSM_USDC_A",
+   "address": "0x12d0351F68035a41D13fc8324562e2d51B7A3b93",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BatchRouter",
+   "address": "0x136f1EFcC3f8f88516B9E94110D56FDBfB1778d1",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -3637,6 +4297,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "USDD",
+   "name": "USDD JOIN_PSM_USDT_A",
+   "address": "0x217e42CEB2eAE9ECB788fDF0e31c806c531760A3",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter",
    "address": "0x23617e59A5925b2A4Bf75d73ff6711cD0b29De85",
@@ -3687,6 +4357,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorRouter",
+   "address": "0x309abcAeFa19CA6d34f0D8ff4a4103317c138657",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across Optimism Adapter",
    "address": "0x3562e309C6C79626E5F0Cf746FB5Bf4f6b8EebE5",
@@ -3694,6 +4374,16 @@
    "note": "Deployed at block 23498500.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0x35Cea9e57A393ac66Aaa7E25C391D52C74B5648f",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "eth-mainnet",
@@ -4087,6 +4777,26 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BufferRouter",
+   "address": "0x9179C06629ef7f17Cb5759F501D89997FE0E7b45",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "BitTorrent Chain (BTTC)",
+   "name": "BTTC MintableERC20PredicateProxy",
+   "address": "0x9277a463A508F45115FdEaf22FfeDA1B16352433",
+   "source": "BitTorrent Chain docs https://doc.bittorrentchain.io/docs/bridge/assets-mapping (mainnet rows; the page covers mintable-asset predicates only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "BTTC PoS bridge, mintable assets. RootChainManager and the main ERC20 predicate are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Stargate",
    "name": "Stargate V2 USDT pool",
    "address": "0x933597a323Eb81cAe705C5bC29985172fd5A3973",
@@ -4104,6 +4814,16 @@
    "note": "On Ethereum, for Robinhood Chain (chain 4663).",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "USDD",
+   "name": "USDD USDD Join",
+   "address": "0x983DFef6d71862d809e239845Da5A959492f63b8",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "eth-mainnet",
@@ -4134,6 +4854,16 @@
    "note": "Deployed at block 25282774.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "USDD",
+   "name": "USDD JOIN_PSM_USDC_A",
+   "address": "0x9A7E1B324060dB7342aeA08c0dc56F55CEd6F519",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "eth-mainnet",
@@ -4177,6 +4907,26 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 Router",
+   "address": "0xAE563E3f8219521950555F5962419C8919758Ea2",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 CompositeLiquidityRouter",
+   "address": "0xb21A277466e7dB6934556a1Ce12eb3F032815c8A",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 Message (deprecated)",
    "address": "0xB2f38107A18f8599331677C14374Fd3A952fb2c8",
@@ -4207,11 +4957,31 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "BitTorrent Chain (BTTC)",
+   "name": "BTTC MintableERC721PredicateProxy",
+   "address": "0xb932DA3A1b3CBa3f744eDBC55cC1107575c37B6C",
+   "source": "BitTorrent Chain docs https://doc.bittorrentchain.io/docs/bridge/assets-mapping (mainnet rows; the page covers mintable-asset predicates only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "BTTC PoS bridge, mintable assets. RootChainManager and the main ERC20 predicate are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "LayerZero",
    "name": "SendUln302",
    "address": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
    "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30101)",
    "note": "LayerZero V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Rhino.fi",
+   "name": "Rhino.fi bridge contract",
+   "address": "0xBCA3039a18c0d2f2F84BA8a028c67290bc045AFa",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Rhino.fi",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -4317,6 +5087,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Orbiter Finance",
+   "name": "Orbiter OrbiterRouterV3",
+   "address": "0xC741900276CD598060b0FE6594FbE977392928f4",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Orbiter Finance. Orbiter makers (the wallets that fill transfers) are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across SponsoredOFTSrcPeriphery",
    "address": "0xc80B267469D509ae45Df65845B291CBbe1945CB9",
@@ -4347,6 +5127,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "USDD",
+   "name": "USDD MCD_PSM_USDT_A",
+   "address": "0xcE355440c00014A229bbEc030A2B8f8EB45a2897",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDeposit",
    "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
@@ -4372,6 +5162,16 @@
    "address": "0xd9e1cE17f2641f24aE83637ab66a2cca9C378B9F",
    "source": "https://docs.sushi.com/contracts/cpamm",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorBatchRouter",
+   "address": "0xDADa7bE438bdD89416F4802B679E320b15c92D49",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -4497,6 +5297,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "USDD",
+   "name": "USDD Flop",
+   "address": "0xFb38af74EaE1E315A45aF5ae11a44ccD1dA12bcB",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 TokenMinterV2",
    "address": "0xfd78EE919681417d192449715b2594ab58f5D002",
@@ -4557,6 +5367,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0x015ACA20a1422F3c729086c17f15F10e0CfbC75A",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Across",
    "name": "Across TransferProxy",
    "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
@@ -4594,6 +5414,16 @@
    "note": "README does not name the chain; Optimism assumed",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Rhino.fi",
+   "name": "Rhino.fi bridge contract",
+   "address": "0x0bCa65bf4b4c8803d2f0B49353ed57CAAF3d66Dc",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Rhino.fi",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "opt-mainnet",
@@ -4737,6 +5567,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BufferRouter",
+   "address": "0x311334883921Fb1b813826E585dF1C2be4358615",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI ERC20Proxy",
    "address": "0x314bE5fcf0A204837896e6028C47A9e1FC2919c7",
@@ -4744,6 +5584,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Orbiter Finance",
+   "name": "Orbiter OrbiterRouterV3",
+   "address": "0x3191F40dE6991B1Bb1F61b7cEc43d62bB337786B",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Orbiter Finance. Orbiter makers (the wallets that fill transfers) are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "opt-mainnet",
@@ -5007,6 +5857,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorRouter",
+   "address": "0x84813aA3e079A665C0B80F944427eE83cBA63617",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
@@ -5077,6 +5937,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 BatchRouter",
+   "address": "0xaD89051bEd8d96f045E8912aE1672c6C0bF8a85E",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "deBridge",
    "name": "ExternalCallExecutor",
    "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
@@ -5094,6 +5964,16 @@
    "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 AggregatorBatchRouter",
+   "address": "0xB9d01CA61b9C181dA1051bFDd28e1097e920AB14",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "opt-mainnet",
@@ -5134,6 +6014,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "position-manager"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 CompositeLiquidityRouter",
+   "address": "0xc9b36096f5201ea332Db35d6D195774ea0D5988f",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "opt-mainnet",
@@ -5212,6 +6102,16 @@
    "address": "0xdEE54e0fC8b28b6b80fdb11fC74B9329A4de5220",
    "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V3 Router",
+   "address": "0xe2fa4e1d17725e72dcdAfe943Ecf45dF4B9E285b",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v3",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -5324,6 +6224,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0xFE1862BdCAf17ADf2D83eEb0Da98dAE04492F4f7",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "polygon-mainnet",
@@ -5707,6 +6617,16 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Orbiter Finance",
+   "name": "Orbiter OrbiterRouterV3",
+   "address": "0x653f25dc641544675338CB47057f8ea530c69B78",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Orbiter Finance. Orbiter makers (the wallets that fill transfers) are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "deBridge",
    "name": "DeBridgeRouter",
    "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
@@ -5967,11 +6887,31 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0xB1ED8d3b5059b3281D43306cC9D043cE8B22599b",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Relay",
    "name": "Relay Router v3",
    "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
    "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Rhino.fi",
+   "name": "Rhino.fi bridge contract",
+   "address": "0xBA4EEE20F434bC3908A0B18DA496348657133A7E",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Rhino.fi",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -6084,6 +7024,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Balancer",
+   "name": "Balancer V2 BalancerRelayer",
+   "address": "0xe4f1878eC9710846E2B529C1b5037F8bA94583b1",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "Balancer v2",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "polygon-mainnet",
@@ -6717,6 +7667,26 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD CLIP_PSM_USDT_A",
+   "address": "T9yEgaPQT9Z6jsF1Rd2nisf1bpwpXNAFqE",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend usddVault",
+   "address": "TA3q7XjdBQWb4qFxaPULUsnjvVZGgC9Brz",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI FeeCollector",
    "address": "TA7qd9KpEBH7qASAxxUpjWVfE3GiTwpd7q",
@@ -6747,6 +7717,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jUSD1 CErc20Delegator",
+   "address": "TBEKggwqFkrc4KckQVR9BLucAmQugafEZf",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI TokenWrapper",
    "address": "TBfUqkmaBBMFA87ZCCu9aibjo2EZLTSJv2",
@@ -6754,6 +7734,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD MCD_PSM_USDT_A",
+   "address": "TBXW4hS5KYjjbJXDpnrPf4zhkLwrpUjbyz",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "pool"
   },
   {
    "network": "tron-mainnet",
@@ -6777,6 +7767,26 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jwstUSDT CErc20Delegator",
+   "address": "TD5SdLw5scR6mXgyMK2xKrFJpauDjpKqrW",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jHTX CErc20Delegator",
+   "address": "TDA1mWPyAjTRATMGA55UTswGAHhV2itEXR",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI ERC20Proxy",
    "address": "TDCo8wrqwRVC7HaRAAsuCdbnS4AdAdtcn9",
@@ -6787,11 +7797,51 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend MoolahProxy",
+   "address": "TDH4dhmVQQNc1ZNudJwWzBcs2h6ahhWrpp",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD JOIN_USDT_A",
+   "address": "TDUkQbjrXs6xUbxGCLknWwJHxVTdysXBhy",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jTRX CErc20Delegator",
+   "address": "TE2RzoSV3wFK99w6J9UnnZ4vLfXYoxvRwP",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "deBridge",
    "name": "DlnExternalCallAdapter",
    "address": "TE8ZZHE8QEbjQLZCZv1PFKqiz2rCd7oPBV",
    "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "BitTorrent Chain (BTTC)",
+   "name": "BTTC MintableERC721PredicateProxy",
+   "address": "TEHTjbuQfiJsTb2UdKHjMgmFGwLDqVDNh5",
+   "source": "BitTorrent Chain docs https://doc.bittorrentchain.io/docs/bridge/assets-mapping (mainnet rows; the page covers mintable-asset predicates only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "BTTC PoS bridge, mintable assets. RootChainManager and the main ERC20 predicate are not on this page",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -6807,6 +7857,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jNFT CErc20Delegator",
+   "address": "TFpPyDCKvNFgos3g3WVsAqMrdqhB81JXHE",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SUN.io Smart Router (deprecated) (deprecated)",
    "address": "TFVisXFaijZfeyeSjCEVkHfex7HGdTxzF9",
@@ -6814,6 +7874,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jSUNOLD CErc20Delegator",
+   "address": "TGBr8uh9jBVHJhhkwSJvQN2ZAKzVkxDmno",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1 legacy market: supply and borrow frozen, positions can still unwind",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend PublicLiquidatorProxy",
+   "address": "TGDuQaHtvadVL5z9PMM874CaehQnwf3qJi",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend Unitroller (Comptroller proxy)",
+   "address": "TGjYzgCyPobsNS9n6WcbdLVR9dH7mWqFx7",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -6837,11 +7927,31 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD JOIN_TRX_B",
+   "address": "TGQKnHDQNyc3QeHJ7YxH8wggdg89UVXyvX",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI OutputValidator",
    "address": "TGYGf6DrV2whLwqYXJp2H2gzJhSiqVrMbR",
    "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "BitTorrent Chain (BTTC)",
+   "name": "BTTC MintableERC20PredicateProxy",
+   "address": "TH6JAd7DNka8Q6oKqkQMWJ6TYdLG6fQ6Kv",
+   "source": "BitTorrent Chain docs https://doc.bittorrentchain.io/docs/bridge/assets-mapping (mainnet rows; the page covers mintable-asset predicates only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "note": "BTTC PoS bridge, mintable assets. RootChainManager and the main ERC20 predicate are not on this page",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -6854,6 +7964,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "pool"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend trxVault",
+   "address": "THpxp8RpCUGk55dV7oL1LfxDeP9QvouxmM",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD JOIN_TRX_A",
+   "address": "TJ1VWPvFVq7sVsN7J7dWJVZz4SLT14qRUr",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -6887,6 +8017,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jsTRX CErc20Delegator",
+   "address": "TJQ9rbVe9ei3nNtyGgBL22Fuu2xYjZaLAQ",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "deBridge",
    "name": "ExternalCallExecutor",
    "address": "TJuJ19AsSBahPvg2j5AS3v37TtnmuMmeDL",
@@ -6894,6 +8034,16 @@
    "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD CLIP_TRX_A",
+   "address": "TK9Ng6QqNVvyhWcWAiEasZ1HqE7bxgNayA",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -6907,6 +8057,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jUSDD CErc20Delegator",
+   "address": "TKFRELGGoRgiayhwJTNNLqCNjFoLBh3Mnf",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "LayerZero",
    "name": "Executor",
    "address": "TKSQrCn9r7jdNxWuQGRw8RJT8x4LFNfr7B",
@@ -6914,6 +8074,56 @@
    "note": "LayerZero V2",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD CLIP_USDT_A",
+   "address": "TKvNF7aJtU2gUncR64MCdDoaWqrnHpriSL",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend LiquidatorProxy",
+   "address": "TKX8nUY8otA4d9qV1tDuN5BLSrxkr9pWa6",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jUSDJ CErc20Delegator",
+   "address": "TL5x9MtSnDy537FXKx53yAaHRRNdg9TkkA",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1 legacy market: supply and borrow frozen, positions can still unwind",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jBTC CErc20Delegator",
+   "address": "TLeEu311Cbw63BcmMHDgDLu7fnk9fqGcqT",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jBUSDOLD CErc20Delegator",
+   "address": "TLHASseQymmpGQdfAyNjkMXFTJh8nzR2x2",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1 legacy market: supply and borrow frozen, positions can still unwind",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -6937,6 +8147,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend TrxProviderProxy",
+   "address": "TMDENHFSiRzmJNSEBAFmrDbLkQ672iPN8H",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V2 (deprecated) (deprecated)",
    "address": "TMmRKgwC1hx4azzkXoPzujgQThzF48Actq",
@@ -6944,6 +8164,36 @@
    "note": "As above: deprecated, role not stated by the page.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jU CErc20Delegator",
+   "address": "TMz7vmyqoq4WKDiztrZpjAZPnzE9XgXaK4",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend LendingFeeRecipientProxy",
+   "address": "TMzGb5Ma85oYMcnmVFjhvS1HYr6MRSspmE",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD CLIP_TRX_C",
+   "address": "TMZTbwpvs7VjTJ7qjwh4EMkB5ahZ5tUJeM",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -6957,6 +8207,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jUSDCOLD CErc20Delegator",
+   "address": "TNSBA6KvSvMoTqQcEgpVK7VhHT3z7wifxy",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1 legacy market: supply and borrow frozen, positions can still unwind",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunCurve USDDOLD-USDT pool",
    "address": "TNTfaTpkdd4AQDeqr8SGG7tgdkdjdhbP5c",
@@ -6967,6 +8227,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD Flap",
+   "address": "TP2eYpkrgk7sLAts5tvzsFxHiDH8PmQcuH",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI FeeForwarder",
    "address": "TPHMB8hdvw1eM3XZHWVSsG87PJvg41kXmm",
@@ -6974,6 +8244,26 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD JOIN_TRX_C",
+   "address": "TPUPPLTYLdbW4jxwD5g2T7ystxsR9HL2mt",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jSUN CErc20Delegator",
+   "address": "TPXDpkg9e3eZzxqxAUyke9S4z4pGJBJw9e",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -7007,6 +8297,36 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD USDD Migration",
+   "address": "TQrq2p1aoAkNK94q3Q69ubJcv5nQ9y675R",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jETH CErc20Delegator",
+   "address": "TR7BUFRQeq1w5jAZf1FKx85SHuX6PfMqsV",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jWIN CErc20Delegator",
+   "address": "TRg6MnpsFXc82ymUPgf5qbj59ibxiEDWvv",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "deBridge",
    "name": "DeBridgeRouter",
    "address": "TRsqznGXF7mSYhRxU49L3HY13QW1v9yBZa",
@@ -7034,6 +8354,36 @@
    "note": "Read-only helper; rarely a transfer party.",
    "basis": "owner-published",
    "kind": "quoter"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD JOIN_PSM_USDT_A",
+   "address": "TSUYvQ5tdd3DijCD1uGunGLpftHuSZ12sQ",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD PSM (Peg Stability Module)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jTUSD CErc20Delegator",
+   "address": "TSXv71Fy5XdL3Rh2QfBoUu3NAaM4sMif8R",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Rhino.fi",
+   "name": "Rhino.fi bridge contract",
+   "address": "TT3kgJohTQJNKDUWwTxtRDMHNNWNvNG3i4",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "note": "Rhino.fi",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -7077,6 +8427,26 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend EnergyRental",
+   "address": "TU2MJ5Veik1LRAgjeSzEdvmDYx7mefJZvd",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend StakedTRX (sTRX)",
+   "address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI LiFiDiamond",
    "address": "TU3ymitEKCWQFtASkEeHaPb8NfZcJtCHLt",
@@ -7084,6 +8454,26 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD USDD Join",
+   "address": "TUajR7CbXU6hX8n3XtNkitFAD25JvP99K6",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jBTT CErc20Delegator",
+   "address": "TUaUHU9Dy8x5yNi1pKnFYqHWojot61Jfto",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -7107,6 +8497,36 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jWBTT CErc20Delegator",
+   "address": "TUY54PVeH6WCcYCd6ZXXoBDsHytN9V5PXt",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1 legacy market: supply and borrow frozen, positions can still unwind",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jWBTC CErc20Delegator",
+   "address": "TVyvpmaVmz25z2GaXBDDjzLZi5iR5dBzGd",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jETHB CErc20Delegator",
+   "address": "TWBxQMb6RD3qmkXUXpNwVCYbL8SHNreru6",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "LayerZero",
    "name": "SendUln302",
    "address": "TWhf9vzMEGmWjn538ymX76sgGN3LxG7mQJ",
@@ -7117,6 +8537,26 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD CLIP_TRX_B",
+   "address": "TWmmZ44tN6UBAD4iEsoZo5qSAZ64E4HDZZ",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jJST CErc20Delegator",
+   "address": "TWQhCXaWz4eHK4Kd1ErSDHjMFPoPc9czts",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "deBridge",
    "name": "DlnSource",
    "address": "TX2Ut1reF59i2WPzsYVoMfA25EkUkavnd5",
@@ -7124,6 +8564,26 @@
    "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "USDD",
+   "name": "USDD Flop",
+   "address": "TX6CM8K1FgS2nnTEjLsKW6TAVSipFXHh5C",
+   "source": "USDD docs https://docs.usdd.io/developers/deployment-addresses (Tron, Ethereum and BNB Chain Mainnet tables; page shows 'Last updated 2 months ago'), read in Claude's Chrome tab 2026-12-09T18:32Z; transcription checked by sha256 against the page",
+   "note": "USDD collateral/auction system",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jUSDDOLD CErc20Delegator",
+   "address": "TX7kybeP6UwTBRHLNPYmswFESHfyjm9bAS",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1 legacy market: supply and borrow frozen, positions can still unwind",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -7147,6 +8607,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend usdtVault",
+   "address": "TXejU9jmd1ooQyY3Zmpo15yN7MjSFYUESg",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V2 (deprecated) (deprecated)",
    "address": "TXF1xDbVGdxFGbovmmmXvBGu8ZiE3Lq4mR",
@@ -7154,6 +8624,16 @@
    "note": "The page lists it as a deprecated mainnet address without saying whether it was the factory or the router.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend jUSDT CErc20Delegator",
+   "address": "TXJgMdjVX5dKiQaUi9QobwNxtSQaFqccvd",
+   "source": "JustLend contracts.json https://docs.justlend.org/developers/contracts.json (networks.mainnet; generated from github.com/justlend/mcp-server-justlend), read in Claude's Chrome tab 2026-12-09 between 18:30Z and 18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V1",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",
@@ -7174,6 +8654,16 @@
    "note": "Relay Settlement Protocol",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "JustLend",
+   "name": "JustLend MoolahVaultFactoryProxy",
+   "address": "TYoUEF2jB5WdTSVKRTmbUtC9iieVUPY1XK",
+   "source": "JustLend docs https://docs.justlend.org/developers/deployed_contracts/ (Supply and Borrow Market V2; bStock on BSC), read in Claude's Chrome tab 2026-12-09T18:31Z; transcription checked by sha256 against the page",
+   "note": "JustLend V2 (Moolah)",
+   "basis": "owner-published",
+   "kind": "lending"
   },
   {
    "network": "tron-mainnet",

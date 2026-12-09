@@ -1271,6 +1271,84 @@
    "status": "current",
    "logo_key": "0x",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
+  },
+  {
+   "address": "0xBA4EEE20F434bC3908A0B18DA496348657133A7E",
+   "network": "polygon-mainnet",
+   "owner": "Rhino.fi",
+   "kind": "bridge",
+   "name": "Rhino.fi bridge contract",
+   "basis": "owner-published",
+   "source": "rhino.fi docs https://docs.rhino.fi/general/contract-addresses, read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:28-18:30Z",
+   "status": "current",
+   "logo_key": "rhinofi",
+   "note": "Rhino.fi"
+  },
+  {
+   "address": "0x653f25dc641544675338CB47057f8ea530c69B78",
+   "network": "polygon-mainnet",
+   "owner": "Orbiter Finance",
+   "kind": "bridge",
+   "name": "Orbiter OrbiterRouterV3",
+   "basis": "owner-published",
+   "source": "Orbiter Finance docs https://docs.orbiter.finance/developer/smart-contract (Mainnet table; page shows 'Last updated 1 year ago'), read in Claude's Chrome tab 2026-12-09 between 18:28Z and 18:30Z; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:28-18:30Z",
+   "status": "current",
+   "logo_key": "orbiter",
+   "note": "Orbiter Finance. Orbiter makers (the wallets that fill transfers) are not on this page"
+  },
+  {
+   "address": "0xB1ED8d3b5059b3281D43306cC9D043cE8B22599b",
+   "network": "polygon-mainnet",
+   "owner": "Balancer",
+   "kind": "router",
+   "name": "Balancer V2 BalancerRelayer",
+   "basis": "owner-published",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:3xZ",
+   "status": "current",
+   "logo_key": "balancer",
+   "note": "Balancer v2"
+  },
+  {
+   "address": "0xe4f1878eC9710846E2B529C1b5037F8bA94583b1",
+   "network": "polygon-mainnet",
+   "owner": "Balancer",
+   "kind": "router",
+   "name": "Balancer V2 BalancerRelayer",
+   "basis": "owner-published",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:3xZ",
+   "status": "current",
+   "logo_key": "balancer",
+   "note": "Balancer v2"
+  },
+  {
+   "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+   "network": "polygon-mainnet",
+   "owner": "Balancer",
+   "kind": "pool-manager",
+   "name": "Balancer V2 Vault",
+   "basis": "owner-published",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:3xZ",
+   "status": "current",
+   "logo_key": "balancer",
+   "note": "Balancer v2"
+  },
+  {
+   "address": "0xFc8a407Bba312ac761D8BFe04CE1201904842B76",
+   "network": "polygon-mainnet",
+   "owner": "Balancer",
+   "kind": "factory",
+   "name": "Balancer V2 WeightedPoolFactory",
+   "basis": "owner-published",
+   "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:3xZ",
+   "status": "current",
+   "logo_key": "balancer",
+   "note": "Balancer v2"
   }
  ]
 }
