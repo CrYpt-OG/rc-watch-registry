@@ -5,10 +5,14 @@ The output is the same every time for the same networks/ files (no clock in it),
 refuse a dist/ that does not match a fresh build.
   - dex-factories.json: entries of kind factory or pool-manager.
   - known-routers.json: every other kind (routers, Permit2, launchpads, pools and the rest), so RC Watch can name them.
+  - exchanges.json: exchange wallets (cex, cex-hot, cex-cold), kept OUT of known-routers.json: RC Watch treats a known
+    router as plumbing (not followable, no tier glow), and an exchange wallet is not plumbing. RC Watch does not read
+    exchanges.json yet.
   - A deprecated entry keeps its name with " (deprecated)" after it."""
 import json, pathlib, sys
 
 FACTORY_KINDS = {"factory", "pool-manager"}
+CEX_KINDS = {"cex", "cex-hot", "cex-cold"}
 
 def load(root):
     ents, upd = [], []
@@ -21,10 +25,13 @@ def build(root="."):
     ents, upd = load(root)
     rule = "Owner-published, or the chain's official explorer name tag. Aggregator labels are leads only."
     head = {"version": f"registry {upd}", "updated": upd, "built_from": "rc-watch-registry networks/ (tools/build.py)", "rule": rule}
-    routers, factories = [], []
+    routers, factories, exchanges = [], [], []
     for e in ents:
         name = e["name"] + (" (deprecated)" if e.get("status") == "deprecated" else "")
-        if e["kind"] in FACTORY_KINDS:
+        if e["kind"] in CEX_KINDS:
+            exchanges.append({"network": e["network"], "owner": e["owner"], "name": name, "kind": e["kind"], "address": e["address"],
+                              "basis": e["basis"], "source": e["source"], "logo_key": e.get("logo_key", ""), "note": e.get("note", "")})
+        elif e["kind"] in FACTORY_KINDS:
             factories.append({"network": e["network"], "dex": e.get("dex") or e["owner"], "kind": e.get("version", ""),
                               "read": e.get("read", ""), "address": e["address"], "source": e["source"], "tier": e.get("tier", "")})
         else:
@@ -32,7 +39,8 @@ def build(root="."):
                             "source": e["source"], "note": e.get("note", ""), "basis": e["basis"], "kind": e["kind"]})
     key = lambda x: (x["network"], x["address"].lower())
     out = {"known-routers.json": {"schema": "rc-watch-known-routers/1", **head, "entries": sorted(routers, key=key)},
-           "dex-factories.json": {"schema": "rc-watch-dex-factories/1", **head, "entries": sorted(factories, key=key)}}
+           "dex-factories.json": {"schema": "rc-watch-dex-factories/1", **head, "entries": sorted(factories, key=key)},
+           "exchanges.json": {"schema": "rc-watch-exchanges/1", **head, "entries": sorted(exchanges, key=key)}}
     return {k: json.dumps(v, indent=1, ensure_ascii=False) + "\n" for k, v in out.items()}
 
 def main(root="."):

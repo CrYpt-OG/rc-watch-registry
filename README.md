@@ -12,6 +12,7 @@ RC Watch names a node on its maps only when it knows what the address is. This r
 | **Never** | Exchange deposit wallets, scheme or case wallets, people |
 | **Basis** | `owner-published` (the owner's own docs, repo or site) or `explorer-tag` (the chain's official explorer name tag) |
 | **Leads only** | Aggregator labels (Arkham, OKLink, DeBank, CoinGecko and the like) never make an entry on their own |
+| **Attribution** | An `explorer-tag` entry names its explorer in `source`. Keep that attribution when you reuse it |
 
 ## Files
 
@@ -19,6 +20,7 @@ RC Watch names a node on its maps only when it knows what the address is. This r
 |---|---|
 | `networks/<network>.json` | One file per network, e.g. `tron-mainnet.json` |
 | `dist/known-routers.json` · `dist/dex-factories.json` | Built from `networks/` for RC Watch's Check for updates. Never edit by hand |
+| `dist/exchanges.json` | Exchange wallets, built from `networks/`, kept apart from the routers. Never edit by hand |
 | `tools/build.py` | Rebuilds `dist/`. Run `python tools/build.py` after any change to `networks/` |
 | `tools/check.py` | The checker. Run `python tools/check.py` before every commit. It refuses a `dist/` that does not match a fresh build |
 
@@ -29,7 +31,7 @@ RC Watch names a node on its maps only when it knows what the address is. This r
 | `address` | Full address, checksummed (EIP-55 on EVM, base58check on TRON) |
 | `network` | Same as the file name |
 | `owner` · `name` | Who runs it, and its own name for the contract |
-| `kind` | router · bridge · factory · pool · pool-manager · position-manager · permit2 · quoter · lens · launchpad · lending · issuer · cex-hot · cex-cold |
+| `kind` | router · bridge · factory · pool · pool-manager · position-manager · permit2 · quoter · lens · launchpad · lending · issuer · cex · cex-hot · cex-cold. `cex` is an exchange wallet whose tag states no role; its `name` is the tag as written |
 | `basis` · `source` · `read_at` | Why it is in, the page it came from, when that page was read (UTC) |
 | `status` | `current`, or `deprecated` when the owner says so. Deprecated entries stay, so old transactions still get a name |
 | `logo_key` · `hex` · `note` | Logo name in RC Watch, the 0x form of a TRON address, anything else worth knowing |
