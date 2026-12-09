@@ -1,0 +1,2 @@
+# Keep every text file with LF line endings, on every PC, so local copies hash the same as GitHub.
+* text=auto eol=lf
