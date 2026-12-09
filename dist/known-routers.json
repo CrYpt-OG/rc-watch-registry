@@ -43897,6 +43897,36 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Black Hole Address(1)",
+   "name": "Black Hole Address(1)",
+   "address": "T9yD14Nj9j7xAB4dbGeiX9h8unkKLxmGkn",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Black Hole Address(1)\". Found by TRONSCAN search (black hole); account",
+   "basis": "explorer-tag",
+   "kind": "burn"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Black Hole Address(2)",
+   "name": "Black Hole Address(2)",
+   "address": "T9yD14Nj9j7xAB4dbGeiX9h8unkKT76qbH",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Black Hole Address(2)\". Found by TRONSCAN search (black hole); account",
+   "basis": "explorer-tag",
+   "kind": "burn"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Black Hole Address(dead)",
+   "name": "Black Hole Address(dead)",
+   "address": "T9yD14Nj9j7xAB4dbGeiX9h8upfCg3PBbY",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Black Hole Address(dead)\". Found by TRONSCAN search (black hole); account",
+   "basis": "explorer-tag",
+   "kind": "burn"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "USDD",
    "name": "USDD CLIP_PSM_USDT_A",
    "address": "T9yEgaPQT9Z6jsF1Rd2nisf1bpwpXNAFqE",
@@ -43967,6 +43997,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Kraken",
+   "name": "Kraken",
+   "address": "TBsyKdNsCKNXLgvneeUJ3rbXgWSgk6paTM",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN shows this account as a Super Representative \"Kraken\" with the website https://www.kraken.com/institutions/staking. Found by TRONSCAN search (staking,stake); account",
+   "basis": "explorer-tag",
+   "kind": "staking"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "USDD",
    "name": "USDD MCD_PSM_USDT_A",
    "address": "TBXW4hS5KYjjbJXDpnrPf4zhkLwrpUjbyz",
@@ -43974,6 +44014,16 @@
    "note": "USDD PSM (Peg Stability Module)",
    "basis": "owner-published",
    "kind": "pool"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 11",
+   "address": "TBZdyd7dhAQZ1eYJFizh3EpnqEbmmnpVpd",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 11\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -43994,6 +44044,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "StakeBowlNode",
+   "name": "StakeBowlNode",
+   "address": "TCqca3v9CDSydN4bWr3u79yEyYdmbxa54Y",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN shows this account as a Super Representative \"StakeBowlNode\" with the website https://stakebowl.io. Found by TRONSCAN search (stake); account",
+   "basis": "explorer-tag",
+   "kind": "staking"
   },
   {
    "network": "tron-mainnet",
@@ -44024,6 +44084,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "BTTC",
+   "name": "BTTC: Root Chain Manager Proxy",
+   "address": "TDgrSuii9e7HLfY1DhEBxkcFa3vrLgS3Gx",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"BTTC: Root Chain Manager Proxy\", name \"RootChainManagerProxy\". Found by TRONSCAN search (bttc); contract",
+   "basis": "explorer-tag",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -44077,6 +44147,26 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "BitTorrent",
+   "name": "BitTorrent：Stake Manager Proxy",
+   "address": "TEpjT8xbAe3FPCPFziqFfEjLVXaw9NbGXj",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"BitTorrent：Stake Manager Proxy\", name \"StakeManagerProxy\". Found by TRONSCAN search (stake); contract",
+   "basis": "explorer-tag",
+   "kind": "staking"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN",
+   "name": "SUN: Staker Simple Stand Alone",
+   "address": "TEWQKz9Rzn4rtNPgcChKW4C7vC5BayJFrT",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"SUN: Staker Simple Stand Alone\", name \"SunStakerSimpleStandAlone\". Found by TRONSCAN search (stake); contract",
+   "basis": "explorer-tag",
+   "kind": "staking"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Wormhole",
    "name": "Wormhole Core",
    "address": "TFfcfVDaHZNUYZ1nAv3oqgiPeSqpDEUzzD",
@@ -44094,6 +44184,16 @@
    "note": "JustLend V1",
    "basis": "owner-published",
    "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "LayerZero",
+   "name": "LayerZero: Blocked Message Library",
+   "address": "TFRhHJW3K65cFT6UXbELfCUNMiEsmEcaGC",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"LayerZero: Blocked Message Library\", name \"CreatedByContract\". Found by TRONSCAN search (layerzero); contract",
+   "basis": "explorer-tag",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -44197,6 +44297,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Symbiosis Finance",
+   "name": "Symbiosis Finance: OnchainSwapV3",
+   "address": "THMt71Mxx9ffvmMkLRkTsTcxF9sj3PW418",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Symbiosis Finance: OnchainSwapV3\", name \"OnchainSwapV3\". Found by TRONSCAN search (symbiosis); contract",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "JustLend",
    "name": "JustLend trxVault",
    "address": "THpxp8RpCUGk55dV7oL1LfxDeP9QvouxmM",
@@ -44267,6 +44377,26 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 7",
+   "address": "TJv4fNuJj8xPjfdehmMSBNRNv8CQHgttfj",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 7\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 8",
+   "address": "TJVTK7mH3WG1oLAL8fipDVGSMaBGcZPj7z",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 8\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "USDD",
    "name": "USDD CLIP_TRX_A",
    "address": "TK9Ng6QqNVvyhWcWAiEasZ1HqE7bxgNayA",
@@ -44294,6 +44424,26 @@
    "note": "JustLend V1",
    "basis": "owner-published",
    "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "BITXSTAKING",
+   "name": "BITXSTAKING",
+   "address": "TKHDVDgkb6XGS4cHX7nNFy74zswy5Vxr2a",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN shows this account as a Super Representative \"BITXSTAKING\" with the website http://bitxstaking.com. Found by TRONSCAN search (staking); account",
+   "basis": "explorer-tag",
+   "kind": "staking"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "BinanceStaking",
+   "name": "BinanceStaking",
+   "address": "TKPepDpU2FfagEFRy4eaN2MTevWjpzDNmT",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN shows this account as a Super Representative \"BinanceStaking\" with the website https://www.binance.com/en/staking. Found by TRONSCAN search (staking); account",
+   "basis": "explorer-tag",
+   "kind": "staking"
   },
   {
    "network": "tron-mainnet",
@@ -44337,6 +44487,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 5",
+   "address": "TLduoeKcJTjCuxFTkXUCegprfTDXznnU4n",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 5\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "JustLend",
    "name": "JustLend jBTC CErc20Delegator",
    "address": "TLeEu311Cbw63BcmMHDgDLu7fnk9fqGcqT",
@@ -44367,6 +44527,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Blackhole",
+   "name": "Black hole",
+   "address": "TLsV52sRDL79HXGGm9yzwKibb6BeruhUzy",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Black hole\", name \"Blackhole\". Found by TRONSCAN search (black hole); account",
+   "basis": "explorer-tag",
+   "kind": "burn"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V3 NonfungiblePositionManager",
    "address": "TLSWrv7eC1AZCXkRjpqMZUmvgd99cj7pPF",
@@ -44374,6 +44544,46 @@
    "note": "",
    "basis": "owner-published",
    "kind": "position-manager"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "LayerZero",
+   "name": "LayerZero: Tron EndpointV2",
+   "address": "TLw8tyzdGvBQAJ8udJaqW3gUeB6FanjBZZ",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"LayerZero: Tron EndpointV2\", name \"OptimizedTransparentUpgradeableP\". Found by TRONSCAN search (layerzero); contract",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "LayerZero",
+   "name": "LayerZero: DeadDVN",
+   "address": "TLWecFvAHbEKpB6P6yAsQs83ssR8kWzJN6",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"LayerZero: DeadDVN\", name \"DeadDVN\". Found by TRONSCAN search (layerzero); contract",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Binance Staking",
+   "name": "Binance Staking",
+   "address": "TLyqzVGLV1srkB7dToTAEqgDSfPtXRJZYH",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN shows this account as a Super Representative \"Binance Staking\" with the website https://www.binance.com/en/staking. Found by TRONSCAN search (staking); account",
+   "basis": "explorer-tag",
+   "kind": "staking"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Allnodes.com ⚡️ 0% fees",
+   "name": "Allnodes.com ⚡️ 0% fees",
+   "address": "TMAqheVWMaNm15UJTNgasEVpJ7YHYiZVZ8",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN shows this account as a Super Representative \"Allnodes.com ⚡️ 0% fees\" with the website https://www.allnodes.com/trx/staking. Found by TRONSCAN search (staking); account",
+   "basis": "explorer-tag",
+   "kind": "staking"
   },
   {
    "network": "tron-mainnet",
@@ -44394,6 +44604,26 @@
    "note": "As above: deprecated, role not stated by the page.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "BTTC",
+   "name": "BTTC:Submit Checkpoint",
+   "address": "TMvs6n9qy1R13CPd1AfxhW41GBG21NSXNj",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"BTTC:Submit Checkpoint\", name \"RootChainProxy\". Found by TRONSCAN search (bttc); contract",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "CCE Cash",
+   "name": "CCE Cash: Cross-chain Exchange",
+   "address": "TMXawuHt4RoYUQ9pynNsyzqpTxxxLKZHsY",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"CCE Cash\", tag \"Cross-chain Exchange\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -44487,6 +44717,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Bridgers",
+   "name": "Bridgers:Cross-chain Bridge",
+   "address": "TPwezUWpEGmFBENNWJHwXHRG1D2NCEEt5s",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Bridgers:Cross-chain Bridge\", name \"Bridgers\". Found by TRONSCAN search (bridge); contract",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "JustLend",
    "name": "JustLend jSUN CErc20Delegator",
    "address": "TPXDpkg9e3eZzxqxAUyke9S4z4pGJBJw9e",
@@ -44563,6 +44803,16 @@
    "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "deBridge DLN",
    "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Butter Network",
+   "name": "Butter Network: SwapAndBridge",
+   "address": "TRXHvKozuwbyRZLyPShscieHfGduwvsBFo",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Butter Network: SwapAndBridge\". Found by TRONSCAN search (bridge); contract",
+   "basis": "explorer-tag",
    "kind": "bridge"
   },
   {
@@ -44647,6 +44897,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 10",
+   "address": "TTMVM6Nzw1H2mNGaQ1tdwwPpgkUnkKnYyZ",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 10\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V4 TickLens",
    "address": "TTuDCMoRaAKGL4V1gmJpmRKpDQz2ZCRQZL",
@@ -44654,6 +44914,26 @@
    "note": "Read-only helper; rarely a transfer party.",
    "basis": "owner-published",
    "kind": "lens"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Symbiosis Finance",
+   "name": "Symbiosis Finance: BridgeV2",
+   "address": "TTzHMqPjzoF1advCbeDc6xZEfxukCQCQn4",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Symbiosis Finance: BridgeV2\", name \"BridgeV2\". Found by TRONSCAN search (bridge,symbiosis); contract",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "BTTC",
+   "name": "BTTC: Cross-Chain Contract",
+   "address": "TU1CmpmWbCrFXqLLqMaKL2Q1d34bJNYLJe",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"BTTC: Cross-Chain Contract\", name \"ERC20PredicateProxy\". Found by TRONSCAN search (bttc,cross-chain); contract",
+   "basis": "explorer-tag",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -44727,6 +45007,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "UnstUSDTProxy",
+   "name": "stUSDT Unstaking",
+   "address": "TURYwFtG6gvpEyPSm55FyjJWpgQQ2rDm5e",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"stUSDT Unstaking\", name \"UnstUSDTProxy\". Found by TRONSCAN search (staking); contract",
+   "basis": "explorer-tag",
+   "kind": "staking"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "JustLend",
    "name": "JustLend jWBTT CErc20Delegator",
    "address": "TUY54PVeH6WCcYCd6ZXXoBDsHytN9V5PXt",
@@ -44734,6 +45024,36 @@
    "note": "JustLend V1 legacy market: supply and borrow frozen, positions can still unwind",
    "basis": "owner-published",
    "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 9",
+   "address": "TUZJK65PWh3P5EEvQ2iciWFgaoX4R7yPG3",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 9\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "MinterProxy",
+   "name": "stUSDT Staking",
+   "address": "TVh1PF9xr4zC5uAqRcCbxF1By6ucp95G4i",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"stUSDT Staking\", name \"MinterProxy\". Found by TRONSCAN search (staking); contract",
+   "basis": "explorer-tag",
+   "kind": "staking"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 3",
+   "address": "TVXxphhFQMAMzPJsdA7CMX9reXtqvYzGNb",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 3\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -44807,6 +45127,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "CYX-Hot-Wallet1",
+   "name": "CYX Finance Bridge Hot Wallet",
+   "address": "TX7KhJCEgpRt136nM1oxNkPMktAEn8xSRe",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"CYX Finance Bridge Hot Wallet\", name \"CYX-Hot-Wallet1\". Found by TRONSCAN search (bridge); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "JustLend",
    "name": "JustLend jUSDDOLD CErc20Delegator",
    "address": "TX7kybeP6UwTBRHLNPYmswFESHfyjm9bAS",
@@ -44877,12 +45207,12 @@
   },
   {
    "network": "tron-mainnet",
-   "owner": "Butternetwork",
-   "name": "Butternetwork (DefiLlama lead)",
+   "owner": "Butter Network",
+   "name": "Butter Network: Bridge",
    "address": "TXsDYB9ovFEFg4cja6gn1t1tpmrnSbYhHA",
-   "source": "DefiLlama bridges-server src/adapters (butternetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
-   "note": "Listed in DefiLlama's bridge adapter(s) butternetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead",
-   "basis": "aggregator-lead",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN tag \"Butter Network: Bridge\". Found by TRONSCAN search (bridge); contract",
+   "basis": "explorer-tag",
    "kind": "bridge"
   },
   {
@@ -44893,6 +45223,16 @@
    "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "Relay Settlement Protocol",
    "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 1",
+   "address": "TY37h5tn5e4cSgW78ggCDLh6tR5BuHXgq7",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 1\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
    "kind": "bridge"
   },
   {
@@ -44914,6 +45254,16 @@
    "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination",
    "basis": "owner-published",
    "kind": "solver"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "HiFiSwap",
+   "name": "HiFiSwap: cross-chain 2",
+   "address": "TZ2abKvkogzJ9i5qL2ohfscDTVKkASP5gi",
+   "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
+   "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 2\". Found by TRONSCAN search (cross-chain); account",
+   "basis": "explorer-tag",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
