@@ -3387,6 +3387,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V3 Thena Router",
+   "address": "0x146c3126932B6908DF8a4e8664f22082A97a0840",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V3', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 a82eb5deb84d; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "Listed under Thena Ecosystem on the V3 tab",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI ReceiverStargateV2",
    "address": "0x1493e7B8d4DfADe0a178dAD9335470337A3a219A",
@@ -3504,6 +3514,16 @@
    "note": "JustLend bStock on BSC (SNDKB vault)",
    "basis": "owner-published",
    "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V2 AlgebraRouter",
+   "address": "0x327Dd3208f0bCF590A66110aCB6e5e6941A4EfA0",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V2', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 7656ec898395; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "Router for concentrated-liquidity swaps",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "bnb-mainnet",
@@ -3677,6 +3697,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V2 ZK Bridge (deprecated)",
+   "address": "0x59B435AbEC064c89EF5e2975E38EdC90884bfAC0",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V2', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 7656ec898395; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "THE token bridge using Polyhedra; marked (old) and struck through",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Across",
    "name": "Across AdminWithdrawManager",
    "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
@@ -3692,6 +3722,16 @@
    "address": "0x5B0EFfA5bA0286cFC099724F8DF6261215c596f5",
    "source": "BitTorrent Chain docs https://doc.bittorrentchain.io/docs/bridge/assets-mapping (mainnet rows; the page covers mintable-asset predicates only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "note": "BTTC PoS bridge, mintable assets. RootChainManager and the main ERC20 predicate are not on this page",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V2 ZK Bridge",
+   "address": "0x5F9d235289da95520d683F6C0E9F495D435C0300",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V2', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 7656ec898395; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "THE token bridge using Polyhedra; marked (active)",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3737,6 +3777,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V3 NonfungiblePositionManager",
+   "address": "0x643B68Bf3f855B8475C0A700b6D1020bfc21d02e",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V3', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 a82eb5deb84d; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "deBridge",
    "name": "DeBridgeRouter",
    "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
@@ -3764,6 +3814,16 @@
    "note": "USDD collateral/auction system",
    "basis": "owner-published",
    "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V2 UniProxy (deprecated)",
+   "address": "0x6B3d98406779DDca311E6C43553773207b506Fa6",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V2', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 7656ec898395; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "Proxy to Gamma vaults; marked (old) and struck through",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "bnb-mainnet",
@@ -3957,6 +4017,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V2 NFT Position Manager",
+   "address": "0xa51ADb08Cbe6Ae398046A23bec013979816B77Ab",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V2', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 7656ec898395; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "Listed under 'Other Algebra contracts'",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Relay",
    "name": "Relay RelayReceiver",
    "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
@@ -4037,6 +4107,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V3 SwapRouter",
+   "address": "0xb85Fdbb78a735584592Df49ED7cD061b01A2e6B7",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V3', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 a82eb5deb84d; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "Algebra swap router",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Relay",
    "name": "Relay Router v3",
    "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
@@ -4114,6 +4194,16 @@
    "note": "Deployed at block 110959889.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA Router V2",
+   "address": "0xd4ae6eCA985340Dd434D38F470aCCce4DC78D109",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V3', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 a82eb5deb84d; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "Classic (Solidly) router; on both the V3 tab ('Router V2') and the V2 tab ('RouterV2')",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "bnb-mainnet",
@@ -4274,6 +4364,16 @@
    "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
    "basis": "owner-published",
    "kind": "solver"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "THENA",
+   "name": "THENA V2 UniProxy",
+   "address": "0xF75c017E3b023a593505e281b565ED35Cc120efa",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V2', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 7656ec898395; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "note": "Proxy to Gamma vaults; marked (active)",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "bnb-mainnet",

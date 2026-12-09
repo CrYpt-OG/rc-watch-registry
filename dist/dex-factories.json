@@ -718,6 +718,24 @@
   },
   {
    "network": "bnb-mainnet",
+   "dex": "THENA",
+   "kind": "V3 (Algebra)",
+   "read": "factory() (confirmed on a live pool 9 Dec: WBNB/USDT 0x9ea0f51fd2133d995cf00229bc523737415ad318)",
+   "address": "0x30055F87716d3DFD0E5198C27024481099fB4A98",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V3', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 a82eb5deb84d; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "tier": ""
+  },
+  {
+   "network": "bnb-mainnet",
+   "dex": "THENA",
+   "kind": "V2 (Algebra)",
+   "read": "factory() (confirmed on a live pool 9 Dec: WBNB/USDT 0xd405b976ac01023c9064024880999fc450a8668b)",
+   "address": "0x306F06C147f064A010530292A1EB6737c3e378e4",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V2', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 7656ec898395; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
+   "tier": ""
+  },
+  {
+   "network": "bnb-mainnet",
    "dex": "LFJ (Trader Joe)",
    "kind": "",
    "read": "",
@@ -759,6 +777,15 @@
    "read": "CLPoolManager (singleton, like V4; RC Watch does not read Infinity yet)",
    "address": "0xa0FfB9c1CE1Fe56963B0321B32E7A0302114058b",
    "source": "https://developer.pancakeswap.finance/contracts/infinity/resources/addresses",
+   "tier": ""
+  },
+  {
+   "network": "bnb-mainnet",
+   "dex": "THENA",
+   "kind": "Classic (Solidly)",
+   "read": "not confirmed on chain (pair 0 0x7e61c053527a7af0c700ad9d2c8207e386273222 did not answer factory())",
+   "address": "0xAFD89d21BdB66d00817d4153E055830B1c2B3970",
+   "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V3', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 a82eb5deb84d; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
    "tier": ""
   },
   {
