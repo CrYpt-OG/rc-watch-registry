@@ -7,6 +7,17 @@
  "entries": [
   {
    "network": "arb-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x0c5BE1c18cf996ebfE62aD94a7Eb7e47BAe39806",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ARB, CHIP, USDC"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -59,6 +70,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x261FcEBfEAD617CE427806F648cE6b7118b8d82B",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ARB, CHIP, PENDLE, USDC"
   },
   {
    "network": "arb-mainnet",
@@ -172,6 +194,17 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x5bAaC52E4b89Bd358d7E57177caF0F0992587e66",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -191,6 +224,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-08-03"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x6ef4f3dD388225b3B93c7D98747B40b11b823AC4",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ARB"
   },
   {
    "network": "arb-mainnet",
@@ -359,6 +403,17 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xB7101cB060f50b2631ea98f3e68e7f39adbC213f",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves (Ceffu custody)",
    "kind": "cex",
@@ -425,6 +480,28 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xdb7340bC3e3f209ff90F963c75DE2C6D1c00A3A3",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xE38bB3123167B76DfB74b76106f3F96D47DaC2b3",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ARB"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -480,6 +557,28 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x0DE2Bc0F6bC3020E62675031451AbEC3aF004Ea5",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x162af7B6E0303BbDdc5044b8bece12012fBCBE20",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX, USDC, XSGD"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -532,6 +631,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x4A61aBC3A4315cc517Efde422C3b2AA8412F27EF",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX, USDC, XSGD"
   },
   {
    "network": "avax-mainnet",
@@ -598,6 +708,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x6eDE5612Fd2e786488F1EfF7Ae7a9BeA6aCb06CA",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
    "network": "avax-mainnet",
@@ -700,6 +821,17 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xA3Fb85C3A2c50D8C0e1Dd7Fa7746F97C9E1D9591",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX, USDC"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -722,6 +854,28 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xaC33308F61C4b5b2a942292Bc1864f6686dA2AF0",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX, XSGD"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xAf160349a28cA048220719992b51883df53461ce",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: USDC"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -730,6 +884,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xbef78124B1BC4aBd488A97Ec6c0f58cD57D74539",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xC0AC2f4A3cF22fD504D8835B07f5acCcfa9b27F9",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX"
   },
   {
    "network": "avax-mainnet",
@@ -766,6 +942,28 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xcFd11f84e4de00dB0F733C07e68B49430F42A834",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xddE80e80b29144c8d49041642D91Fe7c0452ADeb",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX, USDC"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -774,6 +972,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xE620B71ea0392AdbB76a0cF53897672c1e2437Be",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AVAX"
   },
   {
    "network": "avax-mainnet",
@@ -796,6 +1005,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x13c731cB1ECEc87d7Ac867CD7f14502363D58De6",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
    "network": "base-mainnet",
@@ -873,6 +1093,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x4A293Eed8C99c456Ed7f98Ae97491e679F56Ce72",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AERO, AVNT, VIRTUAL, VVV, ZORA"
   },
   {
    "network": "base-mainnet",
@@ -1008,6 +1239,17 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xD009a1C2f169383183D9caBC23ed22A0528DDccD",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves (Ceffu custody)",
    "kind": "cex",
@@ -1027,6 +1269,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xe274C0B274C9f5aE1Ee565C3845B3Dff59661cdA",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
    "network": "base-mainnet",
@@ -1071,6 +1324,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x059f7d011ed8098265005d47780E99bC00E0B192",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
    "network": "bnb-mainnet",
@@ -1481,6 +1745,17 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x72b6238Ff3aEDFF77aDCDdcd5B5e22CAE253dDC8",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -1599,6 +1874,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x9F57E3D02d079B031300f2Ab13A209867EB405eb",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
    "network": "bnb-mainnet",
@@ -1753,6 +2039,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xD1A3A7B8bc5106573FDE73C27080299e92D8Cfb4",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ASTER, BNB, CAKE"
   },
   {
    "network": "bnb-mainnet",
@@ -2020,6 +2317,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x059799F2261d37b829c2850cEe67b5b975432271",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 4",
    "kind": "cex",
@@ -2039,6 +2347,28 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 29\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x08dd6f4d6DCe88f11F964fe811E55F301aD30dDF",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x0A4Ac8b30bB0e477C301135ff9566b2B9D7d9244",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2064,6 +2394,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x1371142344AbE459EA2A5787d1E166B63479bF9C",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x1522900B6daFac587d499a862861C0869Be6E428",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: 1INCH, AAVE, ALPHA, AMP, APE, ARAGON, AUDIO, AXS, BAND, BAT, BLUR, BOBA, CHZ, COMP, CRV, CTSI, CTX, CVX, CXT, DGLD, DYDX, ENA, ENJ, ENS, ETH, EURC, EURCV, EURT, FET, FLOKI, FTM, FTT, GODS, GRT, IMX, INJ, KNC, LDO, LINK, LIT, LMWR, LRC, MANA, MKR, MOG, MPL, NEXO, OMG, ONDO, PAX, PAXG, PEPE, PERP, POL, PYUSD, QNT, RAD, RGT, RLUSD, RLY, RNDR, SAND, SHIB, SKL, SLP, SMT, SNX, STRK, SUSHI, SYRUP, TRAC, TRUF, UMA, UNI, USDC, USDT, UST, VEGA, VEXT, WECAN, WLD, XCHNG, YFI, ZRX"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2072,6 +2424,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x1667574D6Fa214AA5810535E3351f3047D8925a5",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x182E1259eF6Ee45Dc811132eF4Ba5871F1536822",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2094,6 +2468,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x19aE76aF2bC380035ebaD1480afB8EE29923F041",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x1A182Dbf91d594cF8122185Bb85D4f0102c5845f",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2130,6 +2526,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x1f7b76aB2d5c0893D0A7C3Df03698b19d2a179ac",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 15",
    "kind": "cex",
@@ -2152,6 +2559,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x2228e5704B637131A3798A186CAF18366c146f74",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2171,6 +2589,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-09-01"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x273a4db9f7cb388EC216Df8C347F0529b22f4bd8",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2218,6 +2647,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x2b56b639636b246abfe67634eBdb29F09Aa791FB",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2251,6 +2691,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x2E6B9ede9421BD2b2647D3da76E4671ba10Bbd67",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 34",
    "kind": "cex",
@@ -2262,6 +2713,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x30792c8B2A252Efa66878b175A1Af1e6EAf97b6d",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2270,6 +2732,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x31c84a968736fcfE02A9BA274E0FA515A4A6659C",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, ETH, USDT"
   },
   {
    "network": "eth-mainnet",
@@ -2292,6 +2765,28 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 23\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x34D840Ebc5A113F434BAaB7F0EcB53dDE726b625",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x379825F8da776B573A63404A5c499c8a379A131f",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2405,6 +2900,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x48EC5560bFD59b95859965cCE48cC244CFDF6b0c",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: 1INCH, AAVE, ALPHA, AMP, APE, ARAGON, AUDIO, AXS, BAND, BAT, BOBA, CHZ, COMP, CRV, CTSI, CVX, DYDX, ENJ, ENS, ETH, EURC, EURCV, EURT, FET, FLOKI, FTM, FTT, GODS, GRT, IMX, INJ, KNC, LDO, LINK, LRC, MANA, MKR, MPL, NEXO, OMG, ONDO, PAX, PEPE, PERP, PYUSD, RAD, RGT, RLUSD, RLY, RNDR, SAND, SHIB, SKL, SNX, STRK, SUSHI, SYRUP, TRAC, UMA, UNI, USDC, USDT, UST, VEGA, VEXT, WECAN, YFI, ZRX"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 20",
    "kind": "cex",
@@ -2413,6 +2919,28 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 20\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x4a2D57d669f2194Fa7B5DF619cbA9F33CceA26BD",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, APE, AXS, BAT, CHZ, COMP, CRV, ETH, EURCV, FET, GRT, IMX, LDO, LINK, MANA, ONDO, PEPE, RLUSD, SAND, SHIB, SNX, STRK, SYRUP, TRAC, UNI, USDC, USDT, WECAN, ZRX"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x4A32e99cAaDce37C074E15D8C7eD8C29B11c967b",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ENA, LINK, USDC, USDT"
   },
   {
    "network": "eth-mainnet",
@@ -2460,6 +2988,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x4c766dEf136F59f6494f0969B1355882080CF8E0",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH, USDC"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x4cC61DAEd7824Ff8b5081F204e16bEA330C2EEAB",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2504,6 +3054,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x4f90356dbc2286b4BE8cF14738b05E3A9E9c0c7e",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, APE, AXS, BAT, CHZ, COMP, CRV, ENA, ETH, EURC, EURCV, FET, GRT, IMX, LDO, LINK, MANA, ONDO, PEPE, QNT, SAND, SHIB, SNX, STRK, SYRUP, TRAC, UNI, USDC, USDT, WECAN, ZRX"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2523,6 +3084,28 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 33\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x55401dB401A054D6aa5e771379c2A1858260c865",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x559e7711E4041DA2E2eFefE1097d9AB3C8EecF2a",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2548,6 +3131,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x58eAA8177D4309a8BB83205e49a8468cfa799d7E",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x593aebEE9117EEA447279E5973F64C68D8e977a0",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, APE, AXS, BAT, CHZ, COMP, CRV, ETH, FET, GRT, IMX, LINK, MANA, ONDO, PEPE, SAND, SHIB, SNX, TRAC, UNI, USDC, USDT, WECAN, ZRX"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2570,6 +3175,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x5Cb0d91D3155185402774e77E7Ba59f484Db217e",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 42",
    "kind": "cex",
@@ -2578,6 +3194,28 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 42\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x5fcb5727f70a1161FFBD1a6c621E3dceb60dA701",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x5Fe562FCe21b136b20936AA4903A95Af4A4A7D36",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2592,6 +3230,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x6130611F7A65DEB930BD0c0825aF88078fCcED43",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2600,6 +3249,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x63357BE123AB88210620c0Bc068f6214f35Cf218",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH, USDC"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x66c9B6e94F97054Ff10bD005538ADb783Df27996",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x6778C14331251BbbEE71414eDa389dCEF4Bd81b8",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2622,6 +3304,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x6a3eAb9Ee70C82A2B13708041f2C5892bEa6857B",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
    "network": "eth-mainnet",
@@ -2658,6 +3351,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x785Cd67edF6122e2737550F429d91a73D28f753f",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: USDT"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2669,6 +3373,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x7CF32Ff080efdf4066263202048a36F752232BF6",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 22",
    "kind": "cex",
@@ -2677,6 +3392,39 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 22\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x7E677CaCaaE0D465Cfd336869f1F575a48BF012a",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x7e9ca63E3f1c26Fc8fD4AeE1cFcC065B9A107d7a",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x7f604D597c15b2e2F60DC645844f68b1D781b752",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: 1INCH, AAVE, ALPHA, AMP, APE, AUDIO, AXS, BAND, BAT, BILL, BIO, BLUR, BOBA, CAP, CEL, CHZ, COMP, CRV, CTSI, CTX, CVX, CXT, DYDX, EIGEN, ENA, ENJ, ENS, ETH, EURC, EURCV, EURT, FET, FLOKI, FTM, FTT, GALA, GODS, GRT, GUSD, IMX, INJ, KITE, KNC, LDO, LINK, LIT, LMWR, LRC, MANA, MKR, MNT, MOG, MORPHO, MPL, NEXO, OMG, ONDO, PAX, PAXG, PEPE, PERP, POL, PYUSD, QNT, RAD, RE, RGT, RLUSD, RLY, RNDR, SAND, SENT, SHIB, SKL, SKY, SLP, SMT, SNX, SPK, STORJ, STRK, SUSHI, SYRUP, TRAC, TRUF, TURBO, UMA, UNI, USDC, USDG, USDT, UST, VEGA, VEXT, VIRTUAL, WECAN, WLD, WLFI, WOO, XCHNG, XCN, YFI, ZETA, ZK, ZRO, ZRX"
   },
   {
    "network": "eth-mainnet",
@@ -2699,6 +3447,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x8366DCAB4Cc14c826fC9D51bd4c16567bD07B02a",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2746,6 +3505,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x88a4df73aAc310484c60c4C0Ac4904CaB938C20B",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 30",
    "kind": "cex",
@@ -2754,6 +3524,17 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 30\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x896DfEE1AfEb6336e86911Bd5a341C1264E5611A",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: USDT"
   },
   {
    "network": "eth-mainnet",
@@ -2779,6 +3560,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x964771F6dF31EeA2D927Fa71d7bd78e81bcdce05",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: LINK"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 18",
    "kind": "cex",
@@ -2801,6 +3593,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x999d6bBd1DD57E23Ffde246FB2CA7aFd5B36aC37",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x9A9BED3Eb03E386D66f8a29DC67dC29Bbb1ccB72",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2809,6 +3623,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x9dcCE8FfFC06163F2A754A996262c6414dB0116b",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x9feC89e34efaa4FC9f19c02F474c71373e6effe7",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xa07B07e4542BEA95F38c54f39ec25750Ffc3dfCD",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2842,6 +3689,39 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 27\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xa349D1b7E0fA3250c77Aa31A42A37F87E10F5bBA",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xa38b1D7d1aDD762e7a5370dC84c754095017241e",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xa3F74537F048B893D726C173CB322Fd21A28b18A",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, CRV, ENA, ETH, FET, LINK, ONDO, PEPE, SHIB, UNI, USDT, WECAN"
   },
   {
    "network": "eth-mainnet",
@@ -2889,6 +3769,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xA8cFe8De6AeBC9024d180f306793730F7C425A95",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xAb09b0C5C112999BEE4f45e323c4ad2b59638603",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -2897,6 +3799,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xAB7bb7959332888E44d795c6F28eE876a8469EAA",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -2919,6 +3832,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xb5858B92062E4EebAe4f6Cef621F3eA060AfA5E3",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xb66410ae75317FAf13dBa869B6DF7b30892D1E46",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, CRV, ETH, FET, LINK, ONDO, PEPE, QNT, SAND, SHIB, UNI, USDC, USDT, WECAN"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xb6928299bb62226E6Ad3c2dC22E490CdB2033B68",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, APE, AXS, BAND, BAT, CHZ, COMP, CRV, CVX, DYDX, ETH, EURC, EURCV, EURT, FET, FLOKI, GRT, IMX, LDO, LINK, MANA, MPL, NEXO, ONDO, PEPE, PYUSD, RAD, RLUSD, RLY, SAND, SHIB, SNX, STRK, SYRUP, TRAC, UNI, USDC, USDT, VEXT, WECAN, ZRX"
   },
   {
    "network": "eth-mainnet",
@@ -2977,6 +3923,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xC20b79CFf9d2C89bA8aeb9ABf4BfEf0314Ca7bD2",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xC304BD0F391f1ed6d6b3f2845F8E42c550a5ED5B",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance 24",
    "kind": "cex",
@@ -2985,6 +3953,28 @@
    "source": "Etherscan (etherscan.io) name tag \"Binance 24\", label page https://etherscan.io/accounts/label/binance (first 1,000 of >1,000,000 records shown)",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xc5b611f502a0DCF6C3188Fd494061aE29B2baa4f",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xC6A66C0A10EFBA97e6BD0b99Ca7ADd40280f9115",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -3054,6 +4044,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xd02744b3B05Aea06373a7E0CDE443039c6596468",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xd2Ab693E92148b8d3E73c72ff71bD28101ac1d68",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3073,6 +4085,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15. thirdPartyCustodianName: Ceffu"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xd4FCC07a8da7d55599167991D4AB47f976d0A306",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH, USDT"
   },
   {
    "network": "eth-mainnet",
@@ -3131,6 +4154,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xDD7FE457F4dEc4AFec5d7F3284276dB8c5C6dd6b",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3139,6 +4173,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xded0484777450698639115f00A0004bfF45b6736",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -3164,6 +4209,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xe1576685451986e3f93C2fb87CCa3AEC5b5d45D0",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3172,6 +4228,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xe5Cd446e0E4DF139Db80F38840BB617D5CD0D5f8",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -3186,6 +4253,28 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xEC8F9ef3031b0CdF05E42e0Ece8D6397F92595e8",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xEe10D544bF3DefF395679F3CA43fD06163841717",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3194,6 +4283,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xEe7c0Bf91F9Ac8117B490C8e028714aCBCb41364",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xeE9FB7A615cb76b46d26BE6EbC9114a627A81C5B",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAVE, CRV, ENA, ETH, GRT, LINK, ONDO, PEPE, SHIB, UNI, USDC, USDT, ZRX"
   },
   {
    "network": "eth-mainnet",
@@ -3252,6 +4363,17 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xf666814C2Ae92Ca0E06667F80Dac1Eb8a97E48AE",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Binance",
    "name": "Binance: Cold Wallet 20",
    "kind": "cex-cold",
@@ -3271,6 +4393,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xfbb23038Fe6CFa16Aa898d7DbCa7C3269bDAf258",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xFC04Fb6b93e0550F1607D5927d7a4ccaC36c0457",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xfCFEbdD956A9Babd9C687F9Cf599774B7A01a7D3",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "eth-mainnet",
@@ -3296,6 +4451,39 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x2087F8E0d10D8DA46892bcA05a2086a92c0a6F17",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x2B335d129DC50683822294ff55a010134E93FD7E",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x3EcAad319B0624a41Cf29a4ffBE488839343DAd1",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3304,6 +4492,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x4c2eEb203DDC70291e33796527dE4272Ac9fafc1",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH, OP"
   },
   {
    "network": "opt-mainnet",
@@ -3373,6 +4572,28 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x6F0cF3fda2AF7e3c9772AF76bd6B93f7602CA2BE",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x7C43E0270c868D0341c636a38C07e5Ae93908a04",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH, OP, USDC"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3406,6 +4627,28 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x9b705E25dA2c74B6A9a3E0979D3Ff28dF22a9D06",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xa1CfEc0CA3aedf4f7D68A76e924d0AEE54f1c738",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3428,6 +4671,17 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xC873d273Bc18922B6aBaF2d3ecd298A7369694a9",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3436,6 +4690,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xCFf3b3d27676b3BdcA5f75588CA2E3317970bCF9",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "opt-mainnet",
@@ -3502,6 +4767,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x1634fa28597E670fD7116597b9cce050c2E703d1",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH, USDC"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x16EA76163E114d6f369bf02A63063DD18AB84f3e",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "polygon-mainnet",
@@ -3604,6 +4891,17 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x537fa480fb50182674144f583951cE3E426B13F7",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH, USDC"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3623,6 +4921,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x6BCBD8b61A074d2D103fAf5DF5D46125bABf0e6B",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "polygon-mainnet",
@@ -3656,6 +4965,28 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-12-18"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x8cA8e818272CE6eC9F50F64b3E171f5B2Ad32702",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x94165f5B137D4b7DfEaCe0391076E54B5e41DA2D",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
   },
   {
    "network": "polygon-mainnet",
@@ -3769,6 +5100,17 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xeDa0EFd885A53cf5FD78834dd6c6DBEB3c1a75c8",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3801,6 +5143,28 @@
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15"
   },
   {
+   "network": "polygon-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0xFAFEdbBb25f09297fA95Ee3D9Bb461c66ec9fb95",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x02737e49eBBa419cc7Ff09df49cb0326721F4e77",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
    "network": "robinhood-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
@@ -3813,6 +5177,17 @@
   },
   {
    "network": "robinhood-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0x1A18a8b96eac3F980133A18402d04194f1FAA4E7",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAOI, AAPL, ABCL, ADBE, AEHR, AEIS, ALAB, AMAT, AMBA, AMC, AMD, AMKR, AMZN, ANET, APLD, APP, ASML, ASTS, AUR, AVAV, AVGO, AXON, AXTI, BA, BABA, BB, BE, BULL, CASHCAT, CBRS, CCL, CEG, CELH, CIEN, CLOV, CLS, CLSK, COHR, COIN, COST, CRCL, CRDO, CRM, CRWD, CRWV, CSCO, CTSH, CVNA, DDOG, DELL, DJT, DOCN, ELF, ETH, EWT, EWY, F, FICO, FIG, FISV, FIX, FLNC, FLY, FTNT, FUTU, GE, GEV, GLD, GLW, GLXY, GME, GOOGL, HII, HIMS, HPE, HWM, IBM, IBRX, INDA, INFQ, INOD, INTC, INTU, IONQ, IREN, JBL, JNJ, JOBY, KLAC, KSS, KTOS, LHX, LITE, LLY, LMT, LRCX, LULU, LUNR, MDB, META, MOD, MPWR, MRNA, MRVL, MSFT, MSTR, MTSI, MU, MXL, NAVN, NBIS, NET, NFLX, NNE, NOW, NU, NVDA, NVTS, OKLO, ON, ONTO, ORCL, OUST, P, PANW, PATH, PENG, PFE, PL, PLTR, POET, PONS, POWL, PR, PWR, QBTS, QCOM, QQQ, QUBT, RBLX, RCAT, RDDT, RDW, RGTI, RIVN, RKLB, RUN, SCHD, SGOV, SHOP, SHY, SIMO, SKHY, SLS, SLV, SMCI, SMH, SMR, SNAP, SNDK, SNOW, SOFI, SOUN, SOXX, SPCX, SPMO, SPY, TE, TEAM, TEM, TER, TSEM, TSLA, TSM, TTD, TTWO, UMC, UNH, UPS, USAR, USDG, USO, VICR, VRT, VSAT, VST, VTI, WDAY, WDC, WEEK, WULF, WYFI, XLK, XNDU, XOM, ZM, ZS"
+  },
+  {
+   "network": "robinhood-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3821,6 +5196,39 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-09-14"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "0x9d10a7498C51a91722Eb8c7A98ec4864696b71a3",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xaA0cA471583902CF6c02F5512cb25E41f40aB964",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: ETH"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "0xC21319d710fE3A0FFc29A4079D67A91c18EE6c95",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AAOI, AAPL, ABCL, ADBE, AEHR, AEIS, ALAB, AMAT, AMBA, AMC, AMD, AMKR, AMZN, ANET, ANT, APLD, APP, ASML, ASTS, AUR, AVAV, AVGO, AXON, AXTI, BA, BABA, BB, BE, BMNR, BULL, CBRS, CCL, CEG, CELH, CIEN, CLOV, CLS, CLSK, COHR, COIN, COST, CRCL, CRDO, CRM, CRWD, CRWV, CSCO, CTSH, CVNA, DDOG, DELL, DIS, DJT, DOCN, ELF, ETH, EWT, EWY, F, FICO, FIG, FISV, FIX, FLNC, FLY, FTNT, FUTU, GDX, GE, GEV, GLD, GLW, GLXY, GME, GOOGL, HII, HIMS, HPE, HWM, IBM, IBRX, INDA, INFQ, INOD, INTC, INTU, IONQ, IREN, JBL, JNJ, JOBY, JPM, KLAC, KSS, KTOS, LHX, LITE, LLY, LMT, LRCX, LULU, LUNR, MCD, MDB, META, MOD, MPWR, MRNA, MRVL, MSFT, MSTR, MTSI, MU, MXL, NAVN, NBIS, NET, NFLX, NNE, NOW, NU, NVDA, NVTS, OKLO, ON, ONTO, ORCL, OUST, P, PANW, PATH, PENG, PFE, PL, PLTR, POET, POWL, PR, PWR, PYPL, QBTS, QCOM, QQQ, QUBT, RBLX, RCAT, RDDT, RDW, RGTI, RIVN, RKLB, RUN, SCHD, SGOV, SHOP, SHY, SIMO, SKHY, SLS, SLV, SMCI, SMH, SMR, SNAP, SNDK, SNOW, SOFI, SOUN, SOXX, SPCX, SPMO, SPY, TE, TEAM, TEM, TER, TSEM, TSLA, TSM, TTD, TTEQ, TTWO, UBER, UMC, UNH, UPS, USAR, USDG, USO, V, VICR, VRT, VSAT, VST, VTI, WDAY, WDC, WEEK, WULF, WYFI, XLK, XNDU, XOM, ZM, ZS"
   },
   {
    "network": "tron-mainnet",
@@ -3934,6 +5342,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "TF77EjTzgZRvwjcvJTWKtcu5Nt1Dj1rLpB",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -3942,6 +5361,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-09-21"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "TGd1fRuWyfEu4omd3PcPghr7sqmS9zvRtF",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
    "network": "tron-mainnet",
@@ -4096,6 +5526,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2025-10-15. thirdPartyCustodianName: Ceffu"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Backpack",
+   "name": "Backpack: Wallets",
+   "kind": "cex",
+   "address": "TLxb4uoV9EedCe4CzPZhPqVbCEUGvuipuX",
+   "basis": "owner-published",
+   "source": "Backpack's own wallets feed https://api.backpack.exchange/api/v1/wallets (found via DefiLlama-Adapters projects/backpack), read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 8ce5ad743f34 (90 rows)",
+   "logo_key": "backpack",
+   "note": "Listed by Backpack in its wallets feed; the feed gives address and blockchain only, no hot, cold or deposit role"
   },
   {
    "network": "tron-mainnet",
@@ -4297,6 +5738,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "TW9u5ZrKFpYEhCCoQo7nKfnag58otD8aeY",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: TRX"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -4319,6 +5771,17 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "TXAQUS6mYFoCqBtFLF6Q7Q99TGHWiyiwBz",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: TRX, USDT"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Binance",
    "name": "Binance: Proof of Reserves",
    "kind": "cex",
@@ -4338,6 +5801,17 @@
    "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
    "logo_key": "binance",
    "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-01"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Bitstamp",
+   "name": "Bitstamp: Wallet Transparency",
+   "kind": "cex",
+   "address": "TZ4hJJSjmKAszcAVe2zS5sRu6tSaZfdhFH",
+   "basis": "owner-published",
+   "source": "Bitstamp's own wallet transparency feed https://www.bitstamp.net/api/v2/wallet_transparency/ (found via DefiLlama-Adapters projects/bitstamp), all pages read in Claude's Chrome tab 2026-12-09T20:2xZ; saved file sha256 e1df38edc3f3 (3,189 rows, last_update 2026-12-09T00:00Z)",
+   "logo_key": "bitstamp",
+   "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: TRX"
   }
  ]
 }
