@@ -741,6 +741,32 @@
    "status": "current",
    "logo_key": "relay",
    "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains"
+  },
+  {
+   "address": "0x0670F1aa5D1D9b13970335Bf749BA198C28Be99b",
+   "network": "robinhood-mainnet",
+   "owner": "Binance",
+   "kind": "cex",
+   "name": "Binance: Proof of Reserves",
+   "basis": "owner-published",
+   "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
+   "read_at": "2026-12-09T19:4xZ",
+   "status": "current",
+   "logo_key": "binance",
+   "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-11-11"
+  },
+  {
+   "address": "0x39525d91FfdcC126f052eeFEd6735FdA72ad1deE",
+   "network": "robinhood-mainnet",
+   "owner": "Binance",
+   "kind": "cex",
+   "name": "Binance: Proof of Reserves",
+   "basis": "owner-published",
+   "source": "Binance's own Proof of Reserves address feed https://www.binance.com/bapi/apex/v1/public/apex/market/por/address (found via DefiLlama-Adapters projects/binance), read in Claude's Chrome tab 2026-12-09T19:4xZ; saved file sha256 616b88e49514 (1,210 rows)",
+   "read_at": "2026-12-09T19:4xZ",
+   "status": "current",
+   "logo_key": "binance",
+   "note": "Listed by Binance as a reserve address; the feed does not say hot, cold or deposit. Feed createTime 2026-09-14"
   }
  ]
 }
