@@ -1514,6 +1514,84 @@
    "status": "current",
    "logo_key": "layerzero",
    "note": "LayerZero V2"
+  },
+  {
+   "address": "0x77b2043768d28E9C9aB44E1aBfC95944bcE57931",
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "kind": "bridge",
+   "name": "Stargate V2 ETH native pool",
+   "basis": "owner-published",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:20Z",
+   "status": "current",
+   "logo_key": "stargate",
+   "note": "Stargate V2 (assetId 13, type NATIVE)"
+  },
+  {
+   "address": "0x6d6620eFa72948C5f68A3C8646d58C00d3f4A980",
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "kind": "bridge",
+   "name": "Stargate V2 TokenMessaging",
+   "basis": "owner-published",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:20Z",
+   "status": "current",
+   "logo_key": "stargate",
+   "note": "Stargate V2"
+  },
+  {
+   "address": "0x783129E4d7bA0Af0C896c239E57C06DF379aAE8c",
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "kind": "bridge",
+   "name": "Stargate V2 EURC pool",
+   "basis": "owner-published",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:20Z",
+   "status": "current",
+   "logo_key": "stargate",
+   "note": "Stargate V2 (assetId 23, type POOL)"
+  },
+  {
+   "address": "0xc026395860Db2d07ee33e05fE50ed7bD583189C7",
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "kind": "bridge",
+   "name": "Stargate V2 USDC pool",
+   "basis": "owner-published",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:20Z",
+   "status": "current",
+   "logo_key": "stargate",
+   "note": "Stargate V2 (assetId 1, type POOL)"
+  },
+  {
+   "address": "0x933597a323Eb81cAe705C5bC29985172fd5A3973",
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "kind": "bridge",
+   "name": "Stargate V2 USDT pool",
+   "basis": "owner-published",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:20Z",
+   "status": "current",
+   "logo_key": "stargate",
+   "note": "Stargate V2 (assetId 2, type POOL)"
+  },
+  {
+   "address": "0x268Ca24DAefF1FaC2ed883c598200CcbB79E931D",
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "kind": "bridge",
+   "name": "Stargate V2 mETH pool",
+   "basis": "owner-published",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:20Z",
+   "status": "current",
+   "logo_key": "stargate",
+   "note": "Stargate V2 (assetId 22, type POOL)"
   }
  ]
 }

@@ -77,6 +77,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 TokenMessaging",
+   "address": "0x19cFCE47eD54a88614648DC3f19A5980097007dD",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "LayerZero",
    "name": "EndpointV2",
    "address": "0x1a44076050125825900e736c501f859c50fE728c",
@@ -367,6 +377,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 ETH native pool",
+   "address": "0xA45B5130f36CDcA45667738e2a258AB09f4A5f7F",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 13, type NATIVE)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Uniswap",
    "name": "DutchV3OrderReactor",
    "address": "0xB274d5F4b833b61B340b654d600A864fB604a87c",
@@ -497,6 +517,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDC pool",
+   "address": "0xe8CDF27AcD73a434D661C84887215F7598e7d0d3",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 1, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageV2",
    "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
@@ -584,6 +614,26 @@
    "note": "source is 1inch's own SDK code, not a docs table",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDt pool",
+   "address": "0x12dC9256Acc9895B076f6638D628382881e62CeE",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 2, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 TokenMessaging",
+   "address": "0x17E450Be3Ba9557F2378E20d64AD417E59Ef9A34",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "avax-mainnet",
@@ -724,6 +774,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDC pool",
+   "address": "0x5634c4a5FEd09819E3c46D86A965Dd9447d86e47",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 1, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "avax-mainnet",
@@ -1217,6 +1277,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDC pool",
+   "address": "0x27a16dc786820B16E5c9028b75B99F6f604b5d26",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 1, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 TokenMessengerV2",
    "address": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
@@ -1292,6 +1362,16 @@
    "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 58360917.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 TokenMessaging",
+   "address": "0x5634c4a5FEd09819E3c46D86A965Dd9447d86e47",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1577,6 +1657,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 ETH native pool",
+   "address": "0xdc181Bd607330aeeBEF6ea62e03e5e1Fb4B6F7C7",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 13, type NATIVE)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 TokenMinter (deprecated)",
    "address": "0xe45B133ddc64bE80252b0e9c75A8E74EF280eEd6",
@@ -1704,6 +1794,16 @@
    "note": "source is 1inch's own SDK code, not a docs table",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDT pool",
+   "address": "0x138EB30f73BC423c6455C53df6D89CB01d9eBc63",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 2, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -1837,6 +1937,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 TokenMessaging",
+   "address": "0x6E3d884C96d640526F273C61dfcF08915eBd7e2B",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Uniswap",
    "name": "PositionManager",
    "address": "0x7A4a5c919aE2541AeD11041A1AEeE68f1287f95b",
@@ -1874,6 +1984,16 @@
    "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDC pool",
+   "address": "0x962Bd449E630b0d928f308Ce63f1A21F02576057",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 1, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -2137,6 +2257,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 mETH pool",
+   "address": "0x268Ca24DAefF1FaC2ed883c598200CcbB79E931D",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 22, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositCCTP",
    "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
@@ -2307,11 +2437,41 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 TokenMessaging",
+   "address": "0x6d6620eFa72948C5f68A3C8646d58C00d3f4A980",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 TokenMessengerWithFees",
    "address": "0x71f54F818671cD0D7ea140Da213e5C8b5C92a408",
    "source": "https://developers.circle.com/cctp/references/contract-addresses",
    "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 ETH native pool",
+   "address": "0x77b2043768d28E9C9aB44E1aBfC95944bcE57931",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 13, type NATIVE)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 EURC pool",
+   "address": "0x783129E4d7bA0Af0C896c239E57C06DF379aAE8c",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 23, type POOL)",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2384,6 +2544,16 @@
    "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDT pool",
+   "address": "0x933597a323Eb81cAe705C5bC29985172fd5A3973",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 2, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "eth-mainnet",
@@ -2472,6 +2642,16 @@
    "address": "0xBd3fa81B58Ba92a82136038B25aDec7066af3155",
    "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
    "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDC pool",
+   "address": "0xc026395860Db2d07ee33e05fE50ed7bD583189C7",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 1, type POOL)",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3057,6 +3237,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDC pool",
+   "address": "0xcE8CcA271Ebc0533920C83d39F417ED6A0abB7D0",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 1, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDeposit",
    "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
@@ -3087,11 +3277,31 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 ETH native pool",
+   "address": "0xe8CDF27AcD73a434D661C84887215F7598e7d0d3",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 13, type NATIVE)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageV2",
    "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
    "source": "https://developers.circle.com/cctp/references/contract-addresses",
    "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 TokenMessaging",
+   "address": "0xF1fCb4CBd57B67d683972A59B6a7b1e2E8Bf27E6",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3357,6 +3567,16 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 TokenMessaging",
+   "address": "0x6CE9bf8CDaB780416AD1fd87b318A077D2f50EaC",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 TokenMessengerWithFees",
    "address": "0x71f54F818671cD0D7ea140Da213e5C8b5C92a408",
@@ -3442,6 +3662,16 @@
    "address": "0x9966fD5432ba1D085D23D4cda8fd6188d796D722",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 88235333.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Stargate",
+   "name": "Stargate V2 USDC pool",
+   "address": "0x9Aa02D4Fae7F58b8E8f34c66E756cC734DAc7fe4",
+   "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
+   "note": "Stargate V2 (assetId 1, type POOL)",
    "basis": "owner-published",
    "kind": "bridge"
   },
