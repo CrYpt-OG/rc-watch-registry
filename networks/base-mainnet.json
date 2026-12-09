@@ -2184,6 +2184,97 @@
    "status": "current",
    "logo_key": "bitstamp",
    "note": "Listed by Bitstamp in its wallet transparency feed; no hot, cold or deposit role given. Currencies in the feed: AERO, AVNT, VIRTUAL, VVV, ZORA"
+  },
+  {
+   "address": "0x0dB6ffB36e26958CFa53cBe6D767f3cc7ba595d7",
+   "network": "base-mainnet",
+   "owner": "OKX",
+   "kind": "cex",
+   "name": "OKX: Proof of Reserves (Non Staking)",
+   "basis": "owner-published",
+   "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
+   "read_at": "2026-12-09T20:4xZ",
+   "status": "current",
+   "logo_key": "okx",
+   "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH-BASE. The file does not say hot, cold or deposit"
+  },
+  {
+   "address": "0x17fE9197970454875dF742A74b74Ed5f984B645a",
+   "network": "base-mainnet",
+   "owner": "OKX",
+   "kind": "cex",
+   "name": "OKX: Proof of Reserves (Non Staking)",
+   "basis": "owner-published",
+   "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
+   "read_at": "2026-12-09T20:4xZ",
+   "status": "current",
+   "logo_key": "okx",
+   "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: USDC-BASE. The file does not say hot, cold or deposit"
+  },
+  {
+   "address": "0x39591E7c099A379FD7b349EbFeCaeEF439c40454",
+   "network": "base-mainnet",
+   "owner": "OKX",
+   "kind": "cex",
+   "name": "OKX: Proof of Reserves (Non Staking)",
+   "basis": "owner-published",
+   "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
+   "read_at": "2026-12-09T20:4xZ",
+   "status": "current",
+   "logo_key": "okx",
+   "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: ETH-BASE. The file does not say hot, cold or deposit"
+  },
+  {
+   "address": "0x846A268268E4B561763e042b0E8e237BcCF734F3",
+   "network": "base-mainnet",
+   "owner": "OKX",
+   "kind": "cex",
+   "name": "OKX: Proof of Reserves (Non Staking)",
+   "basis": "owner-published",
+   "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
+   "read_at": "2026-12-09T20:4xZ",
+   "status": "current",
+   "logo_key": "okx",
+   "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: USDC-BASE. The file does not say hot, cold or deposit"
+  },
+  {
+   "address": "0xc8802fEaB2FaFb48B7d1aDe77e197002c210f391",
+   "network": "base-mainnet",
+   "owner": "OKX",
+   "kind": "cex",
+   "name": "OKX: Proof of Reserves (Non Staking)",
+   "basis": "owner-published",
+   "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
+   "read_at": "2026-12-09T20:4xZ",
+   "status": "current",
+   "logo_key": "okx",
+   "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: USDC-BASE. The file does not say hot, cold or deposit"
+  },
+  {
+   "address": "0xca2E105dE6DC1F4f16D0Fed5bDce72156a2F6390",
+   "network": "base-mainnet",
+   "owner": "OKX",
+   "kind": "cex",
+   "name": "OKX: Proof of Reserves (Non Staking)",
+   "basis": "owner-published",
+   "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
+   "read_at": "2026-12-09T20:4xZ",
+   "status": "current",
+   "logo_key": "okx",
+   "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: USDC-BASE. The file does not say hot, cold or deposit"
+  },
+  {
+   "address": "0xD170b23974C0ac399FE8Cd6Df5F491856F807245",
+   "network": "base-mainnet",
+   "owner": "OKX",
+   "kind": "cex",
+   "name": "OKX: Proof of Reserves (Non Staking)",
+   "basis": "owner-published",
+   "source": "OKX's own Proof of Reserves Reserves file por_csv_2026110100_V1.zip (report 508756245, 1 Nov 2026) from okx.com/en-gb/proof-of-reserves/download, sha256 93095583a31e; picked where DefiLlama-Adapters projects/okex (82c5994d1bec) also lists the address",
+   "read_at": "2026-12-09T20:4xZ",
+   "status": "current",
+   "logo_key": "okx",
+   "note": "Signed in OKX's file with the message \"I am an OKX address\". Coins listed: USDC-BASE. The file does not say hot, cold or deposit"
   }
  ]
 }
