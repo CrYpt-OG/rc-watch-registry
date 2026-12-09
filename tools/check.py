@@ -2,7 +2,7 @@
 """rc-watch-registry checker. Run from the repository root:  python tools/check.py
 Checks every networks/*.json file and exits non-zero on any fault:
   - the file shape (schema, network, entries) and every entry's required fields;
-  - kind, basis and status are from the allowed lists;
+  - kind, basis and status are from the allowed lists; an aggregator-lead name ends "(<aggregator> lead)";
   - each address's checksum: base58check for TRON (T...), EIP-55 for EVM (0x...);
   - the entry's network matches its file; no address twice in a file;
   - dist/ matches a fresh build from networks/ (tools/build.py).
@@ -11,8 +11,9 @@ import hashlib, json, pathlib, sys
 
 KINDS = {"router", "bridge", "factory", "pool", "pool-manager", "position-manager", "permit2", "quoter", "lens",
          "launchpad", "lending", "issuer", "cex", "cex-hot", "cex-cold",
-         "gas-supplier", "solver"}
-BASES = {"owner-published", "explorer-tag"}
+         "gas-supplier", "solver", "mixer", "staking", "burn"}
+BASES = {"owner-published", "explorer-tag", "aggregator-lead"}
+AGGREGATORS = ("DefiLlama", "Arkham", "OKLink", "DeBank", "CoinGecko")  # an aggregator-lead name ends "(<aggregator> lead)"
 STATUS = {"current", "deprecated"}
 REQUIRED = ("address", "network", "owner", "kind", "name", "basis", "source", "read_at", "status")
 
@@ -82,6 +83,8 @@ def check_file(path):
         if e.get("kind") not in KINDS: faults.append(f"{where}: kind {e.get('kind')!r} not allowed")
         if e.get("basis") not in BASES: faults.append(f"{where}: basis {e.get('basis')!r} not allowed")
         if e.get("status") not in STATUS: faults.append(f"{where}: status {e.get('status')!r} not allowed")
+        if e.get("basis") == "aggregator-lead" and not any(str(e.get("name", "")).endswith(f"({g} lead)") for g in AGGREGATORS):
+            faults.append(f"{where}: an aggregator-lead name must end with '(<aggregator> lead)'")
         a = str(e.get("address", ""))
         ok = tron_ok(a) if net.startswith("tron") else eip55_ok(a)
         if not ok: faults.append(f"{where}: checksum fails")

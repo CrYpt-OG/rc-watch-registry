@@ -23,7 +23,7 @@ def load(root):
 
 def build(root="."):
     ents, upd = load(root)
-    rule = "Owner-published, or the chain's official explorer name tag. Aggregator labels are leads only."
+    rule = "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins."
     head = {"version": f"registry {upd}", "updated": upd, "built_from": "rc-watch-registry networks/ (tools/build.py)", "rule": rule}
     routers, factories, exchanges = [], [], []
     for e in ents:
