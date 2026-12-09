@@ -1462,6 +1462,58 @@
    "status": "current",
    "logo_key": "binance",
    "note": ""
+  },
+  {
+   "address": "0x1a44076050125825900e736c501f859c50fE728c",
+   "network": "eth-mainnet",
+   "owner": "LayerZero",
+   "kind": "bridge",
+   "name": "EndpointV2",
+   "basis": "owner-published",
+   "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30101)",
+   "read_at": "2026-12-09T18:1xZ",
+   "status": "current",
+   "logo_key": "layerzero",
+   "note": "LayerZero V2"
+  },
+  {
+   "address": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
+   "network": "eth-mainnet",
+   "owner": "LayerZero",
+   "kind": "bridge",
+   "name": "SendUln302",
+   "basis": "owner-published",
+   "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30101)",
+   "read_at": "2026-12-09T18:1xZ",
+   "status": "current",
+   "logo_key": "layerzero",
+   "note": "LayerZero V2"
+  },
+  {
+   "address": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+   "network": "eth-mainnet",
+   "owner": "LayerZero",
+   "kind": "bridge",
+   "name": "ReceiveUln302",
+   "basis": "owner-published",
+   "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30101)",
+   "read_at": "2026-12-09T18:1xZ",
+   "status": "current",
+   "logo_key": "layerzero",
+   "note": "LayerZero V2"
+  },
+  {
+   "address": "0x173272739Bd7Aa6e4e214714048a9fE699453059",
+   "network": "eth-mainnet",
+   "owner": "LayerZero",
+   "kind": "bridge",
+   "name": "Executor",
+   "basis": "owner-published",
+   "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30101)",
+   "read_at": "2026-12-09T18:1xZ",
+   "status": "current",
+   "logo_key": "layerzero",
+   "note": "LayerZero V2"
   }
  ]
 }

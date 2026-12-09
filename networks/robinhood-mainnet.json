@@ -325,6 +325,58 @@
    "status": "current",
    "logo_key": "across",
    "note": "Chain 4663 (Robinhood) in the owner's file."
+  },
+  {
+   "address": "0x6F475642a6e85809B1c36Fa62763669b1b48DD5B",
+   "network": "robinhood-mainnet",
+   "owner": "LayerZero",
+   "kind": "bridge",
+   "name": "EndpointV2",
+   "basis": "owner-published",
+   "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30416)",
+   "read_at": "2026-12-09T18:1xZ",
+   "status": "current",
+   "logo_key": "layerzero",
+   "note": "LayerZero V2"
+  },
+  {
+   "address": "0xC39161c743D0307EB9BCc9FEF03eeb9Dc4802de7",
+   "network": "robinhood-mainnet",
+   "owner": "LayerZero",
+   "kind": "bridge",
+   "name": "SendUln302",
+   "basis": "owner-published",
+   "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30416)",
+   "read_at": "2026-12-09T18:1xZ",
+   "status": "current",
+   "logo_key": "layerzero",
+   "note": "LayerZero V2"
+  },
+  {
+   "address": "0xe1844c5D63a9543023008D332Bd3d2e6f1FE1043",
+   "network": "robinhood-mainnet",
+   "owner": "LayerZero",
+   "kind": "bridge",
+   "name": "ReceiveUln302",
+   "basis": "owner-published",
+   "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30416)",
+   "read_at": "2026-12-09T18:1xZ",
+   "status": "current",
+   "logo_key": "layerzero",
+   "note": "LayerZero V2"
+  },
+  {
+   "address": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
+   "network": "robinhood-mainnet",
+   "owner": "LayerZero",
+   "kind": "bridge",
+   "name": "Executor",
+   "basis": "owner-published",
+   "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30416)",
+   "read_at": "2026-12-09T18:1xZ",
+   "status": "current",
+   "logo_key": "layerzero",
+   "note": "LayerZero V2"
   }
  ]
 }
