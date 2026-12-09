@@ -7202,6 +7202,19 @@
    "status": "current",
    "logo_key": "",
    "note": "BaseScan label(s): Wormhole"
+  },
+  {
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "network": "base-mainnet",
+   "owner": "OpenOcean",
+   "kind": "router",
+   "name": "OpenOcean: Exchange V2",
+   "basis": "explorer-tag",
+   "source": "BaseScan address page basescan.org/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "read_at": "2026-12-09T22:5xZ",
+   "status": "current",
+   "logo_key": "openocean",
+   "note": "BaseScan public name tag as written"
   }
  ]
 }

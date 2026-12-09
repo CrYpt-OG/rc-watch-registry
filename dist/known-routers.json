@@ -2017,6 +2017,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "OpenOcean",
+   "name": "OpenOcean: Exchange V2",
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "source": "Arbiscan address page arbiscan.io/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "note": "Arbiscan public name tag as written",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Multichain",
    "name": "Multichain: Router V6",
    "address": "0x650Af55D5877F289837c30b94af91538a7504b76",
@@ -5737,6 +5747,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "OpenOcean",
+   "name": "OpenOcean: Exchange V2",
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "source": "SnowScan address page snowscan.xyz/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "note": "SnowScan public name tag as written",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Across",
    "name": "Across PermissionedMulticallHandler",
    "address": "0x64A14B477d16F1E9D490B00218ada0c142C885dd",
@@ -9124,6 +9144,16 @@
    "note": "Listed in DefiLlama's bridge adapter(s) memebridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead",
    "basis": "aggregator-lead",
    "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "OpenOcean",
+   "name": "OpenOcean: Exchange V2",
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "source": "BaseScan address page basescan.org/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "note": "BaseScan public name tag as written",
+   "basis": "explorer-tag",
+   "kind": "router"
   },
   {
    "network": "base-mainnet",
@@ -13924,6 +13954,16 @@
    "note": "Orbiter Finance",
    "basis": "owner-published",
    "kind": "pool"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "OpenOcean",
+   "name": "OpenOcean: Exchange V2",
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "source": "BscScan address page bscscan.com/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "note": "BscScan public name tag as written",
+   "basis": "explorer-tag",
+   "kind": "router"
   },
   {
    "network": "bnb-mainnet",
@@ -23954,6 +23994,16 @@
    "note": "Etherscan label(s): Lido",
    "basis": "explorer-tag",
    "kind": "staking"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "OpenOcean",
+   "name": "OpenOcean: Exchange V2",
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "source": "Etherscan address page etherscan.io/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "note": "Etherscan public name tag as written",
+   "basis": "explorer-tag",
+   "kind": "router"
   },
   {
    "network": "eth-mainnet",
@@ -36317,6 +36367,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "OpenOcean",
+   "name": "OpenOcean: Exchange V2",
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "source": "OP Mainnet Etherscan address page optimistic.etherscan.io/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "note": "OP Mainnet Etherscan public name tag as written",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Stargate",
    "name": "Stargate: Treasurer V1",
    "address": "0x644abb1e17291b4403966119d15Ab081e4a487e9",
@@ -40484,6 +40544,16 @@
    "note": "Listed in DefiLlama's bridge adapter(s) memebridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead",
    "basis": "aggregator-lead",
    "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "OpenOcean",
+   "name": "OpenOcean: Exchange V2",
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "source": "PolygonScan address page polygonscan.com/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "note": "PolygonScan public name tag as written",
+   "basis": "explorer-tag",
+   "kind": "router"
   },
   {
    "network": "polygon-mainnet",

@@ -7316,6 +7316,19 @@
    "status": "current",
    "logo_key": "",
    "note": "Listed in DefiLlama's bridge adapter(s) usdt0 under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
+  },
+  {
+   "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+   "network": "opt-mainnet",
+   "owner": "OpenOcean",
+   "kind": "router",
+   "name": "OpenOcean: Exchange V2",
+   "basis": "explorer-tag",
+   "source": "OP Mainnet Etherscan address page optimistic.etherscan.io/address/0x6352a56caadC4F1E25CD6c75970Fa768A3304e64, page title \"OpenOcean: Exchange V2\", read in Claude's Chrome tab on 9 Dec 2026",
+   "read_at": "2026-12-09T22:5xZ",
+   "status": "current",
+   "logo_key": "openocean",
+   "note": "OP Mainnet Etherscan public name tag as written"
   }
  ]
 }
