@@ -97,6 +97,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V3",
+   "address": "0x0D05a7D3448512B78fa8A9e46c4872C88C4a0D05",
+   "source": "Odos GitHub odos-xyz/odos-router-v3 README, Deployments ('deployed at 0x0D05… on all supported EVM chains'), read in Claude's Chrome tab 2026-12-09T19:3xZ; contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "One address on every EVM chain Odos supports; this network confirmed by its contract code, not by a per-chain list",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Across",
    "name": "Across MulticallHandler",
    "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
@@ -737,6 +747,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V2",
+   "address": "0xa669e7A0d4b3e4Fa48af2dE86BD4CD7126Be4e13",
+   "source": "Odos GitHub odos-xyz/odos-router-v2 README, Chain Deployments > Mainnets table, read in Claude's Chrome tab 2026-12-09T19:3xZ (docs.odos.xyz and api.odos.xyz were down, Cloudflare 1033/530); contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Balancer",
    "name": "Balancer V3 BatchRouter",
    "address": "0xaD89051bEd8d96f045E8912aE1672c6C0bF8a85E",
@@ -1212,6 +1232,16 @@
    "address": "0x0C8f71D19f87c0bD1b9baD2484EcC3388D5DbB98",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
    "note": "Balancer v3",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V3",
+   "address": "0x0D05a7D3448512B78fa8A9e46c4872C88C4a0D05",
+   "source": "Odos GitHub odos-xyz/odos-router-v3 README, Deployments ('deployed at 0x0D05… on all supported EVM chains'), read in Claude's Chrome tab 2026-12-09T19:3xZ; contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "One address on every EVM chain Odos supports; this network confirmed by its contract code, not by a per-chain list",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -1737,6 +1767,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V2",
+   "address": "0x88de50B233052e4Fb783d4F6db78Cc34fEa3e9FC",
+   "source": "Odos GitHub odos-xyz/odos-router-v2 README, Chain Deployments > Mainnets table, read in Claude's Chrome tab 2026-12-09T19:3xZ (docs.odos.xyz and api.odos.xyz were down, Cloudflare 1033/530); contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
@@ -2247,6 +2287,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V3",
+   "address": "0x0D05a7D3448512B78fa8A9e46c4872C88C4a0D05",
+   "source": "Odos GitHub odos-xyz/odos-router-v3 README, Deployments ('deployed at 0x0D05… on all supported EVM chains'), read in Claude's Chrome tab 2026-12-09T19:3xZ; contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "One address on every EVM chain Odos supports; this network confirmed by its contract code, not by a per-chain list",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Across",
    "name": "Across MulticallHandler",
    "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
@@ -2314,6 +2364,16 @@
    "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V2",
+   "address": "0x19cEeAd7105607Cd444F5ad10dd51356436095a1",
+   "source": "Odos GitHub odos-xyz/odos-router-v2 README, Chain Deployments > Mainnets table, read in Claude's Chrome tab 2026-12-09T19:3xZ (docs.odos.xyz and api.odos.xyz were down, Cloudflare 1033/530); contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "base-mainnet",
@@ -3307,6 +3367,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V3",
+   "address": "0x0D05a7D3448512B78fa8A9e46c4872C88C4a0D05",
+   "source": "Odos GitHub odos-xyz/odos-router-v3 README, Deployments ('deployed at 0x0D05… on all supported EVM chains'), read in Claude's Chrome tab 2026-12-09T19:3xZ; contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "One address on every EVM chain Odos supports; this network confirmed by its contract code, not by a per-chain list",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Across",
    "name": "Across MulticallHandler",
    "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
@@ -3882,6 +3952,16 @@
    "address": "0x8189AFcC5B73Dc90600FeE92e5267Aff1D192884",
    "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V2",
+   "address": "0x89b8AA89FDd0507a99d334CBe3C808fAFC7d850E",
+   "source": "Odos GitHub odos-xyz/odos-router-v2 README, Chain Deployments > Mainnets table, read in Claude's Chrome tab 2026-12-09T19:3xZ (docs.odos.xyz and api.odos.xyz were down, Cloudflare 1033/530); contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -4514,6 +4594,16 @@
    "note": "USDD collateral/auction system",
    "basis": "owner-published",
    "kind": "lending"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V3",
+   "address": "0x0D05a7D3448512B78fa8A9e46c4872C88C4a0D05",
+   "source": "Odos GitHub odos-xyz/odos-router-v3 README, Deployments ('deployed at 0x0D05… on all supported EVM chains'), read in Claude's Chrome tab 2026-12-09T19:3xZ; contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "One address on every EVM chain Odos supports; this network confirmed by its contract code, not by a per-chain list",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "eth-mainnet",
@@ -5497,6 +5587,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V2",
+   "address": "0xCf5540fFFCdC3d510B18bFcA6d2b9987b0772559",
+   "source": "Odos GitHub odos-xyz/odos-router-v2 README, Chain Deployments > Mainnets table, read in Claude's Chrome tab 2026-12-09T19:3xZ (docs.odos.xyz and api.odos.xyz were down, Cloudflare 1033/530); contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDeposit",
    "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
@@ -5794,6 +5894,16 @@
    "note": "Rhino.fi",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V3",
+   "address": "0x0D05a7D3448512B78fa8A9e46c4872C88C4a0D05",
+   "source": "Odos GitHub odos-xyz/odos-router-v3 README, Deployments ('deployed at 0x0D05… on all supported EVM chains'), read in Claude's Chrome tab 2026-12-09T19:3xZ; contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "One address on every EVM chain Odos supports; this network confirmed by its contract code, not by a per-chain list",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "opt-mainnet",
@@ -6407,6 +6517,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V2",
+   "address": "0xCa423977156BB05b13A2BA3b76Bc5419E2fE9680",
+   "source": "Odos GitHub odos-xyz/odos-router-v2 README, Chain Deployments > Mainnets table, read in Claude's Chrome tab 2026-12-09T19:3xZ (docs.odos.xyz and api.odos.xyz were down, Cloudflare 1033/530); contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Relay",
    "name": "Relay ApprovalProxy v3",
    "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
@@ -6717,6 +6837,16 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V3",
+   "address": "0x0D05a7D3448512B78fa8A9e46c4872C88C4a0D05",
+   "source": "Odos GitHub odos-xyz/odos-router-v3 README, Deployments ('deployed at 0x0D05… on all supported EVM chains'), read in Claude's Chrome tab 2026-12-09T19:3xZ; contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "One address on every EVM chain Odos supports; this network confirmed by its contract code, not by a per-chain list",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Across",
    "name": "Across MulticallHandler",
    "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
@@ -6904,6 +7034,16 @@
    "note": "Relay Settlement Protocol",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Odos",
+   "name": "Odos Router V2",
+   "address": "0x4E3288c9ca110bCC82bf38F09A7b425c095d92Bf",
+   "source": "Odos GitHub odos-xyz/odos-router-v2 README, Chain Deployments > Mainnets table, read in Claude's Chrome tab 2026-12-09T19:3xZ (docs.odos.xyz and api.odos.xyz were down, Cloudflare 1033/530); contract code present on this network (eth_getCode, 9 Dec)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "polygon-mainnet",

@@ -1794,6 +1794,32 @@
    "status": "deprecated",
    "logo_key": "thena",
    "note": "THE token bridge using Polyhedra; marked (old) and struck through"
+  },
+  {
+   "address": "0x89b8AA89FDd0507a99d334CBe3C808fAFC7d850E",
+   "network": "bnb-mainnet",
+   "owner": "Odos",
+   "kind": "router",
+   "name": "Odos Router V2",
+   "basis": "owner-published",
+   "source": "Odos GitHub odos-xyz/odos-router-v2 README, Chain Deployments > Mainnets table, read in Claude's Chrome tab 2026-12-09T19:3xZ (docs.odos.xyz and api.odos.xyz were down, Cloudflare 1033/530); contract code present on this network (eth_getCode, 9 Dec)",
+   "read_at": "2026-12-09T19:3xZ",
+   "status": "current",
+   "logo_key": "odos",
+   "note": ""
+  },
+  {
+   "address": "0x0D05a7D3448512B78fa8A9e46c4872C88C4a0D05",
+   "network": "bnb-mainnet",
+   "owner": "Odos",
+   "kind": "router",
+   "name": "Odos Router V3",
+   "basis": "owner-published",
+   "source": "Odos GitHub odos-xyz/odos-router-v3 README, Deployments ('deployed at 0x0D05… on all supported EVM chains'), read in Claude's Chrome tab 2026-12-09T19:3xZ; contract code present on this network (eth_getCode, 9 Dec)",
+   "read_at": "2026-12-09T19:3xZ",
+   "status": "current",
+   "logo_key": "odos",
+   "note": "One address on every EVM chain Odos supports; this network confirmed by its contract code, not by a per-chain list"
   }
  ]
 }
