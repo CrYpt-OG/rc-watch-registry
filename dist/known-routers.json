@@ -7,6 +7,36 @@
  "entries": [
   {
    "network": "arb-mainnet",
+   "owner": "0x",
+   "name": "0x CrossChainFactory",
+   "address": "0x00000000000000304861c3aDfb80dd5ebeC96325",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "0x",
+   "name": "0x ForwardingMultiCall",
+   "address": "0x00000000000000CF9E3c5A26621af382fA17f24f",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "0x",
+   "name": "0x AllowanceHolder",
+   "address": "0x0000000000001fF3684f28c67538d4D072C22734",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Uniswap",
    "name": "Permit2",
    "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
@@ -32,6 +62,36 @@
    "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 443402146.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Receiver",
+   "address": "0x050e198E36A73a1e32F15C3afC58C4506d82f657",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Relay",
+   "name": "Relay ERC20Router v3.2",
+   "address": "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Token Bridge (WTT)",
+   "address": "0x0b2402144Bb366A632D14B83F244D2e0e21bD39c",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Wrapped Token Transfers",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -64,6 +124,36 @@
    "note": "source is 1inch's own SDK code, not a docs table",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Chainlink",
+   "name": "CCIP Router",
+   "address": "0x141fa059441E0ca23ce184B6A78bafD2A517DdE8",
+   "source": "Chainlink documentation repo smartcontractkit/documentation src/config/data/ccip/v1_2_0/mainnet/chains.json (the source of docs.chain.link/ccip/directory/mainnet), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page (chainSelector 4949039107694359620)",
+   "note": "Chainlink CCIP Router v1.2.0",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverStargateV2",
+   "address": "0x1493e7B8d4DfADe0a178dAD9335470337A3a219A",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -157,6 +247,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "0x2dfaDAB8266483beD9Fd9A292Ce56596a2D1378D",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "LayerZero",
    "name": "Executor",
    "address": "0x31CAe3B7fB82d847621859fb1585353c5720660D",
@@ -174,6 +274,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV4",
+   "address": "0x33b255b5db44A78c34381f89f1a454bc0Ef49871",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI GasZipPeriphery",
+   "address": "0x363d698649cd04f9692Ab86e8365b227c1ee859d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverChainflip",
+   "address": "0x37F584941242C8eada60bd6D8480cC0B6E36a0Cf",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -207,6 +337,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolPeriphery",
    "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
@@ -222,6 +362,36 @@
    "address": "0x4ee15342d6Deb297c3A2aA7CFFd451f788675F53",
    "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "0x5215E9fd223BC909083fbdB2860213873046e45d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3.2",
+   "address": "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "0x5741A7FfE7c39Ca175546a54985fA79211290b51",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -244,6 +414,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "0x61eF2e01E603aEB5Cd96F9eC9AE76cc6A68f6cF9",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -297,6 +487,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDEXAggregator",
+   "address": "0x8189AFcC5B73Dc90600FeE92e5267Aff1D192884",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageTransmitterV2",
    "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
@@ -322,6 +522,16 @@
    "address": "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb",
    "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Permit2Proxy",
+   "address": "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -387,6 +597,46 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "0xa5f208e072434bC67592E4C49C1B991BA79BCA46",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Relay",
+   "name": "Relay RelayReceiver",
+   "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "0xB0210dE78E28e2633Ca200609D9f528c13c26cD9",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Uniswap",
    "name": "DutchV3OrderReactor",
    "address": "0xB274d5F4b833b61B340b654d600A864fB604a87c",
@@ -394,6 +644,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Relay",
+   "name": "Relay Router v3",
+   "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFuelFeeCollector",
+   "address": "0xc02FFcdD914DbA646704439c6090BAbaD521d04C",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -447,6 +717,26 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV3",
+   "address": "0xca6e6B692F568055adA0bF72A06D1EBbC938Fb23",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3",
+   "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositSpokePool",
    "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
@@ -474,6 +764,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "position-manager"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "0xDe2b920506EE931a6A2ABDF566526220214FBbAE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "arb-mainnet",
@@ -507,6 +807,26 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "0xe6ee2a573047598B2452a879F2188B31d0442dbF",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 TokenMinter (deprecated)",
    "address": "0xE7Ed1fa7f45D05C508232aa32649D89b73b8bA48",
@@ -537,11 +857,31 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Across",
    "name": "Across UniswapV3 SwapAndBridge",
    "address": "0xF633b72A4C2Fb73b77A379bf72864A825aD35b6D",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 211175481.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/arbitrum.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/arbitrum.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -554,6 +894,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "0x",
+   "name": "0x CrossChainFactory",
+   "address": "0x00000000000000304861c3aDfb80dd5ebeC96325",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "0x",
+   "name": "0x ForwardingMultiCall",
+   "address": "0x00000000000000CF9E3c5A26621af382fA17f24f",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "0x",
+   "name": "0x AllowanceHolder",
+   "address": "0x0000000000001fF3684f28c67538d4D072C22734",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "avax-mainnet",
@@ -587,6 +957,36 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Receiver",
+   "address": "0x050e198E36A73a1e32F15C3afC58C4506d82f657",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Relay",
+   "name": "Relay ERC20Router v3.2",
+   "address": "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Token Bridge (WTT)",
+   "address": "0x0e082F06FF657D94310cB8cE8B0D9a04541d8052",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Wrapped Token Transfers",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Across",
    "name": "Across SponsoredCCTPSrcPeriphery",
    "address": "0x1037A21a30aEfF90c269b01c3933eB9a5285d9b8",
@@ -617,11 +1017,31 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Stargate",
    "name": "Stargate V2 USDt pool",
    "address": "0x12dC9256Acc9895B076f6638D628382881e62CeE",
    "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
    "note": "Stargate V2 (assetId 2, type POOL)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverStargateV2",
+   "address": "0x1493e7B8d4DfADe0a178dAD9335470337A3a219A",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -687,6 +1107,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI GasZipPeriphery",
+   "address": "0x1e5637e6bE93D50bB8eFa70D219d06291dcF5284",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 Message (deprecated)",
    "address": "0x21F337db7A718F23e061262470Af8c1Fd01232D1",
@@ -714,6 +1144,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "0x2dfaDAB8266483beD9Fd9A292Ce56596a2D1378D",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "avax-mainnet",
@@ -757,6 +1197,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolPeriphery",
    "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
@@ -767,6 +1217,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "0x5215E9fd223BC909083fbdB2860213873046e45d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Pangolin",
    "name": "V3 SwapRouter",
    "address": "0x5485A0751a249225D3bA2f6f296551507e22547f",
@@ -774,6 +1234,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "0x54a8e5f9c4CbA08F9943965859F6c34eAF03E26c",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3.2",
+   "address": "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "avax-mainnet",
@@ -794,6 +1274,16 @@
    "note": "Deployed at block 90294593.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "0x5741A7FfE7c39Ca175546a54985fA79211290b51",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "avax-mainnet",
@@ -847,6 +1337,26 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDEXAggregator",
+   "address": "0x6140b987d6B51Fd75b66C3B07733Beb5167c42fc",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "0x61eF2e01E603aEB5Cd96F9eC9AE76cc6A68f6cF9",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Across",
    "name": "Across PermissionedMulticallHandler",
    "address": "0x64A14B477d16F1E9D490B00218ada0c142C885dd",
@@ -874,6 +1384,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "avax-mainnet",
@@ -947,6 +1467,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Permit2Proxy",
+   "address": "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "KyberSwap",
    "name": "AggregationExecutorProxy",
    "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
@@ -977,6 +1507,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Patcher",
+   "address": "0x98dE828723F8aC654B79b8A1BB8E1E5D737F4F42",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Pharaoh",
    "name": "Router",
    "address": "0x9CEE04bDcE127DA7E448A333f006DEFb3d5e38cC",
@@ -992,6 +1532,46 @@
    "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 90408451.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "0xa2712aEecbff8a1542c78Cf49C4fE4CE4B09E1dB",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Relay",
+   "name": "Relay RelayReceiver",
+   "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "0xB0210dE78E28e2633Ca200609D9f528c13c26cD9",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1017,6 +1597,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Relay",
+   "name": "Relay Router v3",
+   "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Uniswap",
    "name": "SwapRouter02",
    "address": "0xbb00FF08d01D300023C629E8fFfFcb65A5a578cE",
@@ -1037,6 +1627,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFuelFeeCollector",
+   "address": "0xc02FFcdD914DbA646704439c6090BAbaD521d04C",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Pharaoh",
    "name": "SwapRouter",
    "address": "0xc8B8fCbDb5C019D7802fFb0b39603395D7d3915c",
@@ -1044,6 +1644,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3",
+   "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "avax-mainnet",
@@ -1062,6 +1672,16 @@
    "address": "0xD4FdB0930AE127721379D128d9896c88526371E2",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 90408391.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "0xDe2b920506EE931a6A2ABDF566526220214FBbAE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1087,11 +1707,51 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageV2",
    "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
    "source": "https://developers.circle.com/cctp/references/contract-addresses",
    "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Chainlink",
+   "name": "CCIP Router",
+   "address": "0xF4c7E640EdA248ef95972845a62bdC74237805dB",
+   "source": "Chainlink documentation repo smartcontractkit/documentation src/config/data/ccip/v1_2_0/mainnet/chains.json (the source of docs.chain.link/ccip/directory/mainnet), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page (chainSelector 6433500567565415381)",
+   "note": "Chainlink CCIP Router v1.2.0",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/avalanche.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/avalanche.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1122,6 +1782,36 @@
    "address": "0xff2BEFC4ff86CB0f3e8D3d9D6200B7A05BF5D93d",
    "source": "https://docs.phar.gg/pages/contract-addresses",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "0x",
+   "name": "0x CrossChainFactory",
+   "address": "0x00000000000000304861c3aDfb80dd5ebeC96325",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "0x",
+   "name": "0x ForwardingMultiCall",
+   "address": "0x00000000000000CF9E3c5A26621af382fA17f24f",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "0x",
+   "name": "0x AllowanceHolder",
+   "address": "0x0000000000001fF3684f28c67538d4D072C22734",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -1187,11 +1877,31 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Relay",
+   "name": "Relay ERC20Router v3.2",
+   "address": "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Across",
    "name": "Across SpokePool",
    "address": "0x09aea4b2242abC8bb4BB78D537A67a245A7bEC64",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 2164878.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "0x0A6d96E7f4D7b96CFE42185DF61E64d255c12DFf",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1224,6 +1934,26 @@
    "note": "source is 1inch's own SDK code, not a docs table",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverStargateV2",
+   "address": "0x1493e7B8d4DfADe0a178dAD9335470337A3a219A",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -1307,6 +2037,26 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV4",
+   "address": "0x33b255b5db44A78c34381f89f1a454bc0Ef49871",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI GasZipPeriphery",
+   "address": "0x363d698649cd04f9692Ab86e8365b227c1ee859d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolVerifier",
    "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
@@ -1357,11 +2107,51 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "0x4DaC9d1769b9b304cb04741DCDEb2FC14aBdF110",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolPeriphery",
    "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 58360917.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "0x5215E9fd223BC909083fbdB2860213873046e45d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3.2",
+   "address": "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1394,6 +2184,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "0x61eF2e01E603aEB5Cd96F9eC9AE76cc6A68f6cF9",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -1447,6 +2257,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "0x74a55CaDb12501A3707E9F3C5dfd8b563C6A5940",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Uniswap",
    "name": "PositionManager",
    "address": "0x7C5f5A4bBd8fD63184577525326123B519429bDc",
@@ -1477,6 +2297,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDEXAggregator",
+   "address": "0x8189AFcC5B73Dc90600FeE92e5267Aff1D192884",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageTransmitterV2",
    "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
@@ -1497,6 +2327,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Chainlink",
+   "name": "CCIP Router",
+   "address": "0x881e3A65B4d4a04dD529061dd0071cf975F58bCD",
+   "source": "Chainlink documentation repo smartcontractkit/documentation src/config/data/ccip/v1_2_0/mainnet/chains.json (the source of docs.chain.link/ccip/directory/mainnet), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page (chainSelector 15971525489660198786)",
+   "note": "Chainlink CCIP Router v1.2.0",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "PancakeSwap",
    "name": "V2 Router",
    "address": "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb",
@@ -1504,6 +2344,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Token Bridge (WTT)",
+   "address": "0x8d2de8d2f73F1F4cAB472AC9A881C9b123C79627",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Wrapped Token Transfers",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -1517,11 +2367,31 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Permit2Proxy",
+   "address": "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "KyberSwap",
    "name": "AggregationExecutorProxy",
    "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
    "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
    "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Patcher",
+   "address": "0x98dE828723F8aC654B79b8A1BB8E1E5D737F4F42",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -1547,11 +2417,31 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Relay",
+   "name": "Relay RelayReceiver",
+   "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 MessageTransmitter (deprecated)",
    "address": "0xAD09780d193884d503182aD4588450C416D6F9D4",
    "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
    "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1577,6 +2467,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Relay",
+   "name": "Relay Router v3",
+   "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Across",
    "name": "Across UniswapV3 SwapAndBridge",
    "address": "0xbcfbCE9D92A516e3e7b0762AE218B4194adE34b4",
@@ -1597,11 +2497,51 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "0xbebdb6C8ddC678FfA9f8748f85C815C556Dd8ac6",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFuelFeeCollector",
+   "address": "0xc02FFcdD914DbA646704439c6090BAbaD521d04C",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "LayerZero",
    "name": "ReceiveUln302",
    "address": "0xc70AB6f32772f59fBfc23889Caf4Ba3376C84bAf",
    "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30184)",
    "note": "LayerZero V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV3",
+   "address": "0xca6e6B692F568055adA0bF72A06D1EBbC938Fb23",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3",
+   "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1667,6 +2607,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "0xDe2b920506EE931a6A2ABDF566526220214FBbAE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 TokenMinter (deprecated)",
    "address": "0xe45B133ddc64bE80252b0e9c75A8E74EF280eEd6",
@@ -1687,11 +2637,51 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "0xe6ee2a573047598B2452a879F2188B31d0442dbF",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Receiver",
+   "address": "0xeC03B65CbDc5f8858b02F44EBa54C90664249fb1",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageV2",
    "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
    "source": "https://developers.circle.com/cctp/references/contract-addresses",
    "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -1704,6 +2694,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/base.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/base.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "base-mainnet",
@@ -1722,6 +2722,36 @@
    "address": "0xFdf682F51FE81Aa4898F0AE2163d8A55c127fbC7",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "0x",
+   "name": "0x CrossChainFactory",
+   "address": "0x00000000000000304861c3aDfb80dd5ebeC96325",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "0x",
+   "name": "0x ForwardingMultiCall",
+   "address": "0x00000000000000CF9E3c5A26621af382fA17f24f",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "0x",
+   "name": "0x AllowanceHolder",
+   "address": "0x0000000000001fF3684f28c67538d4D072C22734",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -1754,6 +2784,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Receiver",
+   "address": "0x050e198E36A73a1e32F15C3afC58C4506d82f657",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Relay",
+   "name": "Relay ERC20Router v3.2",
+   "address": "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -1797,6 +2847,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Stargate",
    "name": "Stargate V2 USDT pool",
    "address": "0x138EB30f73BC423c6455C53df6D89CB01d9eBc63",
@@ -1814,6 +2874,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverStargateV2",
+   "address": "0x1493e7B8d4DfADe0a178dAD9335470337A3a219A",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -1857,6 +2927,56 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV3",
+   "address": "0x22713FA768c255fd7A6186ad39896126EDCF7946",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "0x2dfaDAB8266483beD9Fd9A292Ce56596a2D1378D",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV4",
+   "address": "0x33b255b5db44A78c34381f89f1a454bc0Ef49871",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Chainlink",
+   "name": "CCIP Router",
+   "address": "0x34B03Cb9086d7D758AC55af71584F81A598759FE",
+   "source": "Chainlink documentation repo smartcontractkit/documentation src/config/data/ccip/v1_2_0/mainnet/chains.json (the source of docs.chain.link/ccip/directory/mainnet), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page (chainSelector 11344663589394136015)",
+   "note": "Chainlink CCIP Router v1.2.0",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI GasZipPeriphery",
+   "address": "0x363d698649cd04f9692Ab86e8365b227c1ee859d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "LayerZero",
    "name": "Executor",
    "address": "0x3ebD570ed38B1b3b4BC886999fcF507e9D584859",
@@ -1887,6 +3007,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Across",
    "name": "Across SpokePool",
    "address": "0x4e8E101924eDE233C13e2D8622DC8aED2872d505",
@@ -1907,6 +3037,36 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "0x5215E9fd223BC909083fbdB2860213873046e45d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3.2",
+   "address": "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "0x5741A7FfE7c39Ca175546a54985fA79211290b51",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Across",
    "name": "Across AdminWithdrawManager",
    "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
@@ -1924,6 +3084,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "0x61eF2e01E603aEB5Cd96F9eC9AE76cc6A68f6cF9",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -1967,11 +3147,31 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDEXAggregator",
+   "address": "0x8189AFcC5B73Dc90600FeE92e5267Aff1D192884",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Permit2Proxy",
+   "address": "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -1997,6 +3197,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "0x98f3c9e6E3fAce36bAAd05FE09d375Ef1464288B",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositFactory",
    "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
@@ -2017,11 +3227,51 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "Relay",
+   "name": "Relay RelayReceiver",
+   "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "LayerZero",
    "name": "ReceiveUln302",
    "address": "0xB217266c3A98C8B2709Ee26836C98cf12f6cCEC1",
    "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30102)",
    "note": "LayerZero V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Token Bridge (WTT)",
+   "address": "0xB6F6D86a8f9879A9c87f643768d9efc38c1Da6E7",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Wrapped Token Transfers",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Relay",
+   "name": "Relay Router v3",
+   "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2034,6 +3284,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "0xbD6C7B0d2f68c2b7805d88388319cfB6EcB50eA9",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFuelFeeCollector",
+   "address": "0xc02FFcdD914DbA646704439c6090BAbaD521d04C",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3",
+   "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "bnb-mainnet",
@@ -2072,6 +3352,86 @@
    "address": "0xDc264714F68d84CF29BC605589405E78bDBE7C9f",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "0xDe2b920506EE931a6A2ABDF566526220214FBbAE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "0xe6ee2a573047598B2452a879F2188B31d0442dbF",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/bsc.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/bsc.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "0x",
+   "name": "0x CrossChainFactory",
+   "address": "0x00000000000000304861c3aDfb80dd5ebeC96325",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "0x",
+   "name": "0x ForwardingMultiCall",
+   "address": "0x00000000000000CF9E3c5A26621af382fA17f24f",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "0x",
+   "name": "0x AllowanceHolder",
+   "address": "0x0000000000001fF3684f28c67538d4D072C22734",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -2127,6 +3487,36 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Receiver",
+   "address": "0x050e198E36A73a1e32F15C3afC58C4506d82f657",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Relay",
+   "name": "Relay ERC20Router v3.2",
+   "address": "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV4",
+   "address": "0x07Cc0a0b41641D349240e1988169Fa11b31FC24E",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 MessageTransmitter (deprecated)",
    "address": "0x0a992d191DEeC32aFe36203Ad87D7d289a738F81",
@@ -2172,6 +3562,16 @@
    "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
    "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
    "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -2297,6 +3697,36 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI GasZipPeriphery",
+   "address": "0x363d698649cd04f9692Ab86e8365b227c1ee859d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Token Bridge (WTT)",
+   "address": "0x3ee18B2214AFF97000D974cf647E7C347E8fa585",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Wrapped Token Transfers",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "0x3Ef238c36035880EfbDfa239d218186b79Ad1d6F",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolVerifier",
    "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
@@ -2314,6 +3744,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "eth-mainnet",
@@ -2347,6 +3787,26 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverChainflip",
+   "address": "0x543733e09D7DD158Ee85024f7e95ff1460ef21D6",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3.2",
+   "address": "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across AdminWithdrawManager",
    "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
@@ -2354,6 +3814,16 @@
    "note": "Deployed at block 25569014.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "0x5c57Cf61E473aE865E733A3A23fbB7618b4621F6",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "eth-mainnet",
@@ -2387,11 +3857,31 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "0x61eF2e01E603aEB5Cd96F9eC9AE76cc6A68f6cF9",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across PermissionedMulticallHandler",
    "address": "0x64a43393866DBA0044879979fAa7AD3d000622e9",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 24021499.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2412,6 +3902,16 @@
    "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "0x68E1Acfa805dcA813116Ed6507E01c38D44318f0",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -2507,11 +4007,41 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Chainlink",
+   "name": "CCIP Router",
+   "address": "0x80226fc0Ee2b096224EeAc085Bb9a8cba1146f7D",
+   "source": "Chainlink documentation repo smartcontractkit/documentation src/config/data/ccip/v1_2_0/mainnet/chains.json (the source of docs.chain.link/ccip/directory/mainnet), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page (chainSelector 5009297550715157269)",
+   "note": "Chainlink CCIP Router v1.2.0",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDEXAggregator",
+   "address": "0x8189AFcC5B73Dc90600FeE92e5267Aff1D192884",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageTransmitterV2",
    "address": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
    "source": "https://developers.circle.com/cctp/references/contract-addresses",
    "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV3",
+   "address": "0x81F35E762B6792Eea8781fC52F72e62235A5C416",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2533,6 +4063,16 @@
    "source": "Etherscan name tag \"Metamask: Swap Router\" (+ Source Code, MetaMask, DEX, Router; creator shown \"AirSwap: Legacy Deployer\", 6 yrs 33 days ago), https://etherscan.io/address/0x881D40237659C251811CEC9c364ef91dC08D300C, 2026-11-15T00:07Z, screenshot session_inputs/2026-11-15/0007_input_screenshot_etherscan_881d40-metamask-swap-router-tag.jpg",
    "note": "DECISIONS 0010Z",
    "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Permit2Proxy",
+   "address": "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
    "kind": "router"
   },
   {
@@ -2567,6 +4107,26 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Patcher",
+   "address": "0x98dE828723F8aC654B79b8A1BB8E1E5D737F4F42",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "0x98f3c9e6E3fAce36bAAd05FE09d375Ef1464288B",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositOFT",
    "address": "0x9966fD5432ba1D085D23D4cda8fd6188d796D722",
@@ -2587,6 +4147,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Relay",
+   "name": "Relay RelayReceiver",
+   "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.2",
    "address": "0xab863E752Bf67D8DCDD929EaAe9Be9dc83Fb3BbB",
@@ -2597,11 +4167,41 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 Message (deprecated)",
    "address": "0xB2f38107A18f8599331677C14374Fd3A952fb2c8",
    "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
    "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled. Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverStargateV2",
+   "address": "0xB539B40793171211DCA8834da044fC14bCe64BDC",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Relay",
+   "name": "Relay Router v3",
+   "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2667,6 +4267,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFuelFeeCollector",
+   "address": "0xc02FFcdD914DbA646704439c6090BAbaD521d04C",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across Arbitrum Adapter",
    "address": "0xc0b6d2f794cc787C71f2cA5ceCD57102C32379B3",
@@ -2717,6 +4327,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3",
+   "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositSpokePool",
    "address": "0xcD73a05979a1Ff8Ca444558BDA60E54161117EE2",
@@ -2737,6 +4357,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "0xd9B2Da9C45b118e4e93A004FB1452bCDB6cC0E88",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "SushiSwap",
    "name": "V2 Router",
    "address": "0xd9e1cE17f2641f24aE83637ab66a2cca9C378B9F",
@@ -2752,6 +4382,16 @@
    "address": "0xDd52f8134f85f3979fbA24387Ce0CEC05937259E",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 25050834.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "0xDe2b920506EE931a6A2ABDF566526220214FBbAE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2777,11 +4417,41 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "0xe6ee2a573047598B2452a879F2188B31d0442dbF",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 MessageV2",
    "address": "0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78",
    "source": "https://developers.circle.com/cctp/references/contract-addresses",
    "note": "Helper library; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2817,6 +4487,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/mainnet.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/mainnet.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 TokenMinterV2",
    "address": "0xfd78EE919681417d192449715b2594ab58f5D002",
@@ -2824,6 +4504,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "0x",
+   "name": "0x CrossChainFactory",
+   "address": "0x00000000000000304861c3aDfb80dd5ebeC96325",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "0x",
+   "name": "0x ForwardingMultiCall",
+   "address": "0x00000000000000CF9E3c5A26621af382fA17f24f",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "0x",
+   "name": "0x AllowanceHolder",
+   "address": "0x0000000000001fF3684f28c67538d4D072C22734",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "opt-mainnet",
@@ -2852,6 +4562,26 @@
    "address": "0x03743372098Aa51E1fCe537D51025F08b55C4144",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 149159192.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Receiver",
+   "address": "0x050e198E36A73a1e32F15C3afC58C4506d82f657",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Relay",
+   "name": "Relay ERC20Router v3.2",
+   "address": "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2897,6 +4627,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "LayerZero",
    "name": "SendUln302",
    "address": "0x1322871e4ab09Bc7f5717189434f97bBD9546e95",
@@ -2917,6 +4657,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Token Bridge (WTT)",
+   "address": "0x1D68124e65faFC907325e3EDbF8c4d84499DAa8b",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Wrapped Token Transfers",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositCCTP",
    "address": "0x26cc007E3d658719F8A44B6109cE6341EB0010cD",
@@ -2927,11 +4677,31 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "0x271970eE66c03c9D62d8e8c718b9841f2Ea7D817",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Circle",
    "name": "CCTP V2 TokenMessengerV2",
    "address": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
    "source": "https://developers.circle.com/cctp/references/contract-addresses",
    "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV3",
+   "address": "0x28C7ef3789cF91C918cf86e5eF4b40FEBE24dAD3",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -2967,11 +4737,41 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "0x314bE5fcf0A204837896e6028C47A9e1FC2919c7",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Chainlink",
+   "name": "CCIP Router",
+   "address": "0x3206695CaE29952f4b0c22a169725a865bc8Ce0f",
+   "source": "Chainlink documentation repo smartcontractkit/documentation src/config/data/ccip/v1_2_0/mainnet/chains.json (the source of docs.chain.link/ccip/directory/mainnet), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page (chainSelector 3734403246176062136)",
+   "note": "Chainlink CCIP Router v1.2.0",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 TokenMinter (deprecated)",
    "address": "0x33E76C5C31cb928dc6FE6487AB3b2C0769B1A1e3",
    "source": "https://developers.circle.com/cctp/v1/evm-smart-contracts",
    "note": "Circle: CCTP V1 (Legacy) deprecation completed 1 Dec 2026; depositForBurn disabled.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI GasZipPeriphery",
+   "address": "0x363d698649cd04f9692Ab86e8365b227c1ee859d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3027,6 +4827,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Across",
    "name": "Across SponsoredCCTPSrcPeriphery",
    "address": "0x4d11A23E4408eF08Ae1216B3917560e0001CD000",
@@ -3057,6 +4867,26 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverStargateV2",
+   "address": "0x556701899905f2f83AcA2977D3202Ee3a80f37b7",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3.2",
+   "address": "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Across",
    "name": "Across AdminWithdrawManager",
    "address": "0x5adAbDE1b6AeDF8F768F782fFf1B1Cc396416f00",
@@ -3077,6 +4907,26 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "0x61eF2e01E603aEB5Cd96F9eC9AE76cc6A68f6cF9",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Uniswap",
    "name": "SwapRouter02",
    "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
@@ -3092,6 +4942,16 @@
    "address": "0x6A000F20005980200259B80c5102003040001068",
    "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "0x6A300c0974212D8074f7ff20C6859623D8B7bce6",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -3157,6 +5017,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Permit2Proxy",
+   "address": "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "KyberSwap",
    "name": "AggregationExecutorProxy",
    "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
@@ -3197,6 +5067,36 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Relay",
+   "name": "Relay RelayReceiver",
+   "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Relay",
+   "name": "Relay Router v3",
+   "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Velodrome",
    "name": "Slipstream SwapRouter (gauges v2)",
    "address": "0xbA3aEe516399388C779463183d00bB579f5041Ca",
@@ -3204,6 +5104,16 @@
    "note": "README does not name the chain; Optimism assumed",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFuelFeeCollector",
+   "address": "0xc02FFcdD914DbA646704439c6090BAbaD521d04C",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "opt-mainnet",
@@ -3224,6 +5134,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "position-manager"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "0xC9E66aa9b08EB667e450e072E96F7086AD9f2c91",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3",
+   "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "opt-mainnet",
@@ -3267,6 +5197,36 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "0xDe2b920506EE931a6A2ABDF566526220214FBbAE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDEXAggregator",
+   "address": "0xdEE54e0fC8b28b6b80fdb11fC74B9329A4de5220",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV4",
+   "address": "0xe417AD5eb9e919567620A48B3757cc182cCdf9e4",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Uniswap",
    "name": "SwapRouter (deprecated)",
    "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
@@ -3274,6 +5234,26 @@
    "note": "Marked deprecated in the owner's deployments.json.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "0xe6ee2a573047598B2452a879F2188B31d0442dbF",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "opt-mainnet",
@@ -3297,11 +5277,41 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "0xEe91C335eab126dF5fDB3797EA9d6aD93aeC9722",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Stargate",
    "name": "Stargate V2 TokenMessaging",
    "address": "0xF1fCb4CBd57B67d683972A59B6a7b1e2E8Bf27E6",
    "source": "Stargate metadata https://mainnet.stargate-api.com/v1/metadata?version=v2 (data.v2), read in Claude's Chrome tab 2026-12-09T18:20Z; transcription checked by sha256 against the page",
    "note": "Stargate V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/optimism.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/optimism.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3314,6 +5324,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "0x",
+   "name": "0x CrossChainFactory",
+   "address": "0x00000000000000304861c3aDfb80dd5ebeC96325",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "0x",
+   "name": "0x ForwardingMultiCall",
+   "address": "0x00000000000000CF9E3c5A26621af382fA17f24f",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "0x",
+   "name": "0x AllowanceHolder",
+   "address": "0x0000000000001fF3684f28c67538d4D072C22734",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "polygon-mainnet",
@@ -3367,6 +5407,26 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Receiver",
+   "address": "0x050e198E36A73a1e32F15C3afC58C4506d82f657",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Relay",
+   "name": "Relay ERC20Router v3.2",
+   "address": "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Across",
    "name": "Across MulticallHandler",
    "address": "0x0F7Ae28dE1C8532170AD4ee566B5801485c13a0E",
@@ -3407,11 +5467,31 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "LayerZero",
    "name": "ReceiveUln302",
    "address": "0x1322871e4ab09Bc7f5717189434f97bBD9546e95",
    "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30109)",
    "note": "LayerZero V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverStargateV2",
+   "address": "0x1493e7B8d4DfADe0a178dAD9335470337A3a219A",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3477,6 +5557,36 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "0x2dfaDAB8266483beD9Fd9A292Ce56596a2D1378D",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV4",
+   "address": "0x33b255b5db44A78c34381f89f1a454bc0Ef49871",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI GasZipPeriphery",
+   "address": "0x363d698649cd04f9692Ab86e8365b227c1ee859d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolVerifier",
    "address": "0x3Fb9cED51E968594C87963a371Ed90c39519f65A",
@@ -3497,11 +5607,61 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolPeriphery",
    "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 97438060.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "0x5215E9fd223BC909083fbdB2860213873046e45d",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3.2",
+   "address": "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "0x5741A7FfE7c39Ca175546a54985fA79211290b51",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Token Bridge (WTT)",
+   "address": "0x5a58505a96D1dbf8dF91cB21B54419FC36e93fdE",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Wrapped Token Transfers",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3534,6 +5694,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "0x61eF2e01E603aEB5Cd96F9eC9AE76cc6A68f6cF9",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "polygon-mainnet",
@@ -3587,6 +5767,16 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "0x7A4B5a56256163F07b2C80A7cA55aBE66c4ec4d7",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositVanillaCCTP",
    "address": "0x7c91B9D7A20135C597D2c394C9Aaf7667f39272E",
@@ -3594,6 +5784,16 @@
    "note": "Deployed at block 90524429.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDEXAggregator",
+   "address": "0x8189AFcC5B73Dc90600FeE92e5267Aff1D192884",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "polygon-mainnet",
@@ -3607,11 +5807,31 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Chainlink",
+   "name": "CCIP Router",
+   "address": "0x849c5ED5a80F5B408Dd4969b78c2C8fdf0565Bfe",
+   "source": "Chainlink documentation repo smartcontractkit/documentation src/config/data/ccip/v1_2_0/mainnet/chains.json (the source of docs.chain.link/ccip/directory/mainnet), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page (chainSelector 4051577828743386545)",
+   "note": "Chainlink CCIP Router v1.2.0",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Permit2Proxy",
+   "address": "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -3652,6 +5872,16 @@
    "address": "0x96FeF39089380F4319e8eF01aA8338615C36f1BB",
    "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
    "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Patcher",
+   "address": "0x98dE828723F8aC654B79b8A1BB8E1E5D737F4F42",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "router"
   },
@@ -3707,11 +5937,61 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Relay",
+   "name": "Relay RelayReceiver",
+   "address": "0xa5F565650890fBA1824Ee0F21EbBbF660a179934",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Across",
    "name": "Across 1inch SwapAndBridge",
    "address": "0xaBa0F11D55C5dDC52cD0Cb2cd052B621d45159d5",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 56675429.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "0xAE0361b1C3454b297129e01046057F1D294c7974",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Relay",
+   "name": "Relay Router v3",
+   "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "0xbD6C7B0d2f68c2b7805d88388319cfB6EcB50eA9",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFuelFeeCollector",
+   "address": "0xc02FFcdD914DbA646704439c6090BAbaD521d04C",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3734,6 +6014,26 @@
    "note": "",
    "basis": "owner-published",
    "kind": "position-manager"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV3",
+   "address": "0xca6e6B692F568055adA0bF72A06D1EBbC938Fb23",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3",
+   "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "polygon-mainnet",
@@ -3777,6 +6077,16 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "0xDe2b920506EE931a6A2ABDF566526220214FBbAE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Uniswap",
    "name": "SwapRouter (deprecated)",
    "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
@@ -3784,6 +6094,26 @@
    "note": "Marked deprecated in the owner's deployments.json.",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "0xe6ee2a573047598B2452a879F2188B31d0442dbF",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "polygon-mainnet",
@@ -3804,6 +6134,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "polygon-mainnet",
@@ -3832,6 +6172,16 @@
    "address": "0xF9735e425A36d22636EF4cb75c7a6c63378290CA",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 56529707.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/polygon.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/polygon.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3867,6 +6217,36 @@
   },
   {
    "network": "robinhood-mainnet",
+   "owner": "0x",
+   "name": "0x CrossChainFactory",
+   "address": "0x00000000000000304861c3aDfb80dd5ebeC96325",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "0x",
+   "name": "0x ForwardingMultiCall",
+   "address": "0x00000000000000CF9E3c5A26621af382fA17f24f",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "0x",
+   "name": "0x AllowanceHolder",
+   "address": "0x0000000000001fF3684f28c67538d4D072C22734",
+   "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
    "owner": "Uniswap",
    "name": "Permit2",
    "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
@@ -3897,6 +6277,36 @@
   },
   {
    "network": "robinhood-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "0x05bD82Dbb7c5C2Cf571112bD1ad4e7c02E10eBEA",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Chainlink",
+   "name": "CCIP Router",
+   "address": "0x06fC836cf9839B1cd891C440A0a45242DA6Ae1c9",
+   "source": "Chainlink documentation repo smartcontractkit/documentation src/config/data/ccip/v1_2_0/mainnet/chains.json (the source of docs.chain.link/ccip/directory/mainnet), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page (chainSelector 6180753054346818345)",
+   "note": "Chainlink CCIP Router v1.2.0",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Relay",
+   "name": "Relay ERC20Router v3.2",
+   "address": "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
    "owner": "Robinhood Chain",
    "name": "L2 WETH",
    "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
@@ -3904,6 +6314,26 @@
    "note": "Wrapped ETH on Robinhood Chain, as the owner's page lists it.",
    "basis": "owner-published",
    "kind": "issuer"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "0x0d0E59aCdc126fA8791C00507b2Ce8DdB4036cbE",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "0x141fBa8AD5D61bdaB45A047cF60b5Ad9784987FB",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "robinhood-mainnet",
@@ -3937,6 +6367,16 @@
   },
   {
    "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "0x321E5015072eB568B24F46e5A92FFcc4316056AB",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
    "owner": "LayerZero",
    "name": "Executor",
    "address": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
@@ -3947,11 +6387,41 @@
   },
   {
    "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "0x464fC28B9CbC1781286c8626B6E925275c8C14F1",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
    "owner": "Across",
    "name": "Across SpokePoolPeriphery",
    "address": "0x4E9eF0a5fe749079Dd11e68AAd5d75FCcfaAf9Af",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Chain 4663 (Robinhood) in the owner's file.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3.2",
+   "address": "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay (current from 26 Oct 2026)",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -3974,6 +6444,36 @@
    "note": "Chain 4663 (Robinhood) in the owner's file.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Permit2Proxy",
+   "address": "0x60f93734a7555ab6dAa272afA0C5FedFc4062fba",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDEXAggregator",
+   "address": "0x6A330d43F40CA4E21842685aEE7692a6a9d4c0C8",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "robinhood-mainnet",
@@ -4007,6 +6507,16 @@
   },
   {
    "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverAcrossV4",
+   "address": "0x90dd81bD07763f39dF31D0089B61520461557D71",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
    "owner": "Robinhood Chain",
    "name": "L2 Arb-Custom Gateway",
    "address": "0x912285144fC0f6e89d3Ed16F5Ab72f87A1878959",
@@ -4022,6 +6532,56 @@
    "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Chain 4663 (Robinhood) in the owner's file.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI GasZipPeriphery",
+   "address": "0x9F80FDADcA03a6e062B13BAe1B5e5c0B2A166049",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "0xAD257784C6D50640d1EFa31cfB3e75bD566f63BA",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "0xB477751B76CF82d00a686A1232f5fCD772414Af3",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Relay",
+   "name": "Relay Router v3",
+   "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "0xc1DcE9F7F5a7477CaE473D262e47b05bF2E712a3",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -4044,6 +6604,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Relay",
+   "name": "Relay ApprovalProxy v3",
+   "address": "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Mainnet Contracts; Contract Versions, Cancun column), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "robinhood-mainnet",
@@ -4087,11 +6657,71 @@
   },
   {
    "network": "robinhood-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "0xE93356b0b87c71A7F4957DCEBEd05BefA8cB624a",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "0xEf17eF207Fc9558F8Da5D32fBb94Ea6d4348f24F",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "0xeF4fB24aD0916217251F553c0596F8Edc630EB66",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "0xfb3973800ADf5B997E910F2DD90158924370612A",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/robinhood.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/robinhood.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "robinhood-mainnet",
    "owner": "Robinhood Chain",
    "name": "L2 ERC20 Gateway",
    "address": "0xfd9b17206278C16DdaacF6AC8f05dBf97EdCb31e",
    "source": "https://docs.robinhood.com/chain/protocol-contracts",
    "note": "",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeCollector",
+   "address": "TA7qd9KpEBH7qASAxxUpjWVfE3GiTwpd7q",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -4117,6 +6747,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI TokenWrapper",
+   "address": "TBfUqkmaBBMFA87ZCCu9aibjo2EZLTSJv2",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V4 CLPositionManager",
    "address": "TC8xQzPHfn5KceZV6s6GmZkBCFWWUoPXs1",
@@ -4134,6 +6774,36 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ERC20Proxy",
+   "address": "TDCo8wrqwRVC7HaRAAsuCdbnS4AdAdtcn9",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "deBridge",
+   "name": "DlnExternalCallAdapter",
+   "address": "TE8ZZHE8QEbjQLZCZv1PFKqiz2rCd7oPBV",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Wormhole",
+   "name": "Wormhole Core",
+   "address": "TFfcfVDaHZNUYZ1nAv3oqgiPeSqpDEUzzD",
+   "source": "Wormhole docs https://wormhole.com/docs/reference/contract-addresses/ (Mainnet tabs), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Wormhole Core Contracts",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -4164,6 +6834,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI OutputValidator",
+   "address": "TGYGf6DrV2whLwqYXJp2H2gzJhSiqVrMbR",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -4202,6 +6882,16 @@
    "address": "TJpoNxF3CreFRpTdLhyXuJzEo4vMAns7Wz",
    "source": "LayerZero deployments metadata https://metadata.layerzero-api.com/v1/metadata/deployments (the source of docs.layerzero.network/v2/deployments/deployed-contracts), read in Claude's Chrome tab 2026-12-09T18:1xZ; transcription checked by sha256 against the page (eid 30420)",
    "note": "LayerZero V2",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "deBridge",
+   "name": "ExternalCallExecutor",
+   "address": "TJuJ19AsSBahPvg2j5AS3v37TtnmuMmeDL",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
   },
@@ -4277,6 +6967,16 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI FeeForwarder",
+   "address": "TPHMB8hdvw1eM3XZHWVSsG87PJvg41kXmm",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V3 Router",
    "address": "TQAvWQpT9H916GckwWDJNhYZvQMkuRL7PN",
@@ -4304,6 +7004,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "deBridge",
+   "name": "DeBridgeRouter",
+   "address": "TRsqznGXF7mSYhRxU49L3HY13QW1v9yBZa",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
   },
   {
    "network": "tron-mainnet",
@@ -4367,6 +7077,26 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI LiFiDiamond",
+   "address": "TU3ymitEKCWQFtASkEeHaPb8NfZcJtCHLt",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI Executor",
+   "address": "TUJnqSDodwaDo2HFX2Ct2JsVEzWFpkAbht",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositFactoryTron",
    "address": "TUoGXCRHSeAVTVBkdqHMbtNpxj19yXGUuB",
@@ -4387,6 +7117,36 @@
   },
   {
    "network": "tron-mainnet",
+   "owner": "deBridge",
+   "name": "DlnSource",
+   "address": "TX2Ut1reF59i2WPzsYVoMfA25EkUkavnd5",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "LI.FI",
+   "name": "LI.FI ReceiverOIF",
+   "address": "TX8drNJ2JuobT2LeMmfQTp4ygVWVhqGQEP",
+   "source": "LI.FI contracts repo lifinance/contracts deployments/tron.json (https://raw.githubusercontent.com/lifinance/contracts/main/deployments/tron.json), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "LI.FI",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "deBridge",
+   "name": "DlnDestination",
+   "address": "TXCbCdoHjg28g36X5jnWTP88mRzx54RqXp",
+   "source": "deBridge docs https://docs.debridge.com/dln-details/overview/deployed-contracts (DLN deployed contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "deBridge DLN",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
    "owner": "SUN.io",
    "name": "SunSwap V2 (deprecated) (deprecated)",
    "address": "TXF1xDbVGdxFGbovmmmXvBGu8ZiE3Lq4mR",
@@ -4402,6 +7162,16 @@
    "address": "TXjHNUWoWRQ42UvMvLgg9WvLCyjL8VnrD8",
    "source": "https://github.com/across-protocol/contracts/blob/master/broadcast/deployed-addresses.json",
    "note": "Deployed at block 84489121.",
+   "basis": "owner-published",
+   "kind": "bridge"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Relay",
+   "name": "Relay Depository",
+   "address": "TXtEs6t2oUWQsNos7m68gbHdE9Q5n6x2oN",
+   "source": "Relay docs https://docs.relay.link/references/protocol/addresses (Depository Contracts), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
+   "note": "Relay Settlement Protocol",
    "basis": "owner-published",
    "kind": "bridge"
   },
