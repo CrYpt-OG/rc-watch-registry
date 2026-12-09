@@ -6240,40 +6240,43 @@
    "address": "0x1E34A77868E19A6647b1f2F47B51ed72dEDE95DD",
    "network": "avax-mainnet",
    "owner": "Tornado.Cash",
-   "kind": "mixer",
+   "kind": "contract",
    "name": "Tornado.Cash (no name tag)",
    "basis": "explorer-tag",
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
    "logo_key": "",
-   "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag"
+   "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
+   "service": "mixer"
   },
   {
    "address": "0x330bdFADE01eE9bF63C209Ee33102DD334618e0a",
    "network": "avax-mainnet",
    "owner": "Tornado.Cash",
-   "kind": "mixer",
+   "kind": "contract",
    "name": "Tornado.Cash (no name tag)",
    "basis": "explorer-tag",
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
    "logo_key": "",
-   "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag"
+   "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
+   "service": "mixer"
   },
   {
    "address": "0xaf8d1839c3c67cf571aa74B5c12398d4901147B3",
    "network": "avax-mainnet",
    "owner": "Tornado.Cash",
-   "kind": "mixer",
+   "kind": "contract",
    "name": "Tornado.Cash (no name tag)",
    "basis": "explorer-tag",
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
    "logo_key": "",
-   "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag"
+   "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
+   "service": "mixer"
   },
   {
    "address": "0x442F7f22b1EE2c842bEAFf52880d4573E9201158",

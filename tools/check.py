@@ -11,7 +11,11 @@ import hashlib, json, pathlib, sys
 
 KINDS = {"router", "bridge", "factory", "pool", "pool-manager", "position-manager", "permit2", "quoter", "lens",
          "launchpad", "lending", "issuer", "cex", "cex-hot", "cex-cold",
-         "gas-supplier", "solver", "mixer", "staking", "burn"}
+         "gas-supplier", "solver", "mixer", "relayer", "staking", "burn", "contract",
+         # N1209.2059 (CrYptOG): the kind says what the address does, as its tag names it
+         "proxy", "deposit", "governance", "vault", "vesting", "token", "registry", "verifier", "grant", "donation", "fund",
+         "fee-manager", "swap", "mining"}
+SERVICES = {"mixer"}  # optional: the owner's service, so a mixer's every contract ends the public trail whatever its kind
 BASES = {"owner-published", "explorer-tag", "aggregator-lead"}
 AGGREGATORS = ("DefiLlama", "Arkham", "OKLink", "DeBank", "CoinGecko")  # an aggregator-lead name ends "(<aggregator> lead)"
 STATUS = {"current", "deprecated"}
@@ -81,6 +85,7 @@ def check_file(path):
             if not str(e.get(k, "")).strip(): faults.append(f"{where}: {k} missing")
         if e.get("network") != net: faults.append(f"{where}: network {e.get('network')!r} in {net} file")
         if e.get("kind") not in KINDS: faults.append(f"{where}: kind {e.get('kind')!r} not allowed")
+        if "service" in e and e["service"] not in SERVICES: faults.append(f"{where}: service {e.get('service')!r} not allowed")
         if e.get("basis") not in BASES: faults.append(f"{where}: basis {e.get('basis')!r} not allowed")
         if e.get("status") not in STATUS: faults.append(f"{where}: status {e.get('status')!r} not allowed")
         if e.get("basis") == "aggregator-lead" and not any(str(e.get("name", "")).endswith(f"({g} lead)") for g in AGGREGATORS):

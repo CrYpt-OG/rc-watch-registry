@@ -7368,53 +7368,57 @@
    "address": "0x1E34A77868E19A6647b1f2F47B51ed72dEDE95DD",
    "network": "arb-mainnet",
    "owner": "Tornado.Cash",
-   "kind": "mixer",
+   "kind": "contract",
    "name": "Tornado.Cash (no name tag)",
    "basis": "explorer-tag",
    "source": "Arbiscan label pages arbiscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as arbiscan-io_labels_infra_full_2026-12-09.json, sha256 ef9aa73f37ab",
    "read_at": "2026-12-09T22:0xZ",
    "status": "current",
    "logo_key": "",
-   "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag"
+   "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag",
+   "service": "mixer"
   },
   {
    "address": "0x330bdFADE01eE9bF63C209Ee33102DD334618e0a",
    "network": "arb-mainnet",
    "owner": "Tornado.Cash",
-   "kind": "mixer",
+   "kind": "contract",
    "name": "Tornado.Cash (no name tag)",
    "basis": "explorer-tag",
    "source": "Arbiscan label pages arbiscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as arbiscan-io_labels_infra_full_2026-12-09.json, sha256 ef9aa73f37ab",
    "read_at": "2026-12-09T22:0xZ",
    "status": "current",
    "logo_key": "",
-   "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag"
+   "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag",
+   "service": "mixer"
   },
   {
    "address": "0x84443CFd09A48AF6eF360C6976C5392aC5023a1F",
    "network": "arb-mainnet",
    "owner": "Tornado.Cash",
-   "kind": "mixer",
+   "kind": "contract",
    "name": "Tornado.Cash (no name tag)",
    "basis": "explorer-tag",
    "source": "Arbiscan label pages arbiscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as arbiscan-io_labels_infra_full_2026-12-09.json, sha256 ef9aa73f37ab",
    "read_at": "2026-12-09T22:0xZ",
    "status": "current",
    "logo_key": "",
-   "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag"
+   "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag",
+   "service": "mixer"
   },
   {
    "address": "0xd47438C816c9E7f2E2888E060936a499Af9582b3",
    "network": "arb-mainnet",
    "owner": "Tornado.Cash",
-   "kind": "mixer",
+   "kind": "contract",
    "name": "Tornado.Cash (no name tag)",
    "basis": "explorer-tag",
    "source": "Arbiscan label pages arbiscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as arbiscan-io_labels_infra_full_2026-12-09.json, sha256 ef9aa73f37ab",
    "read_at": "2026-12-09T22:0xZ",
    "status": "current",
    "logo_key": "",
-   "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag"
+   "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag",
+   "service": "mixer"
   },
   {
    "address": "0x2703483B1a5a7c577e8680de9Df8Be03c6f30e3c",

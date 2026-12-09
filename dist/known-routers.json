@@ -903,7 +903,8 @@
    "source": "Arbiscan label pages arbiscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as arbiscan-io_labels_infra_full_2026-12-09.json, sha256 ef9aa73f37ab",
    "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "arb-mainnet",
@@ -1233,7 +1234,8 @@
    "source": "Arbiscan label pages arbiscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as arbiscan-io_labels_infra_full_2026-12-09.json, sha256 ef9aa73f37ab",
    "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "arb-mainnet",
@@ -2363,7 +2365,8 @@
    "source": "Arbiscan label pages arbiscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as arbiscan-io_labels_infra_full_2026-12-09.json, sha256 ef9aa73f37ab",
    "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "arb-mainnet",
@@ -3593,7 +3596,8 @@
    "source": "Arbiscan label pages arbiscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as arbiscan-io_labels_infra_full_2026-12-09.json, sha256 ef9aa73f37ab",
    "note": "Arbiscan label(s): Tornado.Cash. Arbiscan shows the label but no name tag",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "arb-mainnet",
@@ -4923,7 +4927,8 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "avax-mainnet",
@@ -5183,7 +5188,8 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "avax-mainnet",
@@ -6503,7 +6509,8 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "avax-mainnet",
@@ -17713,7 +17720,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "vesting",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -17893,7 +17901,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -18103,7 +18112,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -18163,7 +18173,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -18183,7 +18194,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "verifier",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -18873,7 +18885,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -18913,7 +18926,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -19243,7 +19257,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -19323,7 +19338,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -19343,7 +19359,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "vesting",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -19433,7 +19450,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -20033,7 +20051,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -20123,7 +20142,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -20323,7 +20343,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -20793,7 +20814,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "vault",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -20833,7 +20855,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "staking",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -21373,7 +21396,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -21733,7 +21757,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "token",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -21783,7 +21808,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -22093,7 +22119,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -22243,7 +22270,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -22253,7 +22281,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -22863,7 +22892,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -23263,7 +23293,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "registry",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -23453,7 +23484,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "swap",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -23653,7 +23685,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "governance",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -23673,7 +23706,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "vesting",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -23683,7 +23717,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "fee-manager",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -23873,7 +23908,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -24103,7 +24139,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "verifier",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -24313,7 +24350,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "deposit",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -25033,7 +25071,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "proxy",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -25203,7 +25242,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -25233,7 +25273,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "mining",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -25313,7 +25354,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -25403,7 +25445,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "token",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -25443,7 +25486,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "vesting",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -26283,7 +26327,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "donation",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -26563,7 +26608,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "verifier",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -27083,7 +27129,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "proxy",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -27103,7 +27150,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -27373,7 +27421,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "mixer",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -27383,7 +27432,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -27763,7 +27813,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -28153,7 +28204,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -28413,7 +28465,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -28943,7 +28996,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -29043,7 +29097,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "fund",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -29153,7 +29208,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -29163,7 +29219,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "registry",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -29313,7 +29370,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "vesting",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -29393,7 +29451,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "mixer",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -29653,7 +29712,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -29743,7 +29803,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -30163,7 +30224,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -30353,7 +30415,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "vesting",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -30783,7 +30846,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -31223,7 +31287,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -31323,7 +31388,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -31463,7 +31529,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -31523,7 +31590,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "contract",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -31653,7 +31721,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "router",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -31683,7 +31752,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -32093,7 +32163,7 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "grant"
   },
   {
    "network": "eth-mainnet",
@@ -33483,7 +33553,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -33503,7 +33574,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -33753,7 +33825,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -33793,7 +33866,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -34103,7 +34177,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "vault",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -34213,7 +34288,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Mixer, Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Mixer, Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -34423,7 +34499,8 @@
    "source": "Etherscan label pages etherscan.io/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as etherscan_labels_infra_2026-12-09.json, sha256 fc2a625fe55c",
    "note": "Etherscan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "governance",
+   "service": "mixer"
   },
   {
    "network": "eth-mainnet",
@@ -39303,7 +39380,8 @@
    "source": "PolygonScan label pages polygonscan.com/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as polygonscan-com_labels_infra_full_2026-12-09.json, sha256 1afa928b7e0f",
    "note": "PolygonScan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "polygon-mainnet",
@@ -41693,7 +41771,8 @@
    "source": "PolygonScan label pages polygonscan.com/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as polygonscan-com_labels_infra_full_2026-12-09.json, sha256 1afa928b7e0f",
    "note": "PolygonScan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "polygon-mainnet",
@@ -41893,7 +41972,8 @@
    "source": "PolygonScan label pages polygonscan.com/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as polygonscan-com_labels_infra_full_2026-12-09.json, sha256 1afa928b7e0f",
    "note": "PolygonScan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "polygon-mainnet",
@@ -42653,7 +42733,8 @@
    "source": "PolygonScan label pages polygonscan.com/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as polygonscan-com_labels_infra_full_2026-12-09.json, sha256 1afa928b7e0f",
    "note": "PolygonScan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "donation",
+   "service": "mixer"
   },
   {
    "network": "polygon-mainnet",
@@ -42733,7 +42814,8 @@
    "source": "PolygonScan label pages polygonscan.com/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as polygonscan-com_labels_infra_full_2026-12-09.json, sha256 1afa928b7e0f",
    "note": "PolygonScan label(s): Tornado.Cash",
    "basis": "explorer-tag",
-   "kind": "mixer"
+   "kind": "pool",
+   "service": "mixer"
   },
   {
    "network": "polygon-mainnet",

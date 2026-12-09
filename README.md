@@ -31,7 +31,7 @@ RC Watch names a node on its maps only when it knows what the address is. This r
 | `address` | Full address, checksummed (EIP-55 on EVM, base58check on TRON) |
 | `network` | Same as the file name |
 | `owner` · `name` | Who runs it, and its own name for the contract |
-| `kind` | router · bridge · factory · pool · pool-manager · position-manager · permit2 · quoter · lens · launchpad · lending · issuer · cex · cex-hot · cex-cold · gas-supplier · solver · mixer · staking · burn. `cex` is an exchange wallet whose tag states no role; its `name` is the tag as written. `gas-supplier` is a service's wallet that pays gas for its users. `solver` is a service's wallet that fills cross-chain orders. `mixer` pools and unlinks funds; `staking` holds staked tokens; `burn` is an address tokens are sent to be destroyed |
+| `kind` | router · bridge · factory · pool · pool-manager · position-manager · permit2 · quoter · lens · launchpad · lending · issuer · cex · cex-hot · cex-cold · gas-supplier · solver · mixer · relayer · staking · burn · contract · proxy · deposit · governance · vault · vesting · token · registry · verifier · grant · donation · fund · fee-manager · swap · mining. The kind says what the address does, as its tag names it (a pool is a pool, a router a router, a proxy a proxy). `cex` is an exchange wallet whose tag states no role; its `name` is the tag as written. `gas-supplier` is a service's wallet that pays gas for its users. `solver` is a service's wallet that fills cross-chain orders. `mixer` is a contract its tag calls a mixer; `relayer` sends withdrawals out for others; `contract` is one whose tag names no role; `staking` holds staked tokens; `burn` is an address tokens are sent to be destroyed |
 | `basis` · `source` · `read_at` | Why it is in, the page it came from, when that page was read (UTC) |
 | `status` | `current`, or `deprecated` when the owner says so. Deprecated entries stay, so old transactions still get a name |
 | `logo_key` · `hex` · `note` | Logo name in RC Watch, the 0x form of a TRON address, anything else worth knowing |
@@ -39,3 +39,5 @@ RC Watch names a node on its maps only when it knows what the address is. This r
 ## Licence
 
 CC0 1.0 Universal. See `LICENSE`.
+
+Optional field `service`: `mixer` on every entry of an owner that runs a mixer (Tornado.Cash, Privacy Pools), whatever the entry's kind. RC Watch shows the end of the public trail on these, as on exchange wallets.

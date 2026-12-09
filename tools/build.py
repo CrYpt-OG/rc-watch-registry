@@ -36,7 +36,8 @@ def build(root="."):
                               "read": e.get("read", ""), "address": e["address"], "source": e["source"], "tier": e.get("tier", "")})
         else:
             routers.append({"network": e["network"], "owner": e["owner"], "name": name, "address": e["address"],
-                            "source": e["source"], "note": e.get("note", ""), "basis": e["basis"], "kind": e["kind"]})
+                            "source": e["source"], "note": e.get("note", ""), "basis": e["basis"], "kind": e["kind"],
+                            **({"service": e["service"]} if e.get("service") else {})})
     key = lambda x: (x["network"], x["address"].lower())
     out = {"known-routers.json": {"schema": "rc-watch-known-routers/1", **head, "entries": sorted(routers, key=key)},
            "dex-factories.json": {"schema": "rc-watch-dex-factories/1", **head, "entries": sorted(factories, key=key)},
