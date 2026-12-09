@@ -31,7 +31,10 @@
    "status": "current",
    "logo_key": "sunswap",
    "hex": "0xeed9e56a5cddaa15ef0c42984884a8afcf1bdebb",
-   "note": ""
+   "note": "",
+   "dex": "SunSwap",
+   "version": "V1",
+   "read": "factory() (not yet confirmed on chain)"
   },
   {
    "address": "TKWJdrQkqHisa1X8HUdHEfREvTzw4pMAaY",
@@ -45,7 +48,10 @@
    "status": "current",
    "logo_key": "sunswap",
    "hex": "0x689abaeeed3f0bb3585773192e23224cac25dd41",
-   "note": ""
+   "note": "",
+   "dex": "SunSwap",
+   "version": "V2",
+   "read": "factory() (not yet confirmed on chain)"
   },
   {
    "address": "TNJVzGqKBWkJxJB5XYSqGAwUTV15U24pPq",
@@ -101,7 +107,10 @@
    "status": "current",
    "logo_key": "sunswap",
    "hex": "0xc2708485c99cd8cf058de1a9a7e3c2d8261a995c",
-   "note": ""
+   "note": "",
+   "dex": "SunSwap",
+   "version": "V3",
+   "read": "factory() (not yet confirmed on chain)"
   },
   {
    "address": "TQAvWQpT9H916GckwWDJNhYZvQMkuRL7PN",
@@ -143,7 +152,10 @@
    "status": "current",
    "logo_key": "sunswap",
    "hex": "0xd8de75898a30b097da826464e932934a512c7be3",
-   "note": ""
+   "note": "",
+   "dex": "SunSwap",
+   "version": "V4",
+   "read": "PoolManager (not yet confirmed on chain)"
   },
   {
    "address": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",

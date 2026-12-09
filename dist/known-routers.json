@@ -1,0 +1,1429 @@
+{
+ "schema": "rc-watch-known-routers/1",
+ "version": "registry 2026-12-09",
+ "updated": "2026-12-09",
+ "built_from": "rc-watch-registry networks/ (tools/build.py)",
+ "rule": "Owner-published, or the chain's official explorer name tag. Aggregator labels are leads only.",
+ "entries": [
+  {
+   "network": "arb-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v6",
+   "address": "0x111111125421cA6dc452d289314280a0f8842A65",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v5",
+   "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "SushiSwap",
+   "name": "V2 Router",
+   "address": "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506",
+   "source": "https://docs.sushi.com/contracts/cpamm",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "PancakeSwap",
+   "name": "V3 SwapRouter",
+   "address": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
+   "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Camelot",
+   "name": "AMMv3 SwapRouter",
+   "address": "0x1F721E2E82F6676FCE4eA07A5958cF098D339e18",
+   "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter",
+   "address": "0x2d01411773c8C24805306E89A41F7855C3c4Fe65",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "PancakeSwap",
+   "name": "Smart Router",
+   "address": "0x32226588378236Fd0c7c4053999F88aC0e5cAc77",
+   "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "V2Router02",
+   "address": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Camelot",
+   "name": "AMMv4 SwapRouter",
+   "address": "0x4ee15342d6Deb297c3A2aA7CFFd451f788675F53",
+   "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "KyberSwap",
+   "name": "MetaAggregationRouterV2",
+   "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter02",
+   "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Velora (ParaSwap)",
+   "name": "Augustus v6.2",
+   "address": "0x6A000F20005980200259B80c5102003040001068",
+   "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1.1",
+   "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "PancakeSwap",
+   "name": "V2 Router",
+   "address": "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb",
+   "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "KyberSwap",
+   "name": "AggregationExecutorProxy",
+   "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
+   "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Camelot",
+   "name": "CamelotYakRouter",
+   "address": "0x99D4e80DB0C023EFF8D25d8155E0dCFb5aDDeC5E",
+   "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Camelot",
+   "name": "AMMv2 Router",
+   "address": "0xc873fEcbd354f5A56E00E710B90EF4201db2448d",
+   "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter (deprecated)",
+   "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "Marked deprecated in the owner's deployments.json.",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v6",
+   "address": "0x111111125421cA6dc452d289314280a0f8842A65",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v5",
+   "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LBRouter v2.2",
+   "address": "0x18556DA13313f3532c54711497A8FedAC273220E",
+   "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "MetaMask",
+   "name": "Swap Router",
+   "address": "0x1a1ec25DC08e98e5E93F1104B5e5cdD298707d31",
+   "source": "Snowtrace name tag \"MetaMask: Swap Router\" (+ tag Router), https://snowtrace.io/address/0x1a1ec25DC08e98e5E93F1104B5e5cdD298707d31, 2026-11-14T23:43Z, screenshot session_inputs/2026-11-14/2343_input_screenshot_snowtrace_1a1ec2-metamask-swap-router-label.jpg",
+   "note": "DECISIONS 0010Z",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "SushiSwap",
+   "name": "V2 Router",
+   "address": "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506",
+   "source": "https://docs.sushi.com/contracts/cpamm",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "Joe Aggregator",
+   "address": "0x45A62B090DF48243F12A21897e7ed91863E2c86b",
+   "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "V2Router02",
+   "address": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Pangolin",
+   "name": "V3 SwapRouter",
+   "address": "0x5485A0751a249225D3bA2f6f296551507e22547f",
+   "source": "https://docs.pangolin.exchange/developers/contracts-and-integration-reference/avalanche-v3",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Pharaoh",
+   "name": "UniversalRouter",
+   "address": "0x5AcC35397D2ce81Ac54A4B1c6D9e1FB29F8EC6C6",
+   "source": "https://docs.phar.gg/pages/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "Router V1",
+   "address": "0x60aE616a2155Ee3d9A68541Ba4544862310933d4",
+   "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "KyberSwap",
+   "name": "MetaAggregationRouterV2",
+   "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter",
+   "address": "0x661E93cca42AfacB172121EF892830cA3b70F08d",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Velora (ParaSwap)",
+   "name": "Augustus v6.2",
+   "address": "0x6A000F20005980200259B80c5102003040001068",
+   "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1.1",
+   "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "KyberSwap",
+   "name": "AggregationExecutorProxy",
+   "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
+   "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Pharaoh",
+   "name": "Router",
+   "address": "0x9CEE04bDcE127DA7E448A333f006DEFb3d5e38cC",
+   "source": "https://docs.phar.gg/pages/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LBRouter v2.1",
+   "address": "0xb4315e873dBcf96Ffd0acd8EA43f689D8c20fB30",
+   "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter02",
+   "address": "0xbb00FF08d01D300023C629E8fFfFcb65A5a578cE",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Pharaoh",
+   "name": "SwapRouter",
+   "address": "0xc8B8fCbDb5C019D7802fFb0b39603395D7d3915c",
+   "source": "https://docs.phar.gg/pages/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LBRouter v2.0",
+   "address": "0xE3Ffc583dC176575eEA7FD9dF2A7c65F7E23f4C3",
+   "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Pangolin",
+   "name": "V2 Router",
+   "address": "0xE54Ca86531e17Ef3616d22Ca28b0D458b6C89106",
+   "source": "https://docs.pangolin.exchange/developers/contracts-and-integration-reference/avalanche-v2",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Pharaoh",
+   "name": "DLMMRouter",
+   "address": "0xff2BEFC4ff86CB0f3e8D3d9D6200B7A05BF5D93d",
+   "source": "https://docs.phar.gg/pages/contract-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v6",
+   "address": "0x111111125421cA6dc452d289314280a0f8842A65",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v5",
+   "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "PancakeSwap",
+   "name": "V3 SwapRouter",
+   "address": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
+   "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter02",
+   "address": "0x2626664c2603336E57B271c5C0b26F421741e481",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v1.2",
+   "address": "0x3fC91A3afd70395Cd496C647d5a6CC9D4B2b7FAD",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "V2Router02",
+   "address": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "QuickSwap",
+   "name": "V2 Router",
+   "address": "0x4a012af2b05616Fb390ED32452641C3F04633bb5",
+   "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "KyberSwap",
+   "name": "MetaAggregationRouterV2",
+   "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "PancakeSwap",
+   "name": "Smart Router",
+   "address": "0x678Aa4bF4E210cf2166753e054d5b7c31cc7fa86",
+   "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Velora (ParaSwap)",
+   "name": "Augustus v6.2",
+   "address": "0x6A000F20005980200259B80c5102003040001068",
+   "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "SushiSwap",
+   "name": "V2 Router",
+   "address": "0x6BDED42c6DA8FBf0d2bA55B2fa120C5e0c8D7891",
+   "source": "https://docs.sushi.com/contracts/cpamm",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.0",
+   "address": "0x6fF5693b99212Da76ad316178A184AB56D299b43",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "PancakeSwap",
+   "name": "V2 Router",
+   "address": "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb",
+   "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "KyberSwap",
+   "name": "AggregationExecutorProxy",
+   "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
+   "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.2",
+   "address": "0xBE2257d1aAfBE6B73F67A9ac971C2F0B344Bb3c5",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Aerodrome",
+   "name": "Router",
+   "address": "0xcF77a3Ba9A5CA399B7c97c74d54e5b1Beb874E43",
+   "source": "https://aerodrome.finance/security",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter",
+   "address": "0xd6145b2D3F379919E8CdEda7B97e37c4b2Ca9c40",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "PancakeSwap",
+   "name": "Infinity UniversalRouter",
+   "address": "0xd9C500DfF816a1Da21A48A732d3498Bf09dc9AEB",
+   "source": "https://developer.pancakeswap.finance/contracts/infinity/resources/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "QuickSwap",
+   "name": "V4 SwapRouter",
+   "address": "0xe6c9bb24ddB4aE5c6632dbE0DE14e3E474c6Cb04",
+   "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1",
+   "address": "0xF3A4F4094BD2c6C06cA2F61789d8727B8d1e7259",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1.1",
+   "address": "0xFdf682F51FE81Aa4898F0AE2163d8A55c127fbC7",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "PancakeSwap",
+   "name": "V2 Router",
+   "address": "0x10ED43C718714eb63d5aA57B78B54704E256024E",
+   "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v6",
+   "address": "0x111111125421cA6dc452d289314280a0f8842A65",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v5",
+   "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "PancakeSwap",
+   "name": "Smart Router",
+   "address": "0x13f4EA83D0bd40E75C8222255bc855a974568Dd4",
+   "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "MetaMask",
+   "name": "Swap Router",
+   "address": "0x1a1ec25DC08e98e5E93F1104B5e5cdD298707d31",
+   "source": "BscScan name tag \"Metamask: Swap Router\" (+ tags DEX, Router; creator ConsenSys 1), https://bscscan.com/address/0x1a1ec25DC08e98e5E93F1104B5e5cdD298707d31, 2026-11-15T00:09Z, screenshot session_inputs/2026-11-15/0009_input_screenshot_bscscan_1a1ec2-metamask-swap-router-tag.jpg",
+   "note": "DECISIONS 0010Z",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "SushiSwap",
+   "name": "V2 Router",
+   "address": "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506",
+   "source": "https://docs.sushi.com/contracts/cpamm",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "PancakeSwap",
+   "name": "V3 SwapRouter",
+   "address": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
+   "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
+   "name": "V2Router02",
+   "address": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KyberSwap",
+   "name": "MetaAggregationRouterV2",
+   "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Velora (ParaSwap)",
+   "name": "Augustus v6.2",
+   "address": "0x6A000F20005980200259B80c5102003040001068",
+   "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1.1",
+   "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "KyberSwap",
+   "name": "AggregationExecutorProxy",
+   "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
+   "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter02",
+   "address": "0xB971eF87ede563556b2ED4b1C0b0019111Dd85d2",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "PancakeSwap",
+   "name": "Infinity UniversalRouter",
+   "address": "0xd9C500DfF816a1Da21A48A732d3498Bf09dc9AEB",
+   "source": "https://developer.pancakeswap.finance/contracts/infinity/resources/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter",
+   "address": "0xDc264714F68d84CF29BC605589405E78bDBE7C9f",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v6",
+   "address": "0x111111125421cA6dc452d289314280a0f8842A65",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v5",
+   "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "PancakeSwap",
+   "name": "Smart Router",
+   "address": "0x13f4EA83D0bd40E75C8222255bc855a974568Dd4",
+   "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "PancakeSwap",
+   "name": "V3 SwapRouter",
+   "address": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
+   "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter",
+   "address": "0x23617e59A5925b2A4Bf75d73ff6711cD0b29De85",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1.1",
+   "address": "0x4C82D1fBFe28C977cBB58D8C7FF8FCF9F70a2cCA",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KyberSwap",
+   "name": "MetaAggregationRouterV2",
+   "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter02",
+   "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Velora (ParaSwap)",
+   "name": "Augustus v6.2",
+   "address": "0x6A000F20005980200259B80c5102003040001068",
+   "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "V2Router02",
+   "address": "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "MetaMask",
+   "name": "Swap Router",
+   "address": "0x881D40237659C251811CEC9c364ef91dC08D300C",
+   "source": "Etherscan name tag \"Metamask: Swap Router\" (+ Source Code, MetaMask, DEX, Router; creator shown \"AirSwap: Legacy Deployer\", 6 yrs 33 days ago), https://etherscan.io/address/0x881D40237659C251811CEC9c364ef91dC08D300C, 2026-11-15T00:07Z, screenshot session_inputs/2026-11-15/0007_input_screenshot_etherscan_881d40-metamask-swap-router-tag.jpg",
+   "note": "DECISIONS 0010Z",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "KyberSwap",
+   "name": "AggregationExecutorProxy",
+   "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
+   "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.2",
+   "address": "0xab863E752Bf67D8DCDD929EaAe9Be9dc83Fb3BbB",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "SushiSwap",
+   "name": "V2 Router",
+   "address": "0xd9e1cE17f2641f24aE83637ab66a2cca9C378B9F",
+   "source": "https://docs.sushi.com/contracts/cpamm",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter (deprecated)",
+   "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "Marked deprecated in the owner's deployments.json.",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "PancakeSwap",
+   "name": "V2 Router",
+   "address": "0xEfF92A263d31888d860bD50809A8D171709b7b1c",
+   "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Velodrome",
+   "name": "Slipstream Swap Router",
+   "address": "0x0792a633F0c19c351081CF4B211F68F79bCc9676",
+   "source": "https://github.com/velodrome-finance/slipstream",
+   "note": "README does not name the chain; Optimism assumed",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v6",
+   "address": "0x111111125421cA6dc452d289314280a0f8842A65",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v5",
+   "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "SushiSwap",
+   "name": "V2 Router",
+   "address": "0x2ABf469074dc0b54d793850807E6eb5Faf2625b1",
+   "source": "https://docs.sushi.com/contracts/cpamm",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
+   "name": "V2Router02",
+   "address": "0x4A7b5Da61326A6379179b40d00F57E5bbDC962c2",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "KyberSwap",
+   "name": "MetaAggregationRouterV2",
+   "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter02",
+   "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Velora (ParaSwap)",
+   "name": "Augustus v6.2",
+   "address": "0x6A000F20005980200259B80c5102003040001068",
+   "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1.1",
+   "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "KyberSwap",
+   "name": "AggregationExecutorProxy",
+   "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
+   "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Velodrome",
+   "name": "Router",
+   "address": "0xa062aE8A9c5e11aaA026fc2670B0D65cCc8B2858",
+   "source": "https://github.com/velodrome-finance/contracts/tree/v2-optimism#deployment-1",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Velodrome",
+   "name": "Slipstream SwapRouter (gauges v2)",
+   "address": "0xbA3aEe516399388C779463183d00bB579f5041Ca",
+   "source": "https://github.com/velodrome-finance/slipstream",
+   "note": "README does not name the chain; Optimism assumed",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter",
+   "address": "0xC09255D86DB563cBc11C2fCf4a0C512e160111B4",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "opt-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter (deprecated)",
+   "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "Marked deprecated in the owner's deployments.json.",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v6",
+   "address": "0x111111125421cA6dc452d289314280a0f8842A65",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "1inch",
+   "name": "Aggregation Router v5",
+   "address": "0x1111111254EEB25477B68fb85Ed929f73A960582",
+   "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
+   "note": "source is 1inch's own SDK code, not a docs table",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "MetaMask",
+   "name": "Swap Router",
+   "address": "0x1a1ec25DC08e98e5E93F1104B5e5cdD298707d31",
+   "source": "PolygonScan name tag \"Metamask: Swap Router\" (+ MetaMask, DEX, Router; creator 0x7F18BB4Dd92CF2404C54CBa1A9BE4A1153bdb078, 5 yrs 125 days ago), https://polygonscan.com/address/0x1a1ec25DC08e98e5E93F1104B5e5cdD298707d31, 2026-11-15T00:07Z, screenshot session_inputs/2026-11-15/0007_input_screenshot_polygonscan_1a1ec2-metamask-swap-router-tag.jpg",
+   "note": "DECISIONS 0010Z",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "SushiSwap",
+   "name": "V2 Router",
+   "address": "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506",
+   "source": "https://docs.sushi.com/contracts/cpamm",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "KyberSwap",
+   "name": "MetaAggregationRouterV2",
+   "address": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter02",
+   "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Velora (ParaSwap)",
+   "name": "Augustus v6.2",
+   "address": "0x6A000F20005980200259B80c5102003040001068",
+   "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter v2.1.1",
+   "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "KyberSwap",
+   "name": "AggregationExecutorProxy",
+   "address": "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+   "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
+   "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "QuickSwap",
+   "name": "V4 SwapRouter",
+   "address": "0x96FeF39089380F4319e8eF01aA8338615C36f1BB",
+   "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "QuickSwap",
+   "name": "V2 Router",
+   "address": "0xa5E0829CaCEd8fFDD4De3c43696c57F7D7A678ff",
+   "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "UniversalRouter",
+   "address": "0xDc264714F68d84CF29BC605589405E78bDBE7C9f",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "SwapRouter (deprecated)",
+   "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "Marked deprecated in the owner's deployments.json.",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Uniswap",
+   "name": "V2Router02",
+   "address": "0xedf6066a2b290C185783862C7F4776A2C8077AD1",
+   "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "QuickSwap",
+   "name": "V3 Swap router",
+   "address": "0xf5b509bB0909a69B1c207E495f687a596C168E12",
+   "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunSwap V4 CLPositionManager",
+   "address": "TC8xQzPHfn5KceZV6s6GmZkBCFWWUoPXs1",
+   "source": "https://docs.sun.io/protocols/sunswap-v4/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SUN.io Smart Router (deprecated) (deprecated)",
+   "address": "TCFNp179Lg46D16zKoumd4Poa2WFFdtqYj",
+   "source": "https://docs.sun.io/protocols/smart-router/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SUN.io Smart Router (deprecated) (deprecated)",
+   "address": "TFVisXFaijZfeyeSjCEVkHfex7HGdTxzF9",
+   "source": "https://docs.sun.io/protocols/smart-router/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SUN.io Smart Router",
+   "address": "TGnC7LMji8hBpyvZt1TTEJhVpAZ5HFyJ3r",
+   "source": "https://docs.sun.io/protocols/smart-router/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunCurve USDD-USDT pool",
+   "address": "THJCvwFmu6uDqKY59JbULHDgfddy2Zojty",
+   "source": "https://docs.sun.io/protocols/suncurve/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Bridgers",
+   "name": "Bridgers",
+   "address": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
+   "source": "https://docs-bridgers-en.bridgers.xyz/",
+   "note": "Contract Address no. 6, tron mainnet, on the owner's docs page (Basic information).",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SUN.io Smart Router (deprecated) (deprecated)",
+   "address": "TJ4NNy8xZEqsowCBhLvZ45LCqPdGjkET5j",
+   "source": "https://docs.sun.io/protocols/smart-router/reference/contract/",
+   "note": "Also the router named in SUN.io notice of 17 Sep 2024 (sunio.zendesk.com 37839082907545).",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunCurve USDJ-TUSD-USDT pool",
+   "address": "TKcEU8ekq2ZoFzLSGFYCUY6aocJBX9X31b",
+   "source": "https://docs.sun.io/protocols/suncurve/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunSwap V3 NonfungiblePositionManager",
+   "address": "TLSWrv7eC1AZCXkRjpqMZUmvgd99cj7pPF",
+   "source": "https://docs.sun.io/protocols/sunswap-v3/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "position-manager"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunSwap V2 (deprecated) (deprecated)",
+   "address": "TMmRKgwC1hx4azzkXoPzujgQThzF48Actq",
+   "source": "https://docs.sun.io/protocols/sunswap-v2/reference/contract/",
+   "note": "As above: deprecated, role not stated by the page.",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunSwap V2 Router",
+   "address": "TNJVzGqKBWkJxJB5XYSqGAwUTV15U24pPq",
+   "source": "https://docs.sun.io/protocols/sunswap-v2/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunCurve USDDOLD-USDT pool",
+   "address": "TNTfaTpkdd4AQDeqr8SGG7tgdkdjdhbP5c",
+   "source": "https://docs.sun.io/protocols/suncurve/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunSwap V3 Router",
+   "address": "TQAvWQpT9H916GckwWDJNhYZvQMkuRL7PN",
+   "source": "https://docs.sun.io/protocols/sunswap-v3/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SUN.io Universal Router",
+   "address": "TQqgNg13s2DjvXhW1ky4v6TsR8wZGvb7Y4",
+   "source": "https://docs.sun.io/protocols/universal-router/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunPump PumpSmartExchangeRouter",
+   "address": "TSiiYf1b1PV1fpT9T7V4wy11btsNVajw1g",
+   "source": "https://docs.sun.io/protocols/sunpump/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunSwap V4 CLQuoter",
+   "address": "TSupQTJWWoVpUqA7KGVYb8dB97n3civwiJ",
+   "source": "https://docs.sun.io/protocols/sunswap-v4/reference/contract/",
+   "note": "Read-only helper; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "quoter"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunPump LaunchpadProxy",
+   "address": "TTfvyrAz86hbZk5iDpKD78pqLGgi8C7AAw",
+   "source": "https://docs.sun.io/protocols/sunpump/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "launchpad"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SUN.io Permit2",
+   "address": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
+   "source": "https://docs.sun.io/protocols/sunswap-v4/reference/contract/",
+   "note": "Listed on the V4 page; the same address as SUN.io notice of 5 Feb 2026 (sunio.zendesk.com 54899665032601).",
+   "basis": "owner-published",
+   "kind": "permit2"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunSwap V4 TickLens",
+   "address": "TTuDCMoRaAKGL4V1gmJpmRKpDQz2ZCRQZL",
+   "source": "https://docs.sun.io/protocols/sunswap-v4/reference/contract/",
+   "note": "Read-only helper; rarely a transfer party.",
+   "basis": "owner-published",
+   "kind": "lens"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunSwap V2 (deprecated) (deprecated)",
+   "address": "TXF1xDbVGdxFGbovmmmXvBGu8ZiE3Lq4mR",
+   "source": "https://docs.sun.io/protocols/sunswap-v2/reference/contract/",
+   "note": "The page lists it as a deprecated mainnet address without saying whether it was the factory or the router.",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "SUN.io",
+   "name": "SunPump PumpSwapRouter",
+   "address": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
+   "source": "https://docs.sun.io/protocols/sunpump/reference/contract/",
+   "note": "",
+   "basis": "owner-published",
+   "kind": "router"
+  }
+ ]
+}

@@ -4,7 +4,8 @@ Checks every networks/*.json file and exits non-zero on any fault:
   - the file shape (schema, network, entries) and every entry's required fields;
   - kind, basis and status are from the allowed lists;
   - each address's checksum: base58check for TRON (T...), EIP-55 for EVM (0x...);
-  - the entry's network matches its file; no address twice in a file.
+  - the entry's network matches its file; no address twice in a file;
+  - dist/ matches a fresh build from networks/ (tools/build.py).
 Standard library only."""
 import hashlib, json, pathlib, sys
 
@@ -95,6 +96,13 @@ def main(root="."):
     for f in files:
         fl = check_file(f); allf += fl
         n += len(json.loads(f.read_text(encoding="utf-8")).get("entries", []) or []) if not any("not JSON" in x for x in fl) else 0
+    # dist/ must be exactly what tools/build.py makes from networks/ today, so the two never drift apart.
+    if not any("not JSON" in x for x in allf):
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import build
+        for name, text in build.build(root).items():
+            p = pathlib.Path(root, "dist", name)
+            if not p.exists(): allf.append(f"dist/{name}: missing (run python tools/build.py)")
+            elif p.read_bytes() != text.encode("utf-8"): allf.append(f"dist/{name}: out of date (run python tools/build.py)")
     for x in allf: print("FAIL", x)
     print(f"{len(files)} file(s), {n} entries, {len(allf)} fault(s)")
     return 1 if allf else 0

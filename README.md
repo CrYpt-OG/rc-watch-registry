@@ -18,7 +18,9 @@ RC Watch names a node on its maps only when it knows what the address is. This r
 | Path | What it is |
 |---|---|
 | `networks/<network>.json` | One file per network, e.g. `tron-mainnet.json` |
-| `tools/check.py` | The checker. Run `python tools/check.py` from this folder before every commit |
+| `dist/known-routers.json` · `dist/dex-factories.json` | Built from `networks/` for RC Watch's Check for updates. Never edit by hand |
+| `tools/build.py` | Rebuilds `dist/`. Run `python tools/build.py` after any change to `networks/` |
+| `tools/check.py` | The checker. Run `python tools/check.py` before every commit. It refuses a `dist/` that does not match a fresh build |
 
 ## Entry fields
 
