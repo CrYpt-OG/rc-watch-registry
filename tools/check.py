@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""rc-watch-registry checker. Run from the repository root:  python tools/check.py
+Checks every networks/*.json file and exits non-zero on any fault:
+  - the file shape (schema, network, entries) and every entry's required fields;
+  - kind, basis and status are from the allowed lists;
+  - each address's checksum: base58check for TRON (T...), EIP-55 for EVM (0x...);
+  - the entry's network matches its file; no address twice in a file.
+Standard library only."""
+import hashlib, json, pathlib, sys
+
+KINDS = {"router", "bridge", "factory", "pool", "pool-manager", "position-manager", "permit2", "quoter", "lens",
+         "launchpad", "lending", "issuer", "cex-hot", "cex-cold"}
+BASES = {"owner-published", "explorer-tag"}
+STATUS = {"current", "deprecated"}
+REQUIRED = ("address", "network", "owner", "kind", "name", "basis", "source", "read_at", "status")
+
+# Keccak-256 (the pre-NIST padding Ethereum uses), for EIP-55. hashlib.sha3_256 is NOT the same hash.
+_RC = [0x0000000000000001, 0x0000000000008082, 0x800000000000808A, 0x8000000080008000, 0x000000000000808B,
+       0x0000000080000001, 0x8000000080008081, 0x8000000000008009, 0x000000000000008A, 0x0000000000000088,
+       0x0000000080008009, 0x000000008000000A, 0x000000008000808B, 0x800000000000008B, 0x8000000000008089,
+       0x8000000000008003, 0x8000000000008002, 0x8000000000000080, 0x000000000000800A, 0x800000008000000A,
+       0x8000000080008081, 0x8000000000008080, 0x0000000080000001, 0x8000000080008008]
+_ROT = [[0, 36, 3, 41, 18], [1, 44, 10, 45, 2], [62, 6, 43, 15, 61], [28, 55, 25, 21, 56], [27, 20, 39, 8, 14]]
+_M = (1 << 64) - 1
+def _rol(x, n): return ((x << n) | (x >> (64 - n))) & _M if n else x
+def _f(A):
+    for rc in _RC:
+        C = [A[x][0] ^ A[x][1] ^ A[x][2] ^ A[x][3] ^ A[x][4] for x in range(5)]
+        D = [C[(x - 1) % 5] ^ _rol(C[(x + 1) % 5], 1) for x in range(5)]
+        A = [[A[x][y] ^ D[x] for y in range(5)] for x in range(5)]
+        B = [[0] * 5 for _ in range(5)]
+        for x in range(5):
+            for y in range(5): B[y][(2 * x + 3 * y) % 5] = _rol(A[x][y], _ROT[x][y])
+        A = [[B[x][y] ^ (~B[(x + 1) % 5][y] & B[(x + 2) % 5][y]) for y in range(5)] for x in range(5)]
+        A[0][0] ^= rc
+    return A
+def keccak256(data: bytes) -> bytes:
+    rate = 136; p = bytearray(data) + b"\x01"
+    while len(p) % rate: p += b"\x00"
+    p[-1] |= 0x80
+    A = [[0] * 5 for _ in range(5)]
+    for i in range(0, len(p), rate):
+        blk = p[i:i + rate]
+        for j in range(rate // 8): A[j % 5][j // 5] ^= int.from_bytes(blk[8 * j:8 * j + 8], "little")
+        A = _f(A)
+    return b"".join(A[j % 5][j // 5].to_bytes(8, "little") for j in range(4))
+
+def eip55_ok(a):
+    if len(a) != 42 or not a.startswith("0x"): return False
+    h = a[2:]
+    try: int(h, 16)
+    except ValueError: return False
+    d = keccak256(h.lower().encode()).hex()
+    return all((c.upper() if int(d[i], 16) >= 8 else c.lower()) == c for i, c in enumerate(h))
+
+B58 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
+def tron_ok(a):
+    if len(a) != 34 or not a.startswith("T") or any(c not in B58 for c in a): return False
+    n = 0
+    for c in a: n = n * 58 + B58.index(c)
+    try: b = n.to_bytes(25, "big")
+    except OverflowError: return False
+    return b[0] == 0x41 and hashlib.sha256(hashlib.sha256(b[:21]).digest()).digest()[:4] == b[21:]
+
+def check_file(path):
+    faults = []
+    try: j = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as e: return [f"{path.name}: not JSON ({e})"]
+    net = path.stem
+    if j.get("network") != net: faults.append(f"{path.name}: network is {j.get('network')!r}, file says {net!r}")
+    if not str(j.get("schema", "")).startswith("rc-watch-registry/"): faults.append(f"{path.name}: schema missing")
+    ents = j.get("entries")
+    if not isinstance(ents, list) or not ents: return faults + [f"{path.name}: no entries list"]
+    seen = {}
+    for i, e in enumerate(ents):
+        where = f"{path.name} #{i + 1} {e.get('address', '?')}"
+        for k in REQUIRED:
+            if not str(e.get(k, "")).strip(): faults.append(f"{where}: {k} missing")
+        if e.get("network") != net: faults.append(f"{where}: network {e.get('network')!r} in {net} file")
+        if e.get("kind") not in KINDS: faults.append(f"{where}: kind {e.get('kind')!r} not allowed")
+        if e.get("basis") not in BASES: faults.append(f"{where}: basis {e.get('basis')!r} not allowed")
+        if e.get("status") not in STATUS: faults.append(f"{where}: status {e.get('status')!r} not allowed")
+        a = str(e.get("address", ""))
+        ok = tron_ok(a) if net.startswith("tron") else eip55_ok(a)
+        if not ok: faults.append(f"{where}: checksum fails")
+        key = a.lower()
+        if key in seen: faults.append(f"{where}: same address as #{seen[key]}")
+        else: seen[key] = i + 1
+    return faults
+
+def main(root="."):
+    files = sorted(pathlib.Path(root, "networks").glob("*.json"))
+    if not files: print("FAIL: no networks/*.json found (refusing an empty pass)"); return 2
+    allf, n = [], 0
+    for f in files:
+        fl = check_file(f); allf += fl
+        n += len(json.loads(f.read_text(encoding="utf-8")).get("entries", []) or []) if not any("not JSON" in x for x in fl) else 0
+    for x in allf: print("FAIL", x)
+    print(f"{len(files)} file(s), {n} entries, {len(allf)} fault(s)")
+    return 1 if allf else 0
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "."))
