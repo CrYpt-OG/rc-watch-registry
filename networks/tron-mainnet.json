@@ -1479,6 +1479,20 @@
    "logo_key": "bttc",
    "note": "BTTC PoS bridge, mintable assets. RootChainManager and the main ERC20 predicate are not on this page",
    "hex": "0x2f544a13a8017d8584748261bc7a698ddc36c3c7"
+  },
+  {
+   "address": "TYVWGh8XkmU49Hi9PkGAZXiiJPB3J5zJZy",
+   "network": "tron-mainnet",
+   "owner": "Relay",
+   "kind": "solver",
+   "name": "Relay solver (Tron)",
+   "basis": "owner-published",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:5xZ",
+   "status": "current",
+   "logo_key": "relay",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination",
+   "hex": "0xf70da97812cb96acdf810712aa562db8dfa3dbef"
   }
  ]
 }

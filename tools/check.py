@@ -10,7 +10,8 @@ Standard library only."""
 import hashlib, json, pathlib, sys
 
 KINDS = {"router", "bridge", "factory", "pool", "pool-manager", "position-manager", "permit2", "quoter", "lens",
-         "launchpad", "lending", "issuer", "cex", "cex-hot", "cex-cold"}
+         "launchpad", "lending", "issuer", "cex", "cex-hot", "cex-cold",
+         "gas-supplier", "solver"}
 BASES = {"owner-published", "explorer-tag"}
 STATUS = {"current", "deprecated"}
 REQUIRED = ("address", "network", "owner", "kind", "name", "basis", "source", "read_at", "status")

@@ -1716,6 +1716,84 @@
    "status": "current",
    "logo_key": "balancer",
    "note": "Balancer v3"
+  },
+  {
+   "address": "0x9dDA6Ef3D919c9bC8885D5560999A3640431e8e6",
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "kind": "router",
+   "name": "Router",
+   "basis": "explorer-tag",
+   "source": "BaseScan (basescan.org) name tag \"Metamask: Router\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "read_at": "2026-12-09T18:45Z",
+   "status": "current",
+   "logo_key": "metamask",
+   "note": "MetaMask Swaps"
+  },
+  {
+   "address": "0xA5c1Ce365ddb5a91ff466774ec4bDF8f97cb9f55",
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "kind": "router",
+   "name": "Swap Spender",
+   "basis": "explorer-tag",
+   "source": "BaseScan (basescan.org) name tag \"MetaMask: Swap Spender\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "read_at": "2026-12-09T18:45Z",
+   "status": "current",
+   "logo_key": "metamask",
+   "note": "MetaMask Swaps"
+  },
+  {
+   "address": "0xC066ac5D385419B1A8c43A0E146fA439837a8B8c",
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "kind": "gas-supplier",
+   "name": "MetaMask: Gas Station",
+   "basis": "explorer-tag",
+   "source": "BaseScan (basescan.org) name tag \"MetaMask: Gas Station\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "read_at": "2026-12-09T18:45Z",
+   "status": "current",
+   "logo_key": "metamask",
+   "note": "MetaMask gas supplier (pays gas for users' transactions)"
+  },
+  {
+   "address": "0xB01caEa8c6C47bbf4F4b4c5080Ca642043359C2E",
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "kind": "gas-supplier",
+   "name": "MetaMask: Gas Station 2",
+   "basis": "explorer-tag",
+   "source": "BaseScan (basescan.org) name tag \"MetaMask: Gas Station 2\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "read_at": "2026-12-09T18:45Z",
+   "status": "current",
+   "logo_key": "metamask",
+   "note": "MetaMask gas supplier (pays gas for users' transactions)"
+  },
+  {
+   "address": "0xB42F812A44c22cc6b861478900401ee759EbEAD6",
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "kind": "gas-supplier",
+   "name": "MetaMask: Gas Station 3",
+   "basis": "explorer-tag",
+   "source": "BaseScan (basescan.org) name tag \"MetaMask: Gas Station 3\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "read_at": "2026-12-09T18:45Z",
+   "status": "current",
+   "logo_key": "metamask",
+   "note": "MetaMask gas supplier (pays gas for users' transactions)"
+  },
+  {
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "network": "base-mainnet",
+   "owner": "Relay",
+   "kind": "solver",
+   "name": "Relay solver (EVM)",
+   "basis": "owner-published",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "read_at": "2026-12-09T18:5xZ",
+   "status": "current",
+   "logo_key": "relay",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains"
   }
  ]
 }

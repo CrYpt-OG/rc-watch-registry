@@ -25,6 +25,15 @@
   },
   {
    "network": "arb-mainnet",
+   "dex": "LFJ (Trader Joe)",
+   "kind": "",
+   "read": "",
+   "address": "0x1886D09C9Ade0c5DB822D85D21678Db67B6c2982",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
    "dex": "Camelot",
    "kind": "AMMv3 (Algebra)",
    "read": "factory() (confirmed on a live pool 15 Nov, reading 0056_)",
@@ -138,6 +147,33 @@
    "read": "",
    "address": "0x8A8B9f35765899B3a0291700141470D79EA2eA88",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "LFJ (Trader Joe)",
+   "kind": "",
+   "read": "",
+   "address": "0x8e42f2F4101563bF679975178e880FD87d3eFd4e",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "LFJ (Trader Joe)",
+   "kind": "",
+   "read": "",
+   "address": "0xaE4EC9901c3076D0DdBe76A520F9E90a6227aCB7",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "arb-mainnet",
+   "dex": "LFJ (Trader Joe)",
+   "kind": "",
+   "read": "",
+   "address": "0xb43120c4745967fa9b93E79C149E66B0f2D6Fe0c",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {
@@ -682,12 +718,39 @@
   },
   {
    "network": "bnb-mainnet",
+   "dex": "LFJ (Trader Joe)",
+   "kind": "",
+   "read": "",
+   "address": "0x43646A8e839B2f2766392C1BF8f60F6e587B6960",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "bnb-mainnet",
+   "dex": "LFJ (Trader Joe)",
+   "kind": "",
+   "read": "",
+   "address": "0x4f8bdc85E3eec5b9dE67097c3f59B6Db025d9986",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "tier": ""
+  },
+  {
+   "network": "bnb-mainnet",
    "dex": "Uniswap",
    "kind": "V2",
    "read": "factory()",
    "address": "0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "tier": "labs-supported"
+  },
+  {
+   "network": "bnb-mainnet",
+   "dex": "LFJ (Trader Joe)",
+   "kind": "",
+   "read": "",
+   "address": "0x8e42f2F4101563bF679975178e880FD87d3eFd4e",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "tier": ""
   },
   {
    "network": "bnb-mainnet",
@@ -903,6 +966,15 @@
    "read": "factory()",
    "address": "0xC0AEe478e3658e2610c5F7A4A2E1777cE9e4f2Ac",
    "source": "https://docs.sushi.com/contracts/cpamm",
+   "tier": ""
+  },
+  {
+   "network": "eth-mainnet",
+   "dex": "LFJ (Trader Joe)",
+   "kind": "",
+   "read": "",
+   "address": "0xDC8d77b69155c7E68A95a4fb0f06a71FF90B943a",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/ethereum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
    "tier": ""
   },
   {

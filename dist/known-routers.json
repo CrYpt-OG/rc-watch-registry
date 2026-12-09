@@ -167,6 +167,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.2 LBRouter",
+   "address": "0x18556DA13313f3532c54711497A8FedAC273220E",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.2",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Circle",
    "name": "CCTP V1 TokenMessenger (deprecated)",
    "address": "0x19330d10D9Cc8751218eaf51E8885D058642E08A",
@@ -344,6 +354,26 @@
    "note": "Deployed at block 333624754.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ Routers Joe Aggregator",
+   "address": "0x45A62B090DF48243F12A21897e7ed91863E2c86b",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ Routers",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.1 LimitOrderManager",
+   "address": "0x46bA84780f9a7b34C8B0E24Df07a260Fa952195D",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.1",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "arb-mainnet",
@@ -527,6 +557,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.0 LBRouter",
+   "address": "0x7BFd7192E76D950832c77BB412aaE841049D8D9B",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.0",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositVanillaCCTP",
    "address": "0x7c91B9D7A20135C597D2c394C9Aaf7667f39272E",
@@ -637,6 +677,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "MetaMask",
+   "name": "Swap Router",
+   "address": "0x9dDA6Ef3D919c9bC8885D5560999A3640431e8e6",
+   "source": "Arbiscan (arbiscan.io) name tag \"MetaMask: Swap Router\", label page https://arbiscan.io/accounts/label/metamask; screenshot 1846_input_screenshot_arbiscan_label-metamask.jpg",
+   "note": "MetaMask Swaps",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositFactory",
    "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
@@ -654,6 +704,16 @@
    "note": "Stargate V2 (assetId 13, type NATIVE)",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ Helper contracts LiquidityHelperContract",
+   "address": "0xA5c68C9E55Dde3505e60c4B5eAe411e2977dfB35",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ Helper contracts",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "arb-mainnet",
@@ -697,6 +757,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "MetaMask",
+   "name": "MetaMask: Gas Station 2",
+   "address": "0xB01caEa8c6C47bbf4F4b4c5080Ca642043359C2E",
+   "source": "Arbiscan (arbiscan.io) name tag \"MetaMask: Gas Station 2\", label page https://arbiscan.io/accounts/label/metamask; screenshot 1846_input_screenshot_arbiscan_label-metamask.jpg",
+   "note": "MetaMask gas supplier (pays gas for users' transactions)",
+   "basis": "explorer-tag",
+   "kind": "gas-supplier"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI FeeCollector",
    "address": "0xB0210dE78E28e2633Ca200609D9f528c13c26cD9",
@@ -727,6 +797,26 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "MetaMask",
+   "name": "MetaMask: Gas Station 3",
+   "address": "0xB42F812A44c22cc6b861478900401ee759EbEAD6",
+   "source": "Arbiscan (arbiscan.io) name tag \"MetaMask: Gas Station 3\", label page https://arbiscan.io/accounts/label/metamask; screenshot 1846_input_screenshot_arbiscan_label-metamask.jpg",
+   "note": "MetaMask gas supplier (pays gas for users' transactions)",
+   "basis": "explorer-tag",
+   "kind": "gas-supplier"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.1 LBRouter",
+   "address": "0xb4315e873dBcf96Ffd0acd8EA43f689D8c20fB30",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.1",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Relay",
    "name": "Relay Router v3",
    "address": "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
@@ -734,6 +824,16 @@
    "note": "Relay; v3 stays live during the move to v3.2 (Relay docs). Cancun-column address, the column whose v3.2 pair is this chain's current pair",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V1 Router V1",
+   "address": "0xbeE5c10Cf6E4F68f831E11C1D9E59B43560B3642",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V1",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "arb-mainnet",
@@ -977,6 +1077,16 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (EVM)",
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
+   "basis": "owner-published",
+   "kind": "solver"
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI OutputValidator",
    "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
@@ -984,6 +1094,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "arb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.1 Autopools ETH-USDC_15bps",
+   "address": "0xFd421D60905d2f7caBd49e6A5703A3499367B8F4",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.1 Autopools",
+   "basis": "owner-published",
+   "kind": "pool"
   },
   {
    "network": "arb-mainnet",
@@ -1947,6 +2067,16 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (EVM)",
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
+   "basis": "owner-published",
+   "kind": "solver"
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI OutputValidator",
    "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
@@ -2687,6 +2817,16 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "MetaMask",
+   "name": "Router",
+   "address": "0x9dDA6Ef3D919c9bC8885D5560999A3640431e8e6",
+   "source": "BaseScan (basescan.org) name tag \"Metamask: Router\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "note": "MetaMask Swaps",
+   "basis": "explorer-tag",
+   "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositFactory",
    "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
@@ -2704,6 +2844,16 @@
    "note": "Deployed at block 42117817.",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "name": "Swap Spender",
+   "address": "0xA5c1Ce365ddb5a91ff466774ec4bDF8f97cb9f55",
+   "source": "BaseScan (basescan.org) name tag \"MetaMask: Swap Spender\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "note": "MetaMask Swaps",
+   "basis": "explorer-tag",
+   "kind": "router"
   },
   {
    "network": "base-mainnet",
@@ -2734,6 +2884,26 @@
    "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "name": "MetaMask: Gas Station 2",
+   "address": "0xB01caEa8c6C47bbf4F4b4c5080Ca642043359C2E",
+   "source": "BaseScan (basescan.org) name tag \"MetaMask: Gas Station 2\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "note": "MetaMask gas supplier (pays gas for users' transactions)",
+   "basis": "explorer-tag",
+   "kind": "gas-supplier"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "name": "MetaMask: Gas Station 3",
+   "address": "0xB42F812A44c22cc6b861478900401ee759EbEAD6",
+   "source": "BaseScan (basescan.org) name tag \"MetaMask: Gas Station 3\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "note": "MetaMask gas supplier (pays gas for users' transactions)",
+   "basis": "explorer-tag",
+   "kind": "gas-supplier"
   },
   {
    "network": "base-mainnet",
@@ -2804,6 +2974,16 @@
    "note": "LI.FI",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "MetaMask",
+   "name": "MetaMask: Gas Station",
+   "address": "0xC066ac5D385419B1A8c43A0E146fA439837a8B8c",
+   "source": "BaseScan (basescan.org) name tag \"MetaMask: Gas Station\", label page https://basescan.org/accounts/label/metamask; screenshot 1846_input_screenshot_basescan_label-metamask.jpg",
+   "note": "MetaMask gas supplier (pays gas for users' transactions)",
+   "basis": "explorer-tag",
+   "kind": "gas-supplier"
   },
   {
    "network": "base-mainnet",
@@ -2994,6 +3174,16 @@
    "note": "",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "base-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (EVM)",
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
+   "basis": "owner-published",
+   "kind": "solver"
   },
   {
    "network": "base-mainnet",
@@ -3247,6 +3437,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.1 Autopools BNB-USDT_15bps",
+   "address": "0x1a83Dc9533Dd1E0dcCDb51A7505e0B42f679D210",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.1 Autopools (listed under Legacy Pools)",
+   "basis": "owner-published",
+   "kind": "pool"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "SushiSwap",
    "name": "V2 Router",
    "address": "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506",
@@ -3374,6 +3574,16 @@
    "note": "JustLend bStock on BSC (BEB vault)",
    "basis": "owner-published",
    "kind": "lending"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.1 LimitOrderManager",
+   "address": "0x46bA84780f9a7b34C8B0E24Df07a260Fa952195D",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.1 (listed under Legacy Pools)",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "bnb-mainnet",
@@ -3617,6 +3827,16 @@
   },
   {
    "network": "bnb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V1 Router V1",
+   "address": "0x89Fa1974120d2a7F83a0cb80df3654721c6a38Cd",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V1 (listed under Legacy Pools)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
    "owner": "Uniswap",
    "name": "UniversalRouter v2.1.1",
    "address": "0x8B844f885672f333Bc0042cB669255f93a4C1E6b",
@@ -3774,6 +3994,26 @@
    "note": "LayerZero V2",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.1 LBRouter",
+   "address": "0xb4315e873dBcf96Ffd0acd8EA43f689D8c20fB30",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.1 (listed under Legacy Pools)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.0 LBRouter",
+   "address": "0xb66A2704a0dabC1660941628BE987B4418f7a9E8",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.0 (listed under Legacy Pools)",
+   "basis": "owner-published",
+   "kind": "router"
   },
   {
    "network": "bnb-mainnet",
@@ -4024,6 +4264,16 @@
    "note": "Balancer v2",
    "basis": "owner-published",
    "kind": "router"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (EVM)",
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
+   "basis": "owner-published",
+   "kind": "solver"
   },
   {
    "network": "bnb-mainnet",
@@ -4867,6 +5117,16 @@
   },
   {
    "network": "eth-mainnet",
+   "owner": "LFJ (Trader Joe)",
+   "name": "LFJ V2.1 LBRouter",
+   "address": "0x9A93a421b74F1c5755b83dD2C211614dC419C44b",
+   "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/ethereum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
+   "note": "LFJ V2.1 (listed under Legacy Pools)",
+   "basis": "owner-published",
+   "kind": "router"
+  },
+  {
+   "network": "eth-mainnet",
    "owner": "Across",
    "name": "Across CounterfactualDepositFactory",
    "address": "0x9F62dcc4B939485911C4f9b24BdCa4324D6b97d1",
@@ -5274,6 +5534,16 @@
    "note": "On Ethereum, for Robinhood Chain (chain 4663).",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "eth-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (EVM)",
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
+   "basis": "owner-published",
+   "kind": "solver"
   },
   {
    "network": "eth-mainnet",
@@ -6207,6 +6477,16 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (EVM)",
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
+   "basis": "owner-published",
+   "kind": "solver"
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "LI.FI",
    "name": "LI.FI OutputValidator",
    "address": "0xFafE4c4CEc5Ed070A4aFDc0f92826c5Ba276Cb80",
@@ -7117,6 +7397,16 @@
   },
   {
    "network": "polygon-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (EVM)",
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
+   "basis": "owner-published",
+   "kind": "solver"
+  },
+  {
+   "network": "polygon-mainnet",
    "owner": "Across",
    "name": "Across 1inch UniversalSwapAndBridge",
    "address": "0xF9735e425A36d22636EF4cb75c7a6c63378290CA",
@@ -7644,6 +7934,16 @@
    "note": "deBridge DLN",
    "basis": "owner-published",
    "kind": "bridge"
+  },
+  {
+   "network": "robinhood-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (EVM)",
+   "address": "0xf70da97812CB96acDF810712Aa562db8dfA3dbEF",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination. One EVM address listed for all EVM chains",
+   "basis": "owner-published",
+   "kind": "solver"
   },
   {
    "network": "robinhood-mainnet",
@@ -8664,6 +8964,16 @@
    "note": "JustLend V2 (Moolah)",
    "basis": "owner-published",
    "kind": "lending"
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "Relay",
+   "name": "Relay solver (Tron)",
+   "address": "TYVWGh8XkmU49Hi9PkGAZXiiJPB3J5zJZy",
+   "source": "Relay docs https://docs.relay.link/references/api/api_resources/contract-addresses (Solver Addresses table: one EVM address and one Tron address), read in Claude's Chrome tab 2026-12-09T18:5xZ; transcription checked by sha256 against the page",
+   "note": "Relay solver: fills orders in existing integrations. Relay says it is not a universal deposit destination",
+   "basis": "owner-published",
+   "kind": "solver"
   },
   {
    "network": "tron-mainnet",

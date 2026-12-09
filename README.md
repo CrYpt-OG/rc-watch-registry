@@ -31,7 +31,7 @@ RC Watch names a node on its maps only when it knows what the address is. This r
 | `address` | Full address, checksummed (EIP-55 on EVM, base58check on TRON) |
 | `network` | Same as the file name |
 | `owner` · `name` | Who runs it, and its own name for the contract |
-| `kind` | router · bridge · factory · pool · pool-manager · position-manager · permit2 · quoter · lens · launchpad · lending · issuer · cex · cex-hot · cex-cold. `cex` is an exchange wallet whose tag states no role; its `name` is the tag as written |
+| `kind` | router · bridge · factory · pool · pool-manager · position-manager · permit2 · quoter · lens · launchpad · lending · issuer · cex · cex-hot · cex-cold · gas-supplier · solver. `cex` is an exchange wallet whose tag states no role; its `name` is the tag as written. `gas-supplier` is a service's wallet that pays gas for its users. `solver` is a service's wallet that fills cross-chain orders |
 | `basis` · `source` · `read_at` | Why it is in, the page it came from, when that page was read (UTC) |
 | `status` | `current`, or `deprecated` when the owner says so. Deprecated entries stay, so old transactions still get a name |
 | `logo_key` · `hex` · `note` | Logo name in RC Watch, the 0x form of a TRON address, anything else worth knowing |
