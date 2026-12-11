@@ -5,7 +5,9 @@ Checks every networks/*.json file and exits non-zero on any fault:
   - kind, basis and status are from the allowed lists; an aggregator-lead name ends "(<aggregator> lead)";
   - each address's checksum: base58check for TRON (T...), EIP-55 for EVM (0x...);
   - the entry's network matches its file; no address twice in a file;
-  - dist/ matches a fresh build from networks/ (tools/build.py).
+  - every logo_key is letters a-z only and has its image in logos/logos.json, and every logos key is used;
+  - a token entry (token_role) has its symbol and official flag;
+  - dist/ matches a fresh build from networks/ and logos/ (tools/build.py).
 Standard library only."""
 import hashlib, json, pathlib, sys
 
@@ -20,6 +22,10 @@ BASES = {"owner-published", "explorer-tag", "aggregator-lead"}
 AGGREGATORS = ("DefiLlama", "Arkham", "OKLink", "DeBank", "CoinGecko")  # an aggregator-lead name ends "(<aggregator> lead)"
 STATUS = {"current", "deprecated"}
 REQUIRED = ("address", "network", "owner", "kind", "name", "basis", "source", "read_at", "status")
+import re
+KEY_RE = re.compile(r"^[a-z]+$")   # RC Watch takes a logo key of letters only (its /media/owner/<key> route)
+TOKEN_ROLES = {"stablecoin", "wrapped-native"}
+LOGO_REQUIRED = ("key", "name", "basis", "url", "source", "read_at")
 
 # Keccak-256 (the pre-NIST padding Ethereum uses), for EIP-55. hashlib.sha3_256 is NOT the same hash.
 _RC = [0x0000000000000001, 0x0000000000008082, 0x800000000000808A, 0x8000000080008000, 0x000000000000808B,
@@ -90,6 +96,13 @@ def check_file(path):
         if e.get("status") not in STATUS: faults.append(f"{where}: status {e.get('status')!r} not allowed")
         if e.get("basis") == "aggregator-lead" and not any(str(e.get("name", "")).endswith(f"({g} lead)") for g in AGGREGATORS):
             faults.append(f"{where}: an aggregator-lead name must end with '(<aggregator> lead)'")
+        lk = e.get("logo_key", "")
+        if lk and not KEY_RE.match(str(lk)): faults.append(f"{where}: logo_key {lk!r} must be letters a-z only")
+        if lk and LOGO_KEYS is not None and lk not in LOGO_KEYS: faults.append(f"{where}: logo_key {lk!r} has no entry in logos/logos.json")
+        if "token_role" in e:
+            if e["token_role"] not in TOKEN_ROLES: faults.append(f"{where}: token_role {e.get('token_role')!r} not allowed")
+            if not str(e.get("symbol", "")).strip(): faults.append(f"{where}: a token entry needs its symbol")
+            if not isinstance(e.get("official"), bool): faults.append(f"{where}: official must be true or false")
         a = str(e.get("address", ""))
         ok = tron_ok(a) if net.startswith("tron") else eip55_ok(a)
         if not ok: faults.append(f"{where}: checksum fails")
@@ -98,10 +111,38 @@ def check_file(path):
         else: seen[key] = i + 1
     return faults
 
+LOGO_KEYS = None
+def check_logos(root):
+    """logos/logos.json: every key letters only and once; each entry's fields; url https; sha256 of the source file given."""
+    global LOGO_KEYS
+    p = pathlib.Path(root, "logos", "logos.json")
+    try: j = json.loads(p.read_text(encoding="utf-8"))
+    except Exception as e: LOGO_KEYS = set(); return [f"logos/logos.json: missing or not JSON ({e})"]
+    faults, keys = [], set()
+    if j.get("schema") != "rc-watch-logos/1": faults.append("logos/logos.json: schema missing")
+    for i, e in enumerate(j.get("entries") or []):
+        where = f"logos/logos.json #{i + 1} {e.get('key', '?')}"
+        for k in LOGO_REQUIRED:
+            if not str(e.get(k, "")).strip(): faults.append(f"{where}: {k} missing")
+        if not KEY_RE.match(str(e.get("key", ""))): faults.append(f"{where}: key must be letters a-z only")
+        if e.get("key") in keys: faults.append(f"{where}: key twice")
+        keys.add(e.get("key"))
+        if e.get("basis") not in ("owner-published", "aggregator-lead"): faults.append(f"{where}: basis {e.get('basis')!r} not allowed")
+        if not str(e.get("url", "")).startswith("https://"): faults.append(f"{where}: url must be https")
+        if "file_sha256" in e and not re.fullmatch(r"[0-9a-f]{64}", str(e["file_sha256"])): faults.append(f"{where}: file_sha256 is not a sha256")
+    if not keys: faults.append("logos/logos.json: no entries")
+    LOGO_KEYS = keys
+    return faults
+
 def main(root="."):
     files = sorted(pathlib.Path(root, "networks").glob("*.json"))
     if not files: print("FAIL: no networks/*.json found (refusing an empty pass)"); return 2
-    allf, n = [], 0
+    allf, n = check_logos(root), 0
+    used = set()
+    for f in files:
+        try: used |= {e.get("logo_key") for e in json.loads(f.read_text(encoding="utf-8")).get("entries", []) if e.get("logo_key")}
+        except Exception: pass
+    for k in sorted((LOGO_KEYS or set()) - used): allf.append(f"logos/logos.json: key {k!r} is used by no entry")
     for f in files:
         fl = check_file(f); allf += fl
         n += len(json.loads(f.read_text(encoding="utf-8")).get("entries", []) or []) if not any("not JSON" in x for x in fl) else 0

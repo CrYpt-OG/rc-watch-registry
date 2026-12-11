@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "robinhood-mainnet",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -246,7 +246,10 @@
    "read_at": "2026-12-09T15:39Z",
    "status": "current",
    "logo_key": "robinhood",
-   "note": "Wrapped ETH on Robinhood Chain, as the owner's page lists it."
+   "note": "Wrapped ETH on Robinhood Chain, as the owner's page lists it.",
+   "symbol": "WETH",
+   "token_role": "wrapped-native",
+   "official": true
   },
   {
    "address": "0xD29C85F15DF544bA632C9E25829fd29d767d7978",
@@ -700,7 +703,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {
@@ -713,7 +716,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {
@@ -726,7 +729,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {

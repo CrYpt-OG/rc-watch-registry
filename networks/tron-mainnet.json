@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "tron-mainnet",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -3805,7 +3805,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "butter",
    "note": "TRONSCAN tag \"Butter Network: Bridge\". Found by TRONSCAN search (bridge); contract"
   },
   {
@@ -3831,7 +3831,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "bridgers",
    "note": "TRONSCAN tag \"Bridgers:Cross-chain Bridge\", name \"Bridgers\". Found by TRONSCAN search (bridge); contract"
   },
   {
@@ -3844,7 +3844,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "symbiosis",
    "note": "TRONSCAN tag \"Symbiosis Finance: BridgeV2\", name \"BridgeV2\". Found by TRONSCAN search (bridge,symbiosis); contract"
   },
   {
@@ -3857,7 +3857,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "butter",
    "note": "TRONSCAN tag \"Butter Network: SwapAndBridge\". Found by TRONSCAN search (bridge); contract"
   },
   {
@@ -3870,7 +3870,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "binance",
    "note": "TRONSCAN shows this account as a Super Representative \"Binance Staking\" with the website https://www.binance.com/en/staking. Found by TRONSCAN search (staking); account"
   },
   {
@@ -3883,7 +3883,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "kraken",
    "note": "TRONSCAN shows this account as a Super Representative \"Kraken\" with the website https://www.kraken.com/institutions/staking. Found by TRONSCAN search (staking,stake); account"
   },
   {
@@ -3896,7 +3896,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "binance",
    "note": "TRONSCAN shows this account as a Super Representative \"BinanceStaking\" with the website https://www.binance.com/en/staking. Found by TRONSCAN search (staking); account"
   },
   {
@@ -3974,7 +3974,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "bttc",
    "note": "TRONSCAN tag \"BitTorrent：Stake Manager Proxy\", name \"StakeManagerProxy\". Found by TRONSCAN search (stake); contract"
   },
   {
@@ -3987,7 +3987,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "sunswap",
    "note": "TRONSCAN tag \"SUN: Staker Simple Stand Alone\", name \"SunStakerSimpleStandAlone\". Found by TRONSCAN search (stake); contract"
   },
   {
@@ -4052,7 +4052,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "TRONSCAN tag \"LayerZero: Tron EndpointV2\", name \"OptimizedTransparentUpgradeableP\". Found by TRONSCAN search (layerzero); contract"
   },
   {
@@ -4065,7 +4065,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "TRONSCAN tag \"LayerZero: DeadDVN\", name \"DeadDVN\". Found by TRONSCAN search (layerzero); contract"
   },
   {
@@ -4078,7 +4078,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "TRONSCAN tag \"LayerZero: Blocked Message Library\", name \"CreatedByContract\". Found by TRONSCAN search (layerzero); contract"
   },
   {
@@ -4091,7 +4091,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "symbiosis",
    "note": "TRONSCAN tag \"Symbiosis Finance: OnchainSwapV3\", name \"OnchainSwapV3\". Found by TRONSCAN search (symbiosis); contract"
   },
   {
@@ -4104,7 +4104,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "bttc",
    "note": "TRONSCAN tag \"BTTC:Submit Checkpoint\", name \"RootChainProxy\". Found by TRONSCAN search (bttc); contract"
   },
   {
@@ -4117,7 +4117,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "bttc",
    "note": "TRONSCAN tag \"BTTC: Cross-Chain Contract\", name \"ERC20PredicateProxy\". Found by TRONSCAN search (bttc,cross-chain); contract"
   },
   {
@@ -4130,7 +4130,7 @@
    "source": "TRONSCAN search box on tronscan.org (Accounts and Contracts results), read in Claude's Chrome tab on 9 Dec 2026; rows copied by Claude, each passing base58check (reading 2237_)",
    "read_at": "2026-12-09T22:3xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "bttc",
    "note": "TRONSCAN tag \"BTTC: Root Chain Manager Proxy\", name \"RootChainManagerProxy\". Found by TRONSCAN search (bttc); contract"
   },
   {
@@ -4262,6 +4262,22 @@
    "status": "current",
    "logo_key": "",
    "note": "TRONSCAN account name \"HiFiSwap\", tag \"cross-chain 5\". Found by TRONSCAN search (cross-chain); account"
+  },
+  {
+   "address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+   "network": "tron-mainnet",
+   "owner": "Tether",
+   "kind": "issuer",
+   "name": "USD₮ (USDT, TRC-20)",
+   "basis": "owner-published",
+   "source": "tether.to supported protocols (USD₮ TRC-20)",
+   "read_at": "2026-11-25 (carried from RC Watch queries/watch.js TIER1_TOKENS at commit 564790e; NOT re-read)",
+   "status": "current",
+   "logo_key": "tether",
+   "note": "hex 0xa614f803b6fd780986a42c78ec9c7f77e6ded13c",
+   "symbol": "USDT",
+   "token_role": "stablecoin",
+   "official": true
   }
  ]
 }

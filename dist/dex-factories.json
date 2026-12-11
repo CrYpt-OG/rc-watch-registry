@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-dex-factories/1",
- "version": "registry 2026-12-09",
- "updated": "2026-12-09",
+ "version": "registry 2026-12-11",
+ "updated": "2026-12-11",
  "built_from": "rc-watch-registry networks/ (tools/build.py)",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "entries": [
@@ -12,7 +12,9 @@
    "read": "factory()",
    "address": "0x02a84c1b3BBD7401a5f7fa98a384EBC70bB5749E",
    "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "arb-mainnet",
@@ -21,7 +23,9 @@
    "read": "factory()",
    "address": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
    "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "arb-mainnet",
@@ -30,7 +34,9 @@
    "read": "",
    "address": "0x1886D09C9Ade0c5DB822D85D21678Db67B6c2982",
    "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "arb-mainnet",
@@ -39,7 +45,9 @@
    "read": "factory() (confirmed on a live pool 15 Nov, reading 0056_)",
    "address": "0x1a3c9B1d2F0529D97f2afC5136Cc23e58f1FD35B",
    "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
-   "tier": ""
+   "tier": "",
+   "owner": "Camelot",
+   "logo_key": "camelot"
   },
   {
    "network": "arb-mainnet",
@@ -48,7 +56,9 @@
    "read": "factory()",
    "address": "0x1af415a1EbA07a4986a52B6f2e7dE7003D82231e",
    "source": "https://docs.sushi.com/contracts/clamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "arb-mainnet",
@@ -57,7 +67,9 @@
    "read": "factory()",
    "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "arb-mainnet",
@@ -66,7 +78,9 @@
    "read": "",
    "address": "0x1FC7F1F84CFE61a04224AC8D3F87f56214FeC08c",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -75,7 +89,9 @@
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
    "address": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "arb-mainnet",
@@ -84,7 +100,9 @@
    "read": "",
    "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -93,7 +111,9 @@
    "read": "",
    "address": "0x5C6fb490BDFD3246EB0bB062c168DeCAF4bD9FDd",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -102,7 +122,9 @@
    "read": "",
    "address": "0x64b7dfE8a3972639712EFA124D180DC3Ff0f5bcF",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -111,7 +133,9 @@
    "read": "",
    "address": "0x6b7DEd11F15D6AB9959c29cEd3Cd101D69A14c35",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -120,7 +144,9 @@
    "read": "factory()",
    "address": "0x6EcCab422D763aC031210895C81787E87B43A652",
    "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
-   "tier": ""
+   "tier": "",
+   "owner": "Camelot",
+   "logo_key": "camelot"
   },
   {
    "network": "arb-mainnet",
@@ -129,7 +155,9 @@
    "read": "",
    "address": "0x7f246E7Bab4CdC8C7AB41EaDA8290009a5b26E0D",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -138,7 +166,9 @@
    "read": "",
    "address": "0x83bf399FA3DC49Af8fb5c34031a50c7C93F56129",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -147,7 +177,9 @@
    "read": "",
    "address": "0x8A8B9f35765899B3a0291700141470D79EA2eA88",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -156,7 +188,9 @@
    "read": "",
    "address": "0x8e42f2F4101563bF679975178e880FD87d3eFd4e",
    "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "arb-mainnet",
@@ -165,7 +199,9 @@
    "read": "",
    "address": "0xaE4EC9901c3076D0DdBe76A520F9E90a6227aCB7",
    "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "arb-mainnet",
@@ -174,7 +210,9 @@
    "read": "",
    "address": "0xb43120c4745967fa9b93E79C149E66B0f2D6Fe0c",
    "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/arbitrum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "arb-mainnet",
@@ -183,7 +221,9 @@
    "read": "",
    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -192,7 +232,9 @@
    "read": "",
    "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -201,7 +243,9 @@
    "read": "factory() (confirmed on a live pool 15 Nov, reading 0056_)",
    "address": "0xBefC4b405041c5833f53412fF997ed2f697a2f37",
    "source": "https://docs.camelot.exchange/contracts/arbitrum/one-mainnet",
-   "tier": ""
+   "tier": "",
+   "owner": "Camelot",
+   "logo_key": "camelot"
   },
   {
    "network": "arb-mainnet",
@@ -210,7 +254,9 @@
    "read": "factory()",
    "address": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
    "source": "https://docs.sushi.com/contracts/cpamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "arb-mainnet",
@@ -219,7 +265,9 @@
    "read": "",
    "address": "0xc7E5ED1054A24Ef31D827E6F86caA58B3Bc168d7",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -228,7 +276,9 @@
    "read": "",
    "address": "0xe31715e75207acC8bfadd96902FF522058928479",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/arbitrum.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "arb-mainnet",
@@ -237,7 +287,9 @@
    "read": "factory()",
    "address": "0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "avax-mainnet",
@@ -246,7 +298,9 @@
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
    "address": "0x06380C0e0912312B5150364B9DC4542BA0DbBc85",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "avax-mainnet",
@@ -255,7 +309,9 @@
    "read": "factory() (Uniswap V3 interface, per docs)",
    "address": "0x1128F23D0bc0A8396E9FBC3c0c68f5EA228B8256",
    "source": "https://docs.pangolin.exchange/developers/contracts-and-integration-reference/avalanche-v3",
-   "tier": ""
+   "tier": "",
+   "owner": "Pangolin",
+   "logo_key": "pangolin"
   },
   {
    "network": "avax-mainnet",
@@ -264,7 +320,9 @@
    "read": "",
    "address": "0x16B50F6bF8C8Ca73C07e17762188c5DEEe7aE5Db",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -273,7 +331,9 @@
    "read": "",
    "address": "0x201efd508c8DfE9DE1a13c2452863A78CB2a86Cc",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -282,7 +342,9 @@
    "read": "",
    "address": "0x230a59F4d9ADc147480f03B0D3fFfeCd56c3289a",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -291,7 +353,9 @@
    "read": "",
    "address": "0x312600bc7645E47a4926dc658827398AF070D431",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -300,7 +364,9 @@
    "read": "",
    "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -309,7 +375,9 @@
    "read": "factory()",
    "address": "0x3e603C14aF37EBdaD31709C4f848Fc6aD5BEc715",
    "source": "https://docs.sushi.com/contracts/clamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "avax-mainnet",
@@ -318,7 +386,9 @@
    "read": "",
    "address": "0x6642863979e66d995717A2B836A121700595069A",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -327,7 +397,9 @@
    "read": "factory() (LB V2.0 pairs answer factory(), not getFactory(): live read 15 Nov, reading 0056_)",
    "address": "0x6E77932A92582f504FF6c4BdbCef7Da6c198aEEf",
    "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "avax-mainnet",
@@ -336,7 +408,9 @@
    "read": "factory()",
    "address": "0x740b1c1de25031C31FF4fC9A62f554A55cdC1baD",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "avax-mainnet",
@@ -345,7 +419,9 @@
    "read": "factory()",
    "address": "0x85448bF2F589ab1F56225DF5167c63f57758f8c1",
    "source": "https://docs.phar.gg/pages/contract-addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "Pharaoh",
+   "logo_key": "pharaoh"
   },
   {
    "network": "avax-mainnet",
@@ -354,7 +430,9 @@
    "read": "",
    "address": "0x86a0E97eC0D5dB8DAE106D3067358d41968fD12c",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -363,7 +441,9 @@
    "read": "",
    "address": "0x8D217CB74f675B46cC2767C8cF0aAB53BE1c4818",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -372,7 +452,9 @@
    "read": "getFactory() (confirmed on a live pair 15 Nov, reading 0056_)",
    "address": "0x8e42f2F4101563bF679975178e880FD87d3eFd4e",
    "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "avax-mainnet",
@@ -381,7 +463,9 @@
    "read": "factory()",
    "address": "0x9Ad6C38BE94206cA50bb0d90783181662f0Cfa10",
    "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "avax-mainnet",
@@ -390,7 +474,9 @@
    "read": "factory()",
    "address": "0x9e5A52f57b3038F1B8EeE45F28b3C1967e22799C",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "avax-mainnet",
@@ -399,7 +485,9 @@
    "read": "factory() (confirmed on a live pool 15 Nov, reading 0056_)",
    "address": "0xAE6E5c62328ade73ceefD42228528b70c8157D0d",
    "source": "https://docs.phar.gg/pages/contract-addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "Pharaoh",
+   "logo_key": "pharaoh"
   },
   {
    "network": "avax-mainnet",
@@ -408,7 +496,9 @@
    "read": "getFactory() (confirmed on a live pair 15 Nov, reading 0056_)",
    "address": "0xb43120c4745967fa9b93E79C149E66B0f2D6Fe0c",
    "source": "https://developers.lfj.gg/deployment-addresses/avalanche",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "avax-mainnet",
@@ -417,7 +507,9 @@
    "read": "",
    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -426,7 +518,9 @@
    "read": "",
    "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -435,7 +529,9 @@
    "read": "",
    "address": "0xBDbADc891BB95DEE80eBC491699228EF0f7D6fF1",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/avalanche.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "avax-mainnet",
@@ -444,7 +540,9 @@
    "read": "factory()",
    "address": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
    "source": "https://docs.sushi.com/contracts/cpamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "avax-mainnet",
@@ -453,7 +551,9 @@
    "read": "getFactory() (confirmed on a live pair 15 Nov, reading 0056_)",
    "address": "0xEb480050b016f6c6d45203D2346B68bDDDa23D4D",
    "source": "https://docs.phar.gg/pages/contract-addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "Pharaoh",
+   "logo_key": "pharaoh"
   },
   {
    "network": "avax-mainnet",
@@ -462,7 +562,9 @@
    "read": "factory()",
    "address": "0xefa94DE7a4656D787667C749f7E1223D71E9FD88",
    "source": "https://docs.pangolin.exchange/developers/contracts-and-integration-reference/avalanche-v2",
-   "tier": ""
+   "tier": "",
+   "owner": "Pangolin",
+   "logo_key": "pangolin"
   },
   {
    "network": "base-mainnet",
@@ -471,7 +573,9 @@
    "read": "factory()",
    "address": "0x02a84c1b3BBD7401a5f7fa98a384EBC70bB5749E",
    "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "base-mainnet",
@@ -480,7 +584,9 @@
    "read": "factory()",
    "address": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
    "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "base-mainnet",
@@ -489,7 +595,9 @@
    "read": "",
    "address": "0x22625eEDd92c81a219A83e1dc48f88d54786B017",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -498,7 +606,9 @@
    "read": "",
    "address": "0x312600bc7645E47a4926dc658827398AF070D431",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -507,7 +617,9 @@
    "read": "factory()",
    "address": "0x33128a8fC17869897dcE68Ed026d694621f6FDfD",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "base-mainnet",
@@ -516,7 +628,9 @@
    "read": "",
    "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -525,7 +639,9 @@
    "read": "factory()",
    "address": "0x420DD381b31aEf6683db6B902084cB0FFECe40Da",
    "source": "https://aerodrome.finance/security",
-   "tier": ""
+   "tier": "",
+   "owner": "Aerodrome",
+   "logo_key": "aerodrome"
   },
   {
    "network": "base-mainnet",
@@ -534,7 +650,9 @@
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
    "address": "0x498581fF718922c3f8e6A244956aF099B2652b2b",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "base-mainnet",
@@ -543,7 +661,9 @@
    "read": "",
    "address": "0x4C32a8a8fDa4E24139B51b456B42290f51d6A1c4",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -552,7 +672,9 @@
    "read": "factory()",
    "address": "0x5e7BB104d84c7CB9B682AaC2F3d509f5F406809A",
    "source": "https://aerodrome.finance/security",
-   "tier": ""
+   "tier": "",
+   "owner": "Aerodrome",
+   "logo_key": "aerodrome"
   },
   {
    "network": "base-mainnet",
@@ -561,7 +683,9 @@
    "read": "",
    "address": "0x6623d1CEEaB236ae93aCAfB285dDFB77336B6981",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -570,7 +694,9 @@
    "read": "",
    "address": "0x6642863979e66d995717A2B836A121700595069A",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -579,7 +705,9 @@
    "read": "factory()",
    "address": "0x71524B4f93c58fcbF659783284E38825f0622859",
    "source": "https://docs.sushi.com/contracts/cpamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "base-mainnet",
@@ -588,7 +716,9 @@
    "read": "",
    "address": "0x86a0E97eC0D5dB8DAE106D3067358d41968fD12c",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -597,7 +727,9 @@
    "read": "factory()",
    "address": "0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "base-mainnet",
@@ -606,7 +738,9 @@
    "read": "CLPoolManager (singleton, like V4; RC Watch does not read Infinity yet)",
    "address": "0xa0FfB9c1CE1Fe56963B0321B32E7A0302114058b",
    "source": "https://developer.pancakeswap.finance/contracts/infinity/resources/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "base-mainnet",
@@ -615,7 +749,9 @@
    "read": "",
    "address": "0xb96524227c4B5Ab908FC3d42005FE3B07abA40E9",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -624,7 +760,9 @@
    "read": "",
    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -633,7 +771,9 @@
    "read": "",
    "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -642,7 +782,9 @@
    "read": "",
    "address": "0xBDbADc891BB95DEE80eBC491699228EF0f7D6fF1",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "base-mainnet",
@@ -651,7 +793,9 @@
    "read": "factory()",
    "address": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
    "source": "https://docs.sushi.com/contracts/clamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "base-mainnet",
@@ -660,7 +804,9 @@
    "read": "factory() (confirmed on a live pool 15 Nov, reading 0056_)",
    "address": "0xC5396866754799B9720125B104AE01d935Ab9C7b",
    "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "QuickSwap",
+   "logo_key": "quickswap"
   },
   {
    "network": "base-mainnet",
@@ -669,7 +815,9 @@
    "read": "factory()",
    "address": "0xEC6540261aaaE13F236A032d454dc9287E52e56A",
    "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "QuickSwap",
+   "logo_key": "quickswap"
   },
   {
    "network": "base-mainnet",
@@ -678,7 +826,9 @@
    "read": "",
    "address": "0xFc2986feAB34713E659da84F3B1FA32c1da95832",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/base.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "bnb-mainnet",
@@ -687,7 +837,9 @@
    "read": "factory()",
    "address": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
    "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "bnb-mainnet",
@@ -696,7 +848,9 @@
    "read": "factory()",
    "address": "0x126555dd55a39328F69400d6aE4F782Bd4C34ABb",
    "source": "https://docs.sushi.com/contracts/clamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "bnb-mainnet",
@@ -705,7 +859,9 @@
    "read": "",
    "address": "0x230a59F4d9ADc147480f03B0D3fFfeCd56c3289a",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/bsc.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "bnb-mainnet",
@@ -714,7 +870,9 @@
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
    "address": "0x28e2Ea090877bF75740558f6BFB36A5ffeE9e9dF",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "bnb-mainnet",
@@ -723,7 +881,9 @@
    "read": "factory() (confirmed on a live pool 9 Dec: WBNB/USDT 0x9ea0f51fd2133d995cf00229bc523737415ad318)",
    "address": "0x30055F87716d3DFD0E5198C27024481099fB4A98",
    "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V3', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 a82eb5deb84d; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
-   "tier": ""
+   "tier": "",
+   "owner": "THENA",
+   "logo_key": "thena"
   },
   {
    "network": "bnb-mainnet",
@@ -732,7 +892,9 @@
    "read": "factory() (confirmed on a live pool 9 Dec: WBNB/USDT 0xd405b976ac01023c9064024880999fc450a8668b)",
    "address": "0x306F06C147f064A010530292A1EB6737c3e378e4",
    "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V2', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 7656ec898395; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
-   "tier": ""
+   "tier": "",
+   "owner": "THENA",
+   "logo_key": "thena"
   },
   {
    "network": "bnb-mainnet",
@@ -741,7 +903,9 @@
    "read": "",
    "address": "0x43646A8e839B2f2766392C1BF8f60F6e587B6960",
    "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "bnb-mainnet",
@@ -750,7 +914,9 @@
    "read": "",
    "address": "0x4f8bdc85E3eec5b9dE67097c3f59B6Db025d9986",
    "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "bnb-mainnet",
@@ -759,7 +925,9 @@
    "read": "factory()",
    "address": "0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "bnb-mainnet",
@@ -768,7 +936,9 @@
    "read": "",
    "address": "0x8e42f2F4101563bF679975178e880FD87d3eFd4e",
    "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/bsc, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "bnb-mainnet",
@@ -777,7 +947,9 @@
    "read": "CLPoolManager (singleton, like V4; RC Watch does not read Infinity yet)",
    "address": "0xa0FfB9c1CE1Fe56963B0321B32E7A0302114058b",
    "source": "https://developer.pancakeswap.finance/contracts/infinity/resources/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "bnb-mainnet",
@@ -786,7 +958,9 @@
    "read": "not confirmed on chain (pair 0 0x7e61c053527a7af0c700ad9d2c8207e386273222 did not answer factory())",
    "address": "0xAFD89d21BdB66d00817d4153E055830B1c2B3970",
    "source": "THENA's own contract list (Google Sheet 'Thena Contracts', linked as 'List of smart contracts' from docs.thena.fi/thena/official-links), tab 'BNB Chain (id 56) - Thena V3', read in Claude's Chrome tab 2026-12-09T19:2xZ; CSV export sha256 a82eb5deb84d; every address found in the export and has code on BNB Chain (eth_getCode, 9 Dec)",
-   "tier": ""
+   "tier": "",
+   "owner": "THENA",
+   "logo_key": "thena"
   },
   {
    "network": "bnb-mainnet",
@@ -795,7 +969,9 @@
    "read": "",
    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/bsc.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "bnb-mainnet",
@@ -804,7 +980,9 @@
    "read": "factory()",
    "address": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
    "source": "https://docs.sushi.com/contracts/cpamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "bnb-mainnet",
@@ -813,7 +991,9 @@
    "read": "BinPoolManager (singleton; not read yet)",
    "address": "0xC697d2898e0D09264376196696c51D7aBbbAA4a9",
    "source": "https://developer.pancakeswap.finance/contracts/infinity/resources/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "bnb-mainnet",
@@ -822,7 +1002,9 @@
    "read": "factory()",
    "address": "0xcA143Ce32Fe78f1f7019d7d551a6402fC5350c73",
    "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "bnb-mainnet",
@@ -831,7 +1013,9 @@
    "read": "factory()",
    "address": "0xdB1d10011AD0Ff90774D0C6Bb92e5C5c8b4461F7",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-supported"
+   "tier": "labs-supported",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "eth-mainnet",
@@ -840,7 +1024,9 @@
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
    "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "eth-mainnet",
@@ -849,7 +1035,9 @@
    "read": "",
    "address": "0x04d584195a96DFfc7F8B695aA3C9D3c1606b69d1",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -858,7 +1046,9 @@
    "read": "factory()",
    "address": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
    "source": "https://developer.pancakeswap.finance/contracts/v3/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "eth-mainnet",
@@ -867,7 +1057,9 @@
    "read": "factory()",
    "address": "0x1097053Fd2ea711dad45caCcc45EfF7548fCB362",
    "source": "https://developer.pancakeswap.finance/contracts/v2/addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "PancakeSwap",
+   "logo_key": "pancakeswap"
   },
   {
    "network": "eth-mainnet",
@@ -876,7 +1068,9 @@
    "read": "",
    "address": "0x187a05fb9e4234Dd310ae74215743560D1BAA6Ac",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -885,7 +1079,9 @@
    "read": "factory()",
    "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "eth-mainnet",
@@ -894,7 +1090,9 @@
    "read": "",
    "address": "0x332694Ef46D880DF6Ea9593e04CB8ABEE5F81D99",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -903,7 +1101,9 @@
    "read": "",
    "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -912,7 +1112,9 @@
    "read": "",
    "address": "0x4eFcd8bcE8AC9b94bd76648e2c85bEf6c40F3228",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -921,7 +1123,9 @@
    "read": "factory()",
    "address": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "eth-mainnet",
@@ -930,7 +1134,9 @@
    "read": "",
    "address": "0x6642863979e66d995717A2B836A121700595069A",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -939,7 +1145,9 @@
    "read": "",
    "address": "0x8902F9C211f91c84Da2076f633873F8266dCECC6",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -948,7 +1156,9 @@
    "read": "",
    "address": "0x897888115Ada5773E02aA29F775430BFB5F34c51",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -957,7 +1167,9 @@
    "read": "",
    "address": "0xA3d11a39dEA14d245659816d35456B89FfBfB744",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -966,7 +1178,9 @@
    "read": "",
    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -975,7 +1189,9 @@
    "read": "",
    "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "eth-mainnet",
@@ -984,7 +1200,9 @@
    "read": "factory()",
    "address": "0xbACEB8eC6b9355Dfc0269C18bac9d6E2Bdc29C4F",
    "source": "https://docs.sushi.com/contracts/clamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "eth-mainnet",
@@ -993,7 +1211,9 @@
    "read": "factory()",
    "address": "0xC0AEe478e3658e2610c5F7A4A2E1777cE9e4f2Ac",
    "source": "https://docs.sushi.com/contracts/cpamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "eth-mainnet",
@@ -1002,7 +1222,9 @@
    "read": "",
    "address": "0xDC8d77b69155c7E68A95a4fb0f06a71FF90B943a",
    "source": "LFJ developer docs https://developers.lfj.gg/deployment-addresses/legacy-pools/ethereum, read in Claude's Chrome tab 2026-12-09T18:4xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "LFJ (Trader Joe)",
+   "logo_key": "lfj"
   },
   {
    "network": "eth-mainnet",
@@ -1011,7 +1233,9 @@
    "read": "",
    "address": "0xeb1AA94421aEcFB1dc17dDB1068E4609c4bE8758",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/mainnet.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1020,7 +1244,9 @@
    "read": "factory()",
    "address": "0x0c3c1c532F1e39EdF36BE9Fe0bE1410313E074Bf",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "opt-mainnet",
@@ -1029,7 +1255,9 @@
    "read": "",
    "address": "0x1780e8185199DAc45284039Bb3E3B64060D943AB",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1038,7 +1266,9 @@
    "read": "",
    "address": "0x18CC3C68A5e64b40c846Aa6E45312cbcBb94f71b",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1047,7 +1277,9 @@
    "read": "factory()",
    "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "opt-mainnet",
@@ -1056,7 +1288,9 @@
    "read": "",
    "address": "0x230a59F4d9ADc147480f03B0D3fFfeCd56c3289a",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1065,7 +1299,9 @@
    "read": "",
    "address": "0x254F3A2974b97dc2E675f6115c845567C55f83b0",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1074,7 +1310,9 @@
    "read": "",
    "address": "0x3ccD78683efFffdDc1A16f5553C896ac6D3ab7FF",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1083,7 +1321,9 @@
    "read": "",
    "address": "0x53EFf5068A1A3b39a9157DA6eF5A18d555c479eF",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1092,7 +1332,9 @@
    "read": "",
    "address": "0x6642863979e66d995717A2B836A121700595069A",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1101,7 +1343,9 @@
    "read": "",
    "address": "0x99364f84d1C68d87aEAD0CE92eB47409A0C52c58",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1110,7 +1354,9 @@
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
    "address": "0x9a13F98Cb987694C9F086b1F5eB990EeA8264Ec3",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "opt-mainnet",
@@ -1119,7 +1365,9 @@
    "read": "factory()",
    "address": "0x9c6522117e2ed1fE5bdb72bb0eD5E3f2bdE7DBe0",
    "source": "https://docs.sushi.com/contracts/clamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "opt-mainnet",
@@ -1128,7 +1376,9 @@
    "read": "",
    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1137,7 +1387,9 @@
    "read": "",
    "address": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "opt-mainnet",
@@ -1146,7 +1398,9 @@
    "read": "factory() (confirmed on a live pool 15 Nov, reading 0056_)",
    "address": "0xCc0bDDB707055e04e497aB22a59c2aF4391cd12F",
    "source": "https://github.com/velodrome-finance/slipstream",
-   "tier": ""
+   "tier": "",
+   "owner": "Velodrome",
+   "logo_key": "velodrome"
   },
   {
    "network": "opt-mainnet",
@@ -1155,7 +1409,9 @@
    "read": "factory() - as above",
    "address": "0xe13Dd1fbA721Aa81a1826D9523AC9BC7d260c879",
    "source": "https://github.com/velodrome-finance/slipstream",
-   "tier": ""
+   "tier": "",
+   "owner": "Velodrome",
+   "logo_key": "velodrome"
   },
   {
    "network": "opt-mainnet",
@@ -1164,7 +1420,9 @@
    "read": "factory()",
    "address": "0xF1046053aa5682b4F9a81b5481394DA16BE5FF5a",
    "source": "https://github.com/velodrome-finance/contracts/tree/v2-optimism#deployment-1",
-   "tier": ""
+   "tier": "",
+   "owner": "Velodrome",
+   "logo_key": "velodrome"
   },
   {
    "network": "opt-mainnet",
@@ -1173,7 +1431,9 @@
    "read": "factory()",
    "address": "0xFbc12984689e5f15626Bad03Ad60160Fe98B303C",
    "source": "https://docs.sushi.com/contracts/cpamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "opt-mainnet",
@@ -1182,7 +1442,9 @@
    "read": "",
    "address": "0xFD214210587Fb84798cbE7F37235e12898f3128f",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/optimism.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "polygon-mainnet",
@@ -1191,7 +1453,9 @@
    "read": "factory() (confirmed on a live pool 15 Nov, reading 0056_)",
    "address": "0x134c1dBE4860A9cAaf89002574fFe814772D9904",
    "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "QuickSwap",
+   "logo_key": "quickswap"
   },
   {
    "network": "polygon-mainnet",
@@ -1200,7 +1464,9 @@
    "read": "factory()",
    "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "polygon-mainnet",
@@ -1209,7 +1475,9 @@
    "read": "factory() (confirmed on a live pool 15 Nov, reading 0056_)",
    "address": "0x411b0fAcC3489691f28ad58c47006AF5E3Ab3A28",
    "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "QuickSwap",
+   "logo_key": "quickswap"
   },
   {
    "network": "polygon-mainnet",
@@ -1218,7 +1486,9 @@
    "read": "factory()",
    "address": "0x5757371414417b8C6CAad45bAeF941aBc7d3Ab32",
    "source": "https://docs.quickswap.exchange/overview/contracts-and-addresses",
-   "tier": ""
+   "tier": "",
+   "owner": "QuickSwap",
+   "logo_key": "quickswap"
   },
   {
    "network": "polygon-mainnet",
@@ -1227,7 +1497,9 @@
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
    "address": "0x67366782805870060151383F4BbFF9daB53e5cD6",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "polygon-mainnet",
@@ -1236,7 +1508,9 @@
    "read": "factory()",
    "address": "0x917933899c6a5F8E37F31E19f92CdBFF7e8FF0e2",
    "source": "https://docs.sushi.com/contracts/clamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "polygon-mainnet",
@@ -1245,7 +1519,9 @@
    "read": "factory()",
    "address": "0x9e5A52f57b3038F1B8EeE45F28b3C1967e22799C",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
-   "tier": "labs-launched"
+   "tier": "labs-launched",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "polygon-mainnet",
@@ -1254,7 +1530,9 @@
    "read": "",
    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "polygon-mainnet",
@@ -1263,7 +1541,9 @@
    "read": "factory()",
    "address": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
    "source": "https://docs.sushi.com/contracts/cpamm",
-   "tier": ""
+   "tier": "",
+   "owner": "SushiSwap",
+   "logo_key": "sushiswap"
   },
   {
    "network": "polygon-mainnet",
@@ -1272,7 +1552,9 @@
    "read": "",
    "address": "0xFc8a407Bba312ac761D8BFe04CE1201904842B76",
    "source": "Balancer deployments repo balancer/balancer-deployments addresses/polygon.json (ACTIVE tasks only), read in Claude's Chrome tab 2026-12-09T18:3xZ; transcription checked by sha256 against the page",
-   "tier": ""
+   "tier": "",
+   "owner": "Balancer",
+   "logo_key": "balancer"
   },
   {
    "network": "robinhood-mainnet",
@@ -1281,7 +1563,9 @@
    "read": "factory() (not yet confirmed on chain)",
    "address": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
-   "tier": ""
+   "tier": "",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "robinhood-mainnet",
@@ -1290,7 +1574,9 @@
    "read": "PoolManager (V4 pools have no factory(); named by the PoolManager in the Swap log)",
    "address": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
-   "tier": ""
+   "tier": "",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "robinhood-mainnet",
@@ -1299,7 +1585,9 @@
    "read": "factory() (not yet confirmed on chain)",
    "address": "0x8bcEaA40B9AcdfAedF85AdF4FF01F5Ad6517937f",
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-09T21:49:59Z, Uniswap/contracts 3b87296)",
-   "tier": ""
+   "tier": "",
+   "owner": "Uniswap",
+   "logo_key": "uniswap"
   },
   {
    "network": "tron-mainnet",
@@ -1308,7 +1596,9 @@
    "read": "factory() (not yet confirmed on chain)",
    "address": "TKWJdrQkqHisa1X8HUdHEfREvTzw4pMAaY",
    "source": "https://docs.sun.io/protocols/sunswap-v2/reference/contract/",
-   "tier": ""
+   "tier": "",
+   "owner": "SUN.io",
+   "logo_key": "sunswap"
   },
   {
    "network": "tron-mainnet",
@@ -1317,7 +1607,9 @@
    "read": "factory() (not yet confirmed on chain)",
    "address": "TThJt8zaJzJMhCEScH7zWKnp5buVZqys9x",
    "source": "https://docs.sun.io/protocols/sunswap-v3/reference/contract/",
-   "tier": ""
+   "tier": "",
+   "owner": "SUN.io",
+   "logo_key": "sunswap"
   },
   {
    "network": "tron-mainnet",
@@ -1326,7 +1618,9 @@
    "read": "PoolManager (not yet confirmed on chain)",
    "address": "TVjuTE3V5bMVdpfNhid8kD2v35T2k1u1Br",
    "source": "https://docs.sun.io/protocols/sunswap-v4/reference/contract/",
-   "tier": ""
+   "tier": "",
+   "owner": "SUN.io",
+   "logo_key": "sunswap"
   },
   {
    "network": "tron-mainnet",
@@ -1335,7 +1629,9 @@
    "read": "factory() (not yet confirmed on chain)",
    "address": "TXk8rQSAvPvBBNtqSoY6nCfsXWCSSpTVQF",
    "source": "https://docs.sun.io/protocols/sunswap-v1/reference/contract/",
-   "tier": ""
+   "tier": "",
+   "owner": "SUN.io",
+   "logo_key": "sunswap"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "opt-mainnet",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -15,7 +15,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": ""
   },
   {
@@ -28,7 +28,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "deprecated",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": "Marked deprecated in the owner's deployments.json."
   },
   {
@@ -41,7 +41,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": ""
   },
   {
@@ -54,7 +54,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": ""
   },
   {
@@ -67,7 +67,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": ""
   },
   {
@@ -80,7 +80,7 @@
    "source": "https://docs.sushi.com/contracts/cpamm",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "sushiswap",
    "note": ""
   },
   {
@@ -93,7 +93,7 @@
    "source": "https://github.com/velodrome-finance/contracts/tree/v2-optimism#deployment-1",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "velodrome",
    "note": ""
   },
   {
@@ -106,7 +106,7 @@
    "source": "https://github.com/velodrome-finance/slipstream",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "velodrome",
    "note": "README does not name the chain; Optimism assumed"
   },
   {
@@ -119,7 +119,7 @@
    "source": "https://github.com/velodrome-finance/slipstream",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "velodrome",
    "note": "README does not name the chain; Optimism assumed"
   },
   {
@@ -132,7 +132,7 @@
    "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "kyberswap",
    "note": ""
   },
   {
@@ -145,7 +145,7 @@
    "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "velora",
    "note": ""
   },
   {
@@ -158,7 +158,7 @@
    "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "oneinch",
    "note": "source is 1inch's own SDK code, not a docs table"
   },
   {
@@ -171,7 +171,7 @@
    "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "oneinch",
    "note": "source is 1inch's own SDK code, not a docs table"
   },
   {
@@ -184,7 +184,7 @@
    "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "kyberswap",
    "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)"
   },
   {
@@ -197,7 +197,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": "",
    "dex": "Uniswap",
    "version": "V4",
@@ -214,7 +214,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": "",
    "dex": "Uniswap",
    "version": "V3",
@@ -231,7 +231,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": "",
    "dex": "Uniswap",
    "version": "V2",
@@ -248,7 +248,7 @@
    "source": "https://docs.sushi.com/contracts/cpamm",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "sushiswap",
    "note": "",
    "dex": "SushiSwap",
    "version": "V2",
@@ -265,7 +265,7 @@
    "source": "https://docs.sushi.com/contracts/clamm",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "sushiswap",
    "note": "",
    "dex": "SushiSwap",
    "version": "V3",
@@ -282,7 +282,7 @@
    "source": "https://github.com/velodrome-finance/contracts/tree/v2-optimism#deployment-1",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "velodrome",
    "note": "",
    "dex": "Velodrome",
    "version": "V2",
@@ -299,7 +299,7 @@
    "source": "https://github.com/velodrome-finance/slipstream",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "velodrome",
    "note": "",
    "dex": "Velodrome",
    "version": "Slipstream (CL)",
@@ -316,7 +316,7 @@
    "source": "https://github.com/velodrome-finance/slipstream",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "velodrome",
    "note": "",
    "dex": "Velodrome",
    "version": "Slipstream (CL) gauges v2",
@@ -1178,7 +1178,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {
@@ -1191,7 +1191,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {
@@ -1204,7 +1204,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {
@@ -3349,7 +3349,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3362,7 +3362,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3375,7 +3375,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3388,7 +3388,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3401,7 +3401,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3414,7 +3414,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3427,7 +3427,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3440,7 +3440,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3453,7 +3453,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3466,7 +3466,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3479,7 +3479,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3492,7 +3492,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3505,7 +3505,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3518,7 +3518,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Across Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "across",
    "note": "OP Mainnet Etherscan label(s): Across Protocol"
   },
   {
@@ -3531,7 +3531,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Allbridge, Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "OP Mainnet Etherscan label(s): Allbridge, Bridge"
   },
   {
@@ -3544,7 +3544,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Allbridge, Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "OP Mainnet Etherscan label(s): Allbridge, Bridge"
   },
   {
@@ -3557,7 +3557,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Allbridge, Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "OP Mainnet Etherscan label(s): Allbridge, Bridge"
   },
   {
@@ -3570,7 +3570,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar. OP Mainnet Etherscan shows the label but no name tag"
   },
   {
@@ -3583,7 +3583,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar"
   },
   {
@@ -3596,7 +3596,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar"
   },
   {
@@ -3609,7 +3609,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar"
   },
   {
@@ -3622,7 +3622,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar"
   },
   {
@@ -3635,7 +3635,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar"
   },
   {
@@ -3648,7 +3648,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar"
   },
   {
@@ -3661,7 +3661,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar"
   },
   {
@@ -3674,7 +3674,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Axelar), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "OP Mainnet Etherscan label(s): Axelar"
   },
   {
@@ -3713,7 +3713,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "angle",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3726,7 +3726,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "angle",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3739,7 +3739,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "ankr",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3765,7 +3765,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "arbitrum",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3804,7 +3804,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "balancer",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3817,7 +3817,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "bitgetwallet",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3830,7 +3830,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cashmere",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3843,7 +3843,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3856,7 +3856,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3869,7 +3869,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3908,7 +3908,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "compound",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3921,7 +3921,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "connext",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3934,7 +3934,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "davosprotocol",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3960,7 +3960,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3973,7 +3973,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3986,7 +3986,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -3999,7 +3999,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4012,7 +4012,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "fantom",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4038,7 +4038,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "gnosis",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4051,7 +4051,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "gnosis",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4064,7 +4064,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "heco",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4090,7 +4090,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Bridge, Hop Protocol"
   },
   {
@@ -4103,7 +4103,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Bridge, Hop Protocol"
   },
   {
@@ -4116,7 +4116,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Bridge, Hop Protocol"
   },
   {
@@ -4129,7 +4129,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4142,7 +4142,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Bridge, Hop Protocol"
   },
   {
@@ -4155,7 +4155,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "htx",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4168,7 +4168,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "infinitetradingprotocol",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4181,7 +4181,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4194,7 +4194,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4207,7 +4207,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4220,7 +4220,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4233,7 +4233,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4246,7 +4246,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4259,7 +4259,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4272,7 +4272,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4285,7 +4285,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Bridge, Lido"
   },
   {
@@ -4298,7 +4298,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4311,7 +4311,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Bridge, Lido"
   },
   {
@@ -4324,7 +4324,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "makina",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4337,7 +4337,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "mayan",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4363,7 +4363,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "metamask",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4376,7 +4376,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Multichain), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "OP Mainnet Etherscan label(s): Bridge, Multichain"
   },
   {
@@ -4389,7 +4389,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4402,7 +4402,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Multichain), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "OP Mainnet Etherscan label(s): Bridge, Multichain"
   },
   {
@@ -4415,7 +4415,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "okx",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4454,7 +4454,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "optimism",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4467,7 +4467,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "optimism",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4480,7 +4480,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "optimism",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4493,7 +4493,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4506,7 +4506,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4519,7 +4519,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4532,7 +4532,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4545,7 +4545,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4558,7 +4558,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4571,7 +4571,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4584,7 +4584,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pheasant",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4597,7 +4597,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pheasant",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4610,7 +4610,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polygon",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4649,7 +4649,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "slingshot",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4662,7 +4662,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "socket",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4675,7 +4675,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge, Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Bridge, Stargate"
   },
   {
@@ -4688,7 +4688,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4701,7 +4701,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4714,7 +4714,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4727,7 +4727,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4740,7 +4740,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4753,7 +4753,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synthetix",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4766,7 +4766,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synthetix",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4792,7 +4792,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4805,7 +4805,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "xyfinance",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4818,7 +4818,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "yeifinance",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4831,7 +4831,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "zkbridge",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4844,7 +4844,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "zklinknova",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -4857,7 +4857,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "gaszip",
    "note": "OP Mainnet Etherscan label(s): Bridge"
   },
   {
@@ -5286,7 +5286,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: deBridge), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "debridge",
    "note": "OP Mainnet Etherscan label(s): deBridge"
   },
   {
@@ -5299,7 +5299,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5312,7 +5312,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5325,7 +5325,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5338,7 +5338,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5351,7 +5351,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5364,7 +5364,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5377,7 +5377,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5390,7 +5390,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5403,7 +5403,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5416,7 +5416,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5429,7 +5429,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5442,7 +5442,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5455,7 +5455,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5468,7 +5468,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5481,7 +5481,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5494,7 +5494,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5507,7 +5507,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5520,7 +5520,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5533,7 +5533,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Hop Protocol), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "hop",
    "note": "OP Mainnet Etherscan label(s): Hop Protocol"
   },
   {
@@ -5546,7 +5546,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5559,7 +5559,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5572,7 +5572,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5585,7 +5585,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5598,7 +5598,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5611,7 +5611,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5624,7 +5624,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5637,7 +5637,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5650,7 +5650,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5663,7 +5663,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5676,7 +5676,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5689,7 +5689,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5702,7 +5702,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5715,7 +5715,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5728,7 +5728,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5741,7 +5741,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5754,7 +5754,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5767,7 +5767,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Lido), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lido",
    "note": "OP Mainnet Etherscan label(s): Lido"
   },
   {
@@ -5780,7 +5780,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Multichain), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "OP Mainnet Etherscan label(s): Multichain"
   },
   {
@@ -5793,7 +5793,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Staking), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "curve",
    "note": "OP Mainnet Etherscan label(s): Staking"
   },
   {
@@ -5806,7 +5806,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5819,7 +5819,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5832,7 +5832,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5845,7 +5845,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5858,7 +5858,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5871,7 +5871,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5884,7 +5884,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5897,7 +5897,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5910,7 +5910,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5923,7 +5923,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5936,7 +5936,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5949,7 +5949,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5962,7 +5962,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5975,7 +5975,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -5988,7 +5988,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6001,7 +6001,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6014,7 +6014,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6027,7 +6027,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6040,7 +6040,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6053,7 +6053,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6066,7 +6066,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6079,7 +6079,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6092,7 +6092,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "OP Mainnet Etherscan label(s): Stargate"
   },
   {
@@ -6105,7 +6105,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "OP Mainnet Etherscan label(s): Wormhole"
   },
   {
@@ -6118,7 +6118,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "OP Mainnet Etherscan label(s): Wormhole"
   },
   {
@@ -6131,7 +6131,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "OP Mainnet Etherscan label(s): Wormhole"
   },
   {
@@ -6144,7 +6144,7 @@
    "source": "OP Mainnet Etherscan label pages optimistic.etherscan.io/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as optimistic-etherscan-io_labels_infra_full_2026-12-09.json, sha256 85e29f63fe0b",
    "read_at": "2026-12-09T21:5xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "OP Mainnet Etherscan label(s): Wormhole"
   },
   {
@@ -6157,7 +6157,7 @@
    "source": "DefiLlama bridges-server src/adapters (allbridge-core/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "Listed in DefiLlama's bridge adapter(s) allbridge-core under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6170,7 +6170,7 @@
    "source": "DefiLlama bridges-server src/adapters (aori/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "aori",
    "note": "Listed in DefiLlama's bridge adapter(s) aori under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6183,7 +6183,7 @@
    "source": "DefiLlama bridges-server src/adapters (aori/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "aori",
    "note": "Listed in DefiLlama's bridge adapter(s) aori under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6196,7 +6196,7 @@
    "source": "DefiLlama bridges-server src/adapters (axelar/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "Listed in DefiLlama's bridge adapter(s) axelar under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6209,7 +6209,7 @@
    "source": "DefiLlama bridges-server src/adapters (axelar/index.ts, axelar-satellite/constant.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "Listed in DefiLlama's bridge adapter(s) axelar, axelar-satellite under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6222,7 +6222,7 @@
    "source": "DefiLlama bridges-server src/adapters (beamer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "beamer",
    "note": "Listed in DefiLlama's bridge adapter(s) beamer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6235,7 +6235,7 @@
    "source": "DefiLlama bridges-server src/adapters (beamer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "beamer",
    "note": "Listed in DefiLlama's bridge adapter(s) beamer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6248,7 +6248,7 @@
    "source": "DefiLlama bridges-server src/adapters (bunnyfi/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "bunnyfi",
    "note": "Listed in DefiLlama's bridge adapter(s) bunnyfi under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6261,34 +6261,40 @@
    "source": "DefiLlama bridges-server src/adapters (butternetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "butter",
    "note": "Listed in DefiLlama's bridge adapter(s) butternetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
    "address": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85",
    "network": "opt-mainnet",
-   "owner": "Cashmere",
-   "kind": "bridge",
-   "name": "Cashmere (DefiLlama lead)",
-   "basis": "aggregator-lead",
-   "source": "DefiLlama bridges-server src/adapters (cashmere/types.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
-   "read_at": "2026-12-09T22:1xZ",
+   "owner": "Circle",
+   "kind": "issuer",
+   "name": "USDC",
+   "basis": "owner-published",
+   "source": "developers.circle.com USDC contract addresses",
+   "read_at": "2026-11-25 (carried from RC Watch queries/watch.js TIER1_TOKENS at commit 564790e; NOT re-read)",
    "status": "current",
-   "logo_key": "",
-   "note": "Listed in DefiLlama's bridge adapter(s) cashmere under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
+   "logo_key": "circle",
+   "note": "replaces the lead \"Cashmere (DefiLlama lead)\" (DefiLlama bridges-server src/adapters (cashmere/types.ts)): the address is the token contract itself, so the issuer's own entry wins",
+   "symbol": "USDC",
+   "token_role": "stablecoin",
+   "official": true
   },
   {
    "address": "0x01bFF41798a0BcF287b996046Ca68b395DbC1071",
    "network": "opt-mainnet",
-   "owner": "Cashmere",
-   "kind": "bridge",
-   "name": "Cashmere (DefiLlama lead)",
-   "basis": "aggregator-lead",
-   "source": "DefiLlama bridges-server src/adapters (cashmere/types.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
-   "read_at": "2026-12-09T22:1xZ",
+   "owner": "USDT0",
+   "kind": "issuer",
+   "name": "USDT0",
+   "basis": "owner-published",
+   "source": "docs.usdt0.to deployments",
+   "read_at": "2026-11-25 (carried from RC Watch queries/watch.js TIER1_TOKENS at commit 564790e; NOT re-read)",
    "status": "current",
-   "logo_key": "",
-   "note": "Listed in DefiLlama's bridge adapter(s) cashmere under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
+   "logo_key": "usdtzero",
+   "note": "USDT0 (Everdawn Labs, through LayerZero): bridged from Ethereum, backed by USD₮ locked on Ethereum (docs.usdt0.to deployments); replaces the lead \"Cashmere (DefiLlama lead)\" (DefiLlama bridges-server src/adapters (cashmere/types.ts)): the address is the token contract itself, so the issuer's own entry wins",
+   "symbol": "USDT0",
+   "token_role": "stablecoin",
+   "official": true
   },
   {
    "address": "0x9151434b16b9763660705744891fA906F660EcC5",
@@ -6300,7 +6306,7 @@
    "source": "DefiLlama bridges-server src/adapters (cashmere/types.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cashmere",
    "note": "Listed in DefiLlama's bridge adapter(s) cashmere under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6313,7 +6319,7 @@
    "source": "DefiLlama bridges-server src/adapters (cashmere/types.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cashmere",
    "note": "Listed in DefiLlama's bridge adapter(s) cashmere under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6326,7 +6332,7 @@
    "source": "DefiLlama bridges-server src/adapters (cashmere/types.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cashmere",
    "note": "Listed in DefiLlama's bridge adapter(s) cashmere under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6339,7 +6345,7 @@
    "source": "DefiLlama bridges-server src/adapters (cashmere/types.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cashmere",
    "note": "Listed in DefiLlama's bridge adapter(s) cashmere under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6352,7 +6358,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6365,7 +6371,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6378,7 +6384,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6391,7 +6397,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6404,7 +6410,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6417,7 +6423,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6430,7 +6436,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6443,7 +6449,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6456,7 +6462,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6469,7 +6475,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6482,7 +6488,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6495,7 +6501,7 @@
    "source": "DefiLlama bridges-server src/adapters (cometbridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cometbridge",
    "note": "Listed in DefiLlama's bridge adapter(s) cometbridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6508,7 +6514,7 @@
    "source": "DefiLlama bridges-server src/adapters (cometbridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cometbridge",
    "note": "Listed in DefiLlama's bridge adapter(s) cometbridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6521,7 +6527,7 @@
    "source": "DefiLlama bridges-server src/adapters (cometbridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cometbridge",
    "note": "Listed in DefiLlama's bridge adapter(s) cometbridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6534,7 +6540,7 @@
    "source": "DefiLlama bridges-server src/adapters (crowdswap/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "crowdswap",
    "note": "Listed in DefiLlama's bridge adapter(s) crowdswap under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6547,7 +6553,7 @@
    "source": "DefiLlama bridges-server src/adapters (firefly/processTransaction.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "firefly",
    "note": "Listed in DefiLlama's bridge adapter(s) firefly under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6560,7 +6566,7 @@
    "source": "DefiLlama bridges-server src/adapters (firefly/processTransaction.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "firefly",
    "note": "Listed in DefiLlama's bridge adapter(s) firefly under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6573,7 +6579,7 @@
    "source": "DefiLlama bridges-server src/adapters (firefly/processTransaction.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "firefly",
    "note": "Listed in DefiLlama's bridge adapter(s) firefly under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6586,7 +6592,7 @@
    "source": "DefiLlama bridges-server src/adapters (fuse/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "fuse",
    "note": "Listed in DefiLlama's bridge adapter(s) fuse under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6599,7 +6605,7 @@
    "source": "DefiLlama bridges-server src/adapters (fuse/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "fuse",
    "note": "Listed in DefiLlama's bridge adapter(s) fuse under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6612,7 +6618,7 @@
    "source": "DefiLlama bridges-server src/adapters (interport-finance/constants.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "Listed in DefiLlama's bridge adapter(s) interport-finance under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6625,7 +6631,7 @@
    "source": "DefiLlama bridges-server src/adapters (interport-finance/constants.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "Listed in DefiLlama's bridge adapter(s) interport-finance under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6638,7 +6644,7 @@
    "source": "DefiLlama bridges-server src/adapters (memebridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "memebridge",
    "note": "Listed in DefiLlama's bridge adapter(s) memebridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6651,7 +6657,7 @@
    "source": "DefiLlama bridges-server src/adapters (mesprotocol/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "mesprotocol",
    "note": "Listed in DefiLlama's bridge adapter(s) mesprotocol under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6664,7 +6670,7 @@
    "source": "DefiLlama bridges-server src/adapters (mesprotocol/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "mesprotocol",
    "note": "Listed in DefiLlama's bridge adapter(s) mesprotocol under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6677,7 +6683,7 @@
    "source": "DefiLlama bridges-server src/adapters (multichain/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "Listed in DefiLlama's bridge adapter(s) multichain under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6690,7 +6696,7 @@
    "source": "DefiLlama bridges-server src/adapters (multichain/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "Listed in DefiLlama's bridge adapter(s) multichain under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6703,7 +6709,7 @@
    "source": "DefiLlama bridges-server src/adapters (multichain/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "Listed in DefiLlama's bridge adapter(s) multichain under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6716,7 +6722,7 @@
    "source": "DefiLlama bridges-server src/adapters (neuron/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "neuron",
    "note": "Listed in DefiLlama's bridge adapter(s) neuron under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6729,7 +6735,7 @@
    "source": "DefiLlama bridges-server src/adapters (orbiter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "Listed in DefiLlama's bridge adapter(s) orbiter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6742,7 +6748,7 @@
    "source": "DefiLlama bridges-server src/adapters (orbiter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "Listed in DefiLlama's bridge adapter(s) orbiter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6755,7 +6761,7 @@
    "source": "DefiLlama bridges-server src/adapters (orbiter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "Listed in DefiLlama's bridge adapter(s) orbiter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6768,7 +6774,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6781,7 +6787,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6794,7 +6800,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6807,7 +6813,7 @@
    "source": "DefiLlama bridges-server src/adapters (pheasant-network/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pheasant",
    "note": "Listed in DefiLlama's bridge adapter(s) pheasant-network under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6820,7 +6826,7 @@
    "source": "DefiLlama bridges-server src/adapters (pheasant-network/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pheasant",
    "note": "Listed in DefiLlama's bridge adapter(s) pheasant-network under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6833,7 +6839,7 @@
    "source": "DefiLlama bridges-server src/adapters (pheasant-network/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pheasant",
    "note": "Listed in DefiLlama's bridge adapter(s) pheasant-network under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6846,7 +6852,7 @@
    "source": "DefiLlama bridges-server src/adapters (pheasant-network/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pheasant",
    "note": "Listed in DefiLlama's bridge adapter(s) pheasant-network under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6859,7 +6865,7 @@
    "source": "DefiLlama bridges-server src/adapters (polynetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polynetwork",
    "note": "Listed in DefiLlama's bridge adapter(s) polynetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6872,7 +6878,7 @@
    "source": "DefiLlama bridges-server src/adapters (polynetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polynetwork",
    "note": "Listed in DefiLlama's bridge adapter(s) polynetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6885,7 +6891,7 @@
    "source": "DefiLlama bridges-server src/adapters (polynetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polynetwork",
    "note": "Listed in DefiLlama's bridge adapter(s) polynetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6898,7 +6904,7 @@
    "source": "DefiLlama bridges-server src/adapters (polynetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polynetwork",
    "note": "Listed in DefiLlama's bridge adapter(s) polynetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6911,7 +6917,7 @@
    "source": "DefiLlama bridges-server src/adapters (polynetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polynetwork",
    "note": "Listed in DefiLlama's bridge adapter(s) polynetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6924,7 +6930,7 @@
    "source": "DefiLlama bridges-server src/adapters (retrobridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "retrobridge",
    "note": "Listed in DefiLlama's bridge adapter(s) retrobridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6937,7 +6943,7 @@
    "source": "DefiLlama bridges-server src/adapters (retrobridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "retrobridge",
    "note": "Listed in DefiLlama's bridge adapter(s) retrobridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6950,7 +6956,7 @@
    "source": "DefiLlama bridges-server src/adapters (retrobridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "retrobridge",
    "note": "Listed in DefiLlama's bridge adapter(s) retrobridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6963,7 +6969,7 @@
    "source": "DefiLlama bridges-server src/adapters (router/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "router",
    "note": "Listed in DefiLlama's bridge adapter(s) router under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6976,7 +6982,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -6989,7 +6995,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7002,7 +7008,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7015,7 +7021,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7028,7 +7034,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7041,7 +7047,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7054,7 +7060,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7067,7 +7073,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7080,7 +7086,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7093,7 +7099,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7106,7 +7112,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7119,7 +7125,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7132,7 +7138,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7145,7 +7151,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7158,7 +7164,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7171,7 +7177,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7184,7 +7190,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7197,7 +7203,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7210,7 +7216,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7223,7 +7229,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7236,7 +7242,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7249,7 +7255,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7262,7 +7268,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7275,7 +7281,7 @@
    "source": "DefiLlama bridges-server src/adapters (train/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "train",
    "note": "Listed in DefiLlama's bridge adapter(s) train under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7288,7 +7294,7 @@
    "source": "DefiLlama bridges-server src/adapters (universalx/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "universalx",
    "note": "Listed in DefiLlama's bridge adapter(s) universalx under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7301,7 +7307,7 @@
    "source": "DefiLlama bridges-server src/adapters (usdt0/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "usdtzero",
    "note": "Listed in DefiLlama's bridge adapter(s) usdt0 under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7314,7 +7320,7 @@
    "source": "DefiLlama bridges-server src/adapters (usdt0/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "usdtzero",
    "note": "Listed in DefiLlama's bridge adapter(s) usdt0 under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -7329,6 +7335,22 @@
    "status": "current",
    "logo_key": "openocean",
    "note": "OP Mainnet Etherscan public name tag as written"
+  },
+  {
+   "address": "0x4200000000000000000000000000000000000006",
+   "network": "opt-mainnet",
+   "owner": "Optimism",
+   "kind": "issuer",
+   "name": "WETH9 predeploy",
+   "basis": "owner-published",
+   "source": "Optimism specs, predeploys: WETH9",
+   "read_at": "2026-11-27 (carried from RC Watch queries/watch.js WRAPPED_NATIVES at commit 564790e; NOT re-read)",
+   "status": "current",
+   "logo_key": "optimism",
+   "note": "",
+   "symbol": "WETH",
+   "token_role": "wrapped-native",
+   "official": true
   }
  ]
 }

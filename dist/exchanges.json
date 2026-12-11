@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-exchanges/1",
- "version": "registry 2026-12-09",
- "updated": "2026-12-09",
+ "version": "registry 2026-12-11",
+ "updated": "2026-12-11",
  "built_from": "rc-watch-registry networks/ (tools/build.py)",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "entries": [

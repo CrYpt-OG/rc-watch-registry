@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "avax-mainnet",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -15,7 +15,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": ""
   },
   {
@@ -28,7 +28,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": ""
   },
   {
@@ -41,7 +41,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": ""
   },
   {
@@ -54,7 +54,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": ""
   },
   {
@@ -132,7 +132,7 @@
    "source": "https://docs.pangolin.exchange/developers/contracts-and-integration-reference/avalanche-v2",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pangolin",
    "note": ""
   },
   {
@@ -145,7 +145,7 @@
    "source": "https://docs.pangolin.exchange/developers/contracts-and-integration-reference/avalanche-v3",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pangolin",
    "note": ""
   },
   {
@@ -158,7 +158,7 @@
    "source": "https://docs.sushi.com/contracts/cpamm",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "sushiswap",
    "note": ""
   },
   {
@@ -171,7 +171,7 @@
    "source": "https://docs.phar.gg/pages/contract-addresses",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pharaoh",
    "note": ""
   },
   {
@@ -184,7 +184,7 @@
    "source": "https://docs.phar.gg/pages/contract-addresses",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pharaoh",
    "note": ""
   },
   {
@@ -197,7 +197,7 @@
    "source": "https://docs.phar.gg/pages/contract-addresses",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pharaoh",
    "note": ""
   },
   {
@@ -210,7 +210,7 @@
    "source": "https://docs.phar.gg/pages/contract-addresses",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pharaoh",
    "note": ""
   },
   {
@@ -223,7 +223,7 @@
    "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "kyberswap",
    "note": ""
   },
   {
@@ -236,7 +236,7 @@
    "source": "https://docs.kyberswap.com/developer-guide/aggregator-api/contracts (read 2026-11-28T00:2xZ: \"AggregationExecutorProxy\" on all 20 chains)",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "kyberswap",
    "note": "CG 28 Nov 00:17Z; checked 27 Nov 22:59Z: Snowtrace tag \"KyberSwap: Aggregation Executor Proxy\", source not verified on Snowtrace (reading 2300_)"
   },
   {
@@ -249,7 +249,7 @@
    "source": "https://docs.velora.xyz/docs/resources/chains-and-contracts",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "velora",
    "note": ""
   },
   {
@@ -262,7 +262,7 @@
    "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "oneinch",
    "note": "source is 1inch's own SDK code, not a docs table"
   },
   {
@@ -275,7 +275,7 @@
    "source": "https://pkg.go.dev/github.com/1inch/1inch-sdk-go (1inch's own Go SDK constants; v6 \"identical for all chains except zkSync\")",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "oneinch",
    "note": "source is 1inch's own SDK code, not a docs table"
   },
   {
@@ -288,7 +288,7 @@
    "source": "Snowtrace name tag \"MetaMask: Swap Router\" (+ tag Router), https://snowtrace.io/address/0x1a1ec25DC08e98e5E93F1104B5e5cdD298707d31, 2026-11-14T23:43Z, screenshot session_inputs/2026-11-14/2343_input_screenshot_snowtrace_1a1ec2-metamask-swap-router-label.jpg",
    "read_at": "2026-12-08 (carried from RC Watch lib/known-routers.json r5; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "metamask",
    "note": "DECISIONS 0010Z"
   },
   {
@@ -301,7 +301,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": "",
    "dex": "Uniswap",
    "version": "V4",
@@ -318,7 +318,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": "",
    "dex": "Uniswap",
    "version": "V3",
@@ -335,7 +335,7 @@
    "source": "https://developers.uniswap.org/deployments.json (generatedAt 2026-11-04T20:10:11Z, Uniswap/contracts 036160f)",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "uniswap",
    "note": "",
    "dex": "Uniswap",
    "version": "V2",
@@ -420,7 +420,7 @@
    "source": "https://docs.pangolin.exchange/developers/contracts-and-integration-reference/avalanche-v3",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pangolin",
    "note": "",
    "dex": "Pangolin",
    "version": "V3",
@@ -437,7 +437,7 @@
    "source": "https://docs.pangolin.exchange/developers/contracts-and-integration-reference/avalanche-v2",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pangolin",
    "note": "",
    "dex": "Pangolin",
    "version": "V2",
@@ -454,7 +454,7 @@
    "source": "https://docs.sushi.com/contracts/cpamm",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "sushiswap",
    "note": "",
    "dex": "SushiSwap",
    "version": "V2",
@@ -471,7 +471,7 @@
    "source": "https://docs.sushi.com/contracts/clamm",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "sushiswap",
    "note": "",
    "dex": "SushiSwap",
    "version": "V3",
@@ -488,7 +488,7 @@
    "source": "https://docs.phar.gg/pages/contract-addresses",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pharaoh",
    "note": "",
    "dex": "Pharaoh",
    "version": "Legacy pairs",
@@ -505,7 +505,7 @@
    "source": "https://docs.phar.gg/pages/contract-addresses",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pharaoh",
    "note": "",
    "dex": "Pharaoh",
    "version": "CL (RamsesV3)",
@@ -522,7 +522,7 @@
    "source": "https://docs.phar.gg/pages/contract-addresses",
    "read_at": "2026-11-15 (carried from RC Watch lib/dex-factories.json r2; NOT re-read)",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pharaoh",
    "note": "",
    "dex": "Pharaoh",
    "version": "DLMM",
@@ -1371,7 +1371,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {
@@ -1384,7 +1384,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {
@@ -1397,7 +1397,7 @@
    "source": "0x Settler repo 0xProject/0x-settler chain_config.json (https://raw.githubusercontent.com/0xProject/0x-settler/master/chain_config.json, deployment block), read in Claude's Chrome tab 2026-12-09T18:2xZ; transcription checked by sha256 against the page",
    "read_at": "2026-12-09T18:2xZ",
    "status": "current",
-   "logo_key": "0x",
+   "logo_key": "zerox",
    "note": "0x Swap API v2. The Settler contract changes with each deployment and is not listed; the 0x Deployer/registry (0x00000000000004533Fe15556B1E086BB1A72cEae) names the current one"
   },
   {
@@ -3724,7 +3724,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -3737,7 +3737,7 @@
    "source": "DefiLlama bridges-server src/adapters (axelar/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "Listed in DefiLlama's bridge adapter(s) axelar under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3750,7 +3750,7 @@
    "source": "DefiLlama bridges-server src/adapters (axelar/index.ts, axelar-satellite/constant.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "Listed in DefiLlama's bridge adapter(s) axelar, axelar-satellite under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3763,34 +3763,40 @@
    "source": "DefiLlama bridges-server src/adapters (axelar-satellite/constant.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "axelar",
    "note": "Listed in DefiLlama's bridge adapter(s) axelar-satellite under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
    "address": "0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E",
    "network": "avax-mainnet",
-   "owner": "Cashmere",
-   "kind": "bridge",
-   "name": "Cashmere (DefiLlama lead)",
-   "basis": "aggregator-lead",
-   "source": "DefiLlama bridges-server src/adapters (cashmere/types.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
-   "read_at": "2026-12-09T22:1xZ",
+   "owner": "Circle",
+   "kind": "issuer",
+   "name": "USDC",
+   "basis": "owner-published",
+   "source": "developers.circle.com USDC contract addresses",
+   "read_at": "2026-11-25 (carried from RC Watch queries/watch.js TIER1_TOKENS at commit 564790e; NOT re-read)",
    "status": "current",
-   "logo_key": "",
-   "note": "Listed in DefiLlama's bridge adapter(s) cashmere under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
+   "logo_key": "circle",
+   "note": "replaces the lead \"Cashmere (DefiLlama lead)\" (DefiLlama bridges-server src/adapters (cashmere/types.ts)): the address is the token contract itself, so the issuer's own entry wins",
+   "symbol": "USDC",
+   "token_role": "stablecoin",
+   "official": true
   },
   {
    "address": "0x9702230A8Ea53601f5cD2dc00fDBc13d4dF4A8c7",
    "network": "avax-mainnet",
-   "owner": "Cashmere",
-   "kind": "bridge",
-   "name": "Cashmere (DefiLlama lead)",
-   "basis": "aggregator-lead",
-   "source": "DefiLlama bridges-server src/adapters (cashmere/types.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
-   "read_at": "2026-12-09T22:1xZ",
+   "owner": "Tether",
+   "kind": "issuer",
+   "name": "USD₮ (USDT)",
+   "basis": "owner-published",
+   "source": "tether.to supported protocols",
+   "read_at": "2026-11-25 (carried from RC Watch queries/watch.js TIER1_TOKENS at commit 564790e; NOT re-read)",
    "status": "current",
-   "logo_key": "",
-   "note": "Listed in DefiLlama's bridge adapter(s) cashmere under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
+   "logo_key": "tether",
+   "note": "replaces the lead \"Cashmere (DefiLlama lead)\" (DefiLlama bridges-server src/adapters (cashmere/types.ts)): the address is the token contract itself, so the issuer's own entry wins",
+   "symbol": "USDT",
+   "token_role": "stablecoin",
+   "official": true
   },
   {
    "address": "0xef3c714c9425a8F3697A9C969Dc1af30ba82e5d4",
@@ -3802,7 +3808,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -3815,7 +3821,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Celer Network), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "SnowScan label(s): Celer Network"
   },
   {
@@ -3828,7 +3834,7 @@
    "source": "DefiLlama bridges-server src/adapters (celer/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "Listed in DefiLlama's bridge adapter(s) celer under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3841,7 +3847,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -3854,7 +3860,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Celer Network), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "SnowScan label(s): Bridge, Celer Network"
   },
   {
@@ -3867,7 +3873,7 @@
    "source": "DefiLlama bridges-server src/adapters (chainport/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "chainport",
    "note": "Listed in DefiLlama's bridge adapter(s) chainport under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3880,7 +3886,7 @@
    "source": "DefiLlama bridges-server src/adapters (chainport/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "chainport",
    "note": "Listed in DefiLlama's bridge adapter(s) chainport under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3893,7 +3899,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -3906,7 +3912,7 @@
    "source": "DefiLlama bridges-server src/adapters (everclear/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "Listed in DefiLlama's bridge adapter(s) everclear under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3919,7 +3925,7 @@
    "source": "DefiLlama bridges-server src/adapters (everclear/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "Listed in DefiLlama's bridge adapter(s) everclear under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3932,7 +3938,7 @@
    "source": "DefiLlama bridges-server src/adapters (everclear/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "Listed in DefiLlama's bridge adapter(s) everclear under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3945,7 +3951,7 @@
    "source": "DefiLlama bridges-server src/adapters (everclear/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "Listed in DefiLlama's bridge adapter(s) everclear under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3958,7 +3964,7 @@
    "source": "DefiLlama bridges-server src/adapters (everclear/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "Listed in DefiLlama's bridge adapter(s) everclear under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3971,7 +3977,7 @@
    "source": "DefiLlama bridges-server src/adapters (firefly/processTransaction.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "firefly",
    "note": "Listed in DefiLlama's bridge adapter(s) firefly under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3984,7 +3990,7 @@
    "source": "DefiLlama bridges-server src/adapters (firefly/processTransaction.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "firefly",
    "note": "Listed in DefiLlama's bridge adapter(s) firefly under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -3997,7 +4003,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4010,7 +4016,7 @@
    "source": "DefiLlama bridges-server src/adapters (interport-finance/constants.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "Listed in DefiLlama's bridge adapter(s) interport-finance under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4023,7 +4029,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4036,7 +4042,7 @@
    "source": "DefiLlama bridges-server src/adapters (interport-finance/constants.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "Listed in DefiLlama's bridge adapter(s) interport-finance under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4049,7 +4055,7 @@
    "source": "DefiLlama bridges-server src/adapters (interport-finance/constants.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "Listed in DefiLlama's bridge adapter(s) interport-finance under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4062,7 +4068,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4075,7 +4081,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "interport",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4088,7 +4094,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4101,7 +4107,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4114,7 +4120,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4127,7 +4133,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4140,7 +4146,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4153,7 +4159,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4166,7 +4172,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4179,7 +4185,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4192,7 +4198,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4205,7 +4211,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4218,7 +4224,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4231,7 +4237,7 @@
    "source": "DefiLlama bridges-server src/adapters (meter/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "meter",
    "note": "Listed in DefiLlama's bridge adapter(s) meter under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4257,7 +4263,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Bridge, Multichain"
   },
   {
@@ -4270,7 +4276,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Bridge, Multichain"
   },
   {
@@ -4283,7 +4289,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Bridge, Multichain"
   },
   {
@@ -4296,7 +4302,7 @@
    "source": "DefiLlama bridges-server src/adapters (multichain/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "Listed in DefiLlama's bridge adapter(s) multichain under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4309,7 +4315,7 @@
    "source": "DefiLlama bridges-server src/adapters (multichain/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "Listed in DefiLlama's bridge adapter(s) multichain under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4322,7 +4328,7 @@
    "source": "DefiLlama bridges-server src/adapters (multichain/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "Listed in DefiLlama's bridge adapter(s) multichain under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4335,7 +4341,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Bridge, Multichain"
   },
   {
@@ -4348,7 +4354,7 @@
    "source": "DefiLlama bridges-server src/adapters (orbitbridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbitbridge",
    "note": "Listed in DefiLlama's bridge adapter(s) orbitbridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4361,7 +4367,7 @@
    "source": "DefiLlama bridges-server src/adapters (orbitbridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbitbridge",
    "note": "Listed in DefiLlama's bridge adapter(s) orbitbridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4374,7 +4380,7 @@
    "source": "DefiLlama bridges-server src/adapters (orbitbridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbitbridge",
    "note": "Listed in DefiLlama's bridge adapter(s) orbitbridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4387,7 +4393,7 @@
    "source": "DefiLlama bridges-server src/adapters (orbitbridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbitbridge",
    "note": "Listed in DefiLlama's bridge adapter(s) orbitbridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4400,7 +4406,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4413,7 +4419,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4426,7 +4432,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4439,7 +4445,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4452,7 +4458,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4465,7 +4471,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4478,7 +4484,7 @@
    "source": "DefiLlama bridges-server src/adapters (owlto/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "owlto",
    "note": "Listed in DefiLlama's bridge adapter(s) owlto under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4491,7 +4497,7 @@
    "source": "DefiLlama bridges-server src/adapters (pheasant-network/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "pheasant",
    "note": "Listed in DefiLlama's bridge adapter(s) pheasant-network under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4504,7 +4510,7 @@
    "source": "DefiLlama bridges-server src/adapters (polynetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polynetwork",
    "note": "Listed in DefiLlama's bridge adapter(s) polynetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4517,7 +4523,7 @@
    "source": "DefiLlama bridges-server src/adapters (polynetwork/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polynetwork",
    "note": "Listed in DefiLlama's bridge adapter(s) polynetwork under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4530,7 +4536,7 @@
    "source": "DefiLlama bridges-server src/adapters (retrobridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "retrobridge",
    "note": "Listed in DefiLlama's bridge adapter(s) retrobridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4543,7 +4549,7 @@
    "source": "DefiLlama bridges-server src/adapters (retrobridge/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "retrobridge",
    "note": "Listed in DefiLlama's bridge adapter(s) retrobridge under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4556,7 +4562,7 @@
    "source": "DefiLlama bridges-server src/adapters (rhinofi/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "rhinofi",
    "note": "Listed in DefiLlama's bridge adapter(s) rhinofi under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4569,7 +4575,7 @@
    "source": "DefiLlama bridges-server src/adapters (rhinofi/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "rhinofi",
    "note": "Listed in DefiLlama's bridge adapter(s) rhinofi under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4582,7 +4588,7 @@
    "source": "DefiLlama bridges-server src/adapters (router/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "router",
    "note": "Listed in DefiLlama's bridge adapter(s) router under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4595,7 +4601,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -4608,7 +4614,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Bridge, Stargate"
   },
   {
@@ -4621,7 +4627,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -4634,7 +4640,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -4647,7 +4653,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -4660,7 +4666,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -4673,7 +4679,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -4686,7 +4692,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -4699,7 +4705,7 @@
    "source": "DefiLlama bridges-server src/adapters (stargate/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "Listed in DefiLlama's bridge adapter(s) stargate under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4712,7 +4718,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4725,7 +4731,7 @@
    "source": "DefiLlama bridges-server src/adapters (synapse/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "Listed in DefiLlama's bridge adapter(s) synapse under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4738,7 +4744,7 @@
    "source": "DefiLlama bridges-server src/adapters (universalx/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "universalx",
    "note": "Listed in DefiLlama's bridge adapter(s) universalx under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4751,7 +4757,7 @@
    "source": "DefiLlama bridges-server src/adapters (universalx/index.ts) at commit 4807d157a036 (github.com/DefiLlama/bridges-server), read 9 Dec 2026",
    "read_at": "2026-12-09T22:1xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "universalx",
    "note": "Listed in DefiLlama's bridge adapter(s) universalx under this network. Its role there (bridge contract, pool, relayer) is NOT established. An aggregator lead"
   },
   {
@@ -4764,7 +4770,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Allbridge, Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "SnowScan label(s): Allbridge, Bridge"
   },
   {
@@ -4777,7 +4783,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Allbridge, Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "SnowScan label(s): Allbridge, Bridge"
   },
   {
@@ -4790,7 +4796,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Allbridge, Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "SnowScan label(s): Allbridge, Bridge"
   },
   {
@@ -4803,7 +4809,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Allbridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "SnowScan label(s): Allbridge"
   },
   {
@@ -4816,7 +4822,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "allbridge",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4842,7 +4848,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "angle",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4855,7 +4861,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "ankr",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4881,7 +4887,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "arbitrum",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4894,7 +4900,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "avalanche",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4907,7 +4913,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "avalanche",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4920,7 +4926,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "avalanche",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4933,7 +4939,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "balancer",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4946,7 +4952,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "biconomy",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4959,7 +4965,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "bitgetwallet",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4972,7 +4978,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "cashmere",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -4985,7 +4991,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Celer Network), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "celer",
    "note": "SnowScan label(s): Bridge, Celer Network"
   },
   {
@@ -5037,7 +5043,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "corebridge",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5050,7 +5056,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "curve",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5063,7 +5069,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "debridge",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5102,7 +5108,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5115,7 +5121,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5128,7 +5134,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "everclear",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5141,7 +5147,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "eywa",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5154,7 +5160,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "fantom",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5167,7 +5173,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "gaszip",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5193,7 +5199,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "gnosis",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5206,7 +5212,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "gnosis",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5219,7 +5225,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "heco",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5245,7 +5251,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "htx",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5271,7 +5277,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5284,7 +5290,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "layerzero",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5297,7 +5303,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "lfj",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5310,7 +5316,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "mayan",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5323,7 +5329,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "mayan",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5336,7 +5342,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "metamask",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5349,7 +5355,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Bridge, Multichain"
   },
   {
@@ -5362,7 +5368,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5375,7 +5381,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge, Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Bridge, Multichain"
   },
   {
@@ -5401,7 +5407,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5414,7 +5420,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5427,7 +5433,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5440,7 +5446,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5453,7 +5459,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "orbiter",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5466,7 +5472,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "polygon",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5492,7 +5498,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "socket",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5518,7 +5524,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "symbiosis",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5531,7 +5537,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5544,7 +5550,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "synapse",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5557,7 +5563,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5570,7 +5576,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "xyfinance",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5583,7 +5589,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Bridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "yeifinance",
    "note": "SnowScan label(s): Bridge"
   },
   {
@@ -5999,7 +6005,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: deBridge), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "debridge",
    "note": "SnowScan label(s): deBridge"
   },
   {
@@ -6012,7 +6018,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Multichain"
   },
   {
@@ -6038,7 +6044,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Multichain"
   },
   {
@@ -6051,7 +6057,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Multichain"
   },
   {
@@ -6064,7 +6070,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Multichain), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "multichain",
    "note": "SnowScan label(s): Multichain"
   },
   {
@@ -6090,7 +6096,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Staking), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "magnetdao",
    "note": "SnowScan label(s): Staking"
   },
   {
@@ -6103,7 +6109,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Staking), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stakedao",
    "note": "SnowScan label(s): Staking"
   },
   {
@@ -6116,7 +6122,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6129,7 +6135,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6142,7 +6148,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6155,7 +6161,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6168,7 +6174,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6181,7 +6187,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6194,7 +6200,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6207,7 +6213,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6220,7 +6226,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6233,7 +6239,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Stargate), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "stargate",
    "note": "SnowScan label(s): Stargate"
   },
   {
@@ -6246,7 +6252,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "tornadocash",
    "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
    "service": "mixer"
   },
@@ -6260,7 +6266,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "tornadocash",
    "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
    "service": "mixer"
   },
@@ -6274,7 +6280,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Tornado.Cash), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "tornadocash",
    "note": "SnowScan label(s): Tornado.Cash. SnowScan shows the label but no name tag",
    "service": "mixer"
   },
@@ -6301,7 +6307,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6314,7 +6320,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6327,7 +6333,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6340,7 +6346,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6353,7 +6359,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6366,7 +6372,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6379,7 +6385,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6392,7 +6398,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6405,7 +6411,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6418,7 +6424,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6431,7 +6437,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6444,7 +6450,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6457,7 +6463,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6470,7 +6476,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6483,7 +6489,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6496,7 +6502,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6509,7 +6515,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6522,7 +6528,7 @@
    "source": "SnowScan label pages snowscan.xyz/accounts/label/<label> (labels: Wormhole), read in Claude's Chrome tab and saved as snowscan-xyz_labels_infra_full_2026-12-09.json, sha256 c1b21f973943",
    "read_at": "2026-12-09T22:2xZ",
    "status": "current",
-   "logo_key": "",
+   "logo_key": "wormhole",
    "note": "SnowScan label(s): Wormhole"
   },
   {
@@ -6537,6 +6543,22 @@
    "status": "current",
    "logo_key": "openocean",
    "note": "SnowScan public name tag as written"
+  },
+  {
+   "address": "0xB31f66AA3C1e785363F0875A1B74E27b85FD66c7",
+   "network": "avax-mainnet",
+   "owner": "Ava Labs",
+   "kind": "issuer",
+   "name": "WAVAX",
+   "basis": "owner-published",
+   "source": "support.avax.network article 6479176 (15 Oct 2025), its C-Chain token link",
+   "read_at": "2026-11-27 (carried from RC Watch queries/watch.js WRAPPED_NATIVES at commit 564790e; NOT re-read)",
+   "status": "current",
+   "logo_key": "avalanche",
+   "note": "",
+   "symbol": "WAVAX",
+   "token_role": "wrapped-native",
+   "official": true
   }
  ]
 }
