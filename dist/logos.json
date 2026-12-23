@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-logos/1",
- "version": "registry 2026-12-11",
- "updated": "2026-12-11",
+ "version": "registry 2026-12-23",
+ "updated": "2026-12-23",
  "built_from": "rc-watch-registry logos/logos.json (tools/build.py)",
  "rule": "Each logo_key used in networks/ maps to one image. Owner-published first; where none is recorded, DefiLlama's icon is a lead (aggregator-lead). url is what RC Watch fetches (DefiLlama's icon server, 64 px); file is the same icon in DefiLlama's icons repository at a fixed commit, with its sha256, so the source can be checked. shipped: RC Watch's own copy, which it shows first.",
  "licence": "CC0-1.0 for this list. The images are their owners' marks, served by DefiLlama; they are not in this repository.",

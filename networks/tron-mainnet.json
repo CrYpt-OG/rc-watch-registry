@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "tron-mainnet",
- "updated": "2026-12-11",
+ "updated": "2026-12-23",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -4277,6 +4277,23 @@
    "note": "hex 0xa614f803b6fd780986a42c78ec9c7f77e6ded13c",
    "symbol": "USDT",
    "token_role": "stablecoin",
+   "official": true
+  },
+  {
+   "address": "TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR",
+   "network": "tron-mainnet",
+   "owner": "TRON",
+   "kind": "issuer",
+   "name": "Wrapped TRX Token (WTRX)",
+   "basis": "explorer-tag",
+   "source": "JustLend developer docs https://docs.justlend.org/developers/justlend_v2 (Deployed contracts, Mainnet: WTRX, wrapped TRX); TRONSCAN contract page tronscan.org/#/contract/TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR, tags \"TRON\" and \"Wrapped TRX Token\", read in Claude's Chrome tab",
+   "read_at": "2026-12-22T21:16Z (JustLend); 2026-12-23T12:57Z (TRONSCAN)",
+   "status": "current",
+   "logo_key": "tron",
+   "note": "TRX wrapped as a TRC-20 token. JustLend's page lists the address; no page of TRON's own was found that does.",
+   "hex": "0x891cdb91d149f23b1a45d9c5ca78a88d0cb44c18",
+   "symbol": "WTRX",
+   "token_role": "wrapped-native",
    "official": true
   }
  ]

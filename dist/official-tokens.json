@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-official-tokens/1",
- "version": "registry 2026-12-11",
- "updated": "2026-12-11",
+ "version": "registry 2026-12-23",
+ "updated": "2026-12-23",
  "built_from": "rc-watch-registry networks/ (tools/build.py)",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "entries": [
@@ -270,6 +270,20 @@
    "read_at": "2026-12-09T15:39Z",
    "logo_key": "robinhood",
    "note": "Wrapped ETH on Robinhood Chain, as the owner's page lists it."
+  },
+  {
+   "network": "tron-mainnet",
+   "owner": "TRON",
+   "name": "Wrapped TRX Token (WTRX)",
+   "symbol": "WTRX",
+   "address": "TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR",
+   "token_role": "wrapped-native",
+   "official": true,
+   "basis": "explorer-tag",
+   "source": "JustLend developer docs https://docs.justlend.org/developers/justlend_v2 (Deployed contracts, Mainnet: WTRX, wrapped TRX); TRONSCAN contract page tronscan.org/#/contract/TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR, tags \"TRON\" and \"Wrapped TRX Token\", read in Claude's Chrome tab",
+   "read_at": "2026-12-22T21:16Z (JustLend); 2026-12-23T12:57Z (TRONSCAN)",
+   "logo_key": "tron",
+   "note": "TRX wrapped as a TRC-20 token. JustLend's page lists the address; no page of TRON's own was found that does."
   },
   {
    "network": "tron-mainnet",
