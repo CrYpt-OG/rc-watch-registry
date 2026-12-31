@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-known-routers/1",
- "version": "registry 2026-12-23",
- "updated": "2026-12-23",
+ "version": "registry 2026-12-30",
+ "updated": "2026-12-30",
  "built_from": "rc-watch-registry networks/ (tools/build.py)",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "entries": [
@@ -4695,6 +4695,20 @@
   },
   {
    "network": "arb-mainnet",
+   "owner": "Arbitrum bridge",
+   "name": "Bridged USDC (USDC.e) (CoinGecko lead)",
+   "address": "0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8",
+   "source": "CoinGecko coins/list with platforms, id \"usd-coin-ethereum-bridged\" (\"Arbitrum Bridged USDC (Arbitrum)\"): this contract on this network",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "basis": "aggregator-lead",
+   "kind": "issuer",
+   "logo_key": "arbitrum",
+   "symbol": "USDC.e",
+   "token_role": "stablecoin",
+   "official": false
+  },
+  {
+   "network": "arb-mainnet",
    "owner": "Null",
    "name": "Null: 0xfff...Dead",
    "address": "0xffFFfFFffFFffFfFffFFfFfFfFFFFfFfFFFFDead",
@@ -7120,6 +7134,20 @@
   },
   {
    "network": "avax-mainnet",
+   "owner": "Avalanche Bridge",
+   "name": "Bridged USDC (USDC.e) (CoinGecko lead)",
+   "address": "0xA7D7079b0FEaD91F3e65f86E8915Cb59c1a4C664",
+   "source": "CoinGecko coins/list with platforms, id \"usd-coin-avalanche-bridged-usdc-e\" (\"Avalanche Bridged USDC (Avalanche)\"): this contract on this network",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "basis": "aggregator-lead",
+   "kind": "issuer",
+   "logo_key": "avalanche",
+   "symbol": "USDC.e",
+   "token_role": "stablecoin",
+   "official": false
+  },
+  {
+   "network": "avax-mainnet",
    "owner": "HECO Chain",
    "name": "HECO Chain: Bridge",
    "address": "0xA929022c9107643515F5c777cE9a910F0D1e490C",
@@ -7498,6 +7526,20 @@
    "basis": "aggregator-lead",
    "kind": "bridge",
    "logo_key": "owlto"
+  },
+  {
+   "network": "avax-mainnet",
+   "owner": "Avalanche Bridge",
+   "name": "Bridged USDT (USDT.e) (CoinGecko lead)",
+   "address": "0xc7198437980c041c805A1EDcbA50c1Ce5db95118",
+   "source": "CoinGecko coins/list with platforms, id \"tether-avalanche-bridged-usdt-e\" (\"Avalanche Bridged USDT (Avalanche)\"): this contract on this network",
+   "note": "Bridged from Ethereum, not issued by Tether on this network",
+   "basis": "aggregator-lead",
+   "kind": "issuer",
+   "logo_key": "avalanche",
+   "symbol": "USDT.e",
+   "token_role": "stablecoin",
+   "official": false
   },
   {
    "network": "avax-mainnet",
@@ -11940,6 +11982,20 @@
   },
   {
    "network": "base-mainnet",
+   "owner": "Base bridge",
+   "name": "Bridged USDC (USDbC) (CoinGecko lead)",
+   "address": "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA",
+   "source": "CoinGecko coins/list with platforms, id \"bridged-usd-coin-base\" (\"Bridged USDC (Base)\"): this contract on this network",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "basis": "aggregator-lead",
+   "kind": "issuer",
+   "logo_key": "base",
+   "symbol": "USDbC",
+   "token_role": "stablecoin",
+   "official": false
+  },
+  {
+   "network": "base-mainnet",
    "owner": "PancakeSwap",
    "name": "Infinity UniversalRouter",
    "address": "0xd9C500DfF816a1Da21A48A732d3498Bf09dc9AEB",
@@ -16285,6 +16341,20 @@
    "basis": "owner-published",
    "kind": "router",
    "logo_key": "lfj"
+  },
+  {
+   "network": "bnb-mainnet",
+   "owner": "Binance",
+   "name": "Binance-Peg USDC (CoinGecko lead)",
+   "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+   "source": "CoinGecko coins/list with platforms, id \"binance-bridged-usdc-bnb-smart-chain\" (\"Binance Bridged USDC (BNB Smart Chain)\"): this contract on this network",
+   "note": "Binance-pegged, not issued by Circle",
+   "basis": "aggregator-lead",
+   "kind": "issuer",
+   "logo_key": "binance",
+   "symbol": "USDC",
+   "token_role": "stablecoin",
+   "official": false
   },
   {
    "network": "bnb-mainnet",
@@ -40524,6 +40594,20 @@
   },
   {
    "network": "opt-mainnet",
+   "owner": "Optimism bridge",
+   "name": "Bridged USDC (USDC.e) (CoinGecko lead)",
+   "address": "0x7F5c764cBc14f9669B88837ca1490cCa17c31607",
+   "source": "CoinGecko coins/list with platforms, id \"bridged-usd-coin-optimism\" (\"Standard Bridged USDC.e (Optimism)\"): this contract on this network",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "basis": "aggregator-lead",
+   "kind": "issuer",
+   "logo_key": "optimism",
+   "symbol": "USDC.e",
+   "token_role": "stablecoin",
+   "official": false
+  },
+  {
+   "network": "opt-mainnet",
    "owner": "Axelar",
    "name": "Axelar (no name tag)",
    "address": "0x7F8D1146b65e40cb8349690eab749C9Fd3d975e7",
@@ -43668,6 +43752,20 @@
    "basis": "explorer-tag",
    "kind": "bridge",
    "logo_key": "wormhole"
+  },
+  {
+   "network": "polygon-mainnet",
+   "owner": "Polygon PoS bridge",
+   "name": "Bridged USDC (USDC.e) (CoinGecko lead)",
+   "address": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+   "source": "CoinGecko coins/list with platforms, id \"bridged-usdc-polygon-pos-bridge\" (\"Polygon Bridged USDC (Polygon PoS)\"): this contract on this network",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "basis": "aggregator-lead",
+   "kind": "issuer",
+   "logo_key": "polygon",
+   "symbol": "USDC.e",
+   "token_role": "stablecoin",
+   "official": false
   },
   {
    "network": "polygon-mainnet",

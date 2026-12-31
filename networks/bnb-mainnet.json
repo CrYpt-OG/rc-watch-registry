@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "bnb-mainnet",
- "updated": "2026-12-11",
+ "updated": "2026-12-30",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -10744,6 +10744,22 @@
    "symbol": "WBNB",
    "token_role": "wrapped-native",
    "official": true
+  },
+  {
+   "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+   "network": "bnb-mainnet",
+   "owner": "Binance",
+   "kind": "issuer",
+   "name": "Binance-Peg USDC (CoinGecko lead)",
+   "basis": "aggregator-lead",
+   "source": "CoinGecko coins/list with platforms, id \"binance-bridged-usdc-bnb-smart-chain\" (\"Binance Bridged USDC (BNB Smart Chain)\"): this contract on this network",
+   "read_at": "2026-12-30",
+   "status": "current",
+   "logo_key": "binance",
+   "note": "Binance-pegged, not issued by Circle",
+   "symbol": "USDC",
+   "token_role": "stablecoin",
+   "official": false
   }
  ]
 }

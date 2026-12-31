@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "arb-mainnet",
- "updated": "2026-12-11",
+ "updated": "2026-12-30",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -8286,6 +8286,22 @@
    "symbol": "WETH",
    "token_role": "wrapped-native",
    "official": true
+  },
+  {
+   "address": "0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8",
+   "network": "arb-mainnet",
+   "owner": "Arbitrum bridge",
+   "kind": "issuer",
+   "name": "Bridged USDC (USDC.e) (CoinGecko lead)",
+   "basis": "aggregator-lead",
+   "source": "CoinGecko coins/list with platforms, id \"usd-coin-ethereum-bridged\" (\"Arbitrum Bridged USDC (Arbitrum)\"): this contract on this network",
+   "read_at": "2026-12-30",
+   "status": "current",
+   "logo_key": "arbitrum",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "symbol": "USDC.e",
+   "token_role": "stablecoin",
+   "official": false
   }
  ]
 }

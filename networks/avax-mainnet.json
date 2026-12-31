@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "avax-mainnet",
- "updated": "2026-12-11",
+ "updated": "2026-12-30",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -6559,6 +6559,38 @@
    "symbol": "WAVAX",
    "token_role": "wrapped-native",
    "official": true
+  },
+  {
+   "address": "0xA7D7079b0FEaD91F3e65f86E8915Cb59c1a4C664",
+   "network": "avax-mainnet",
+   "owner": "Avalanche Bridge",
+   "kind": "issuer",
+   "name": "Bridged USDC (USDC.e) (CoinGecko lead)",
+   "basis": "aggregator-lead",
+   "source": "CoinGecko coins/list with platforms, id \"usd-coin-avalanche-bridged-usdc-e\" (\"Avalanche Bridged USDC (Avalanche)\"): this contract on this network",
+   "read_at": "2026-12-30",
+   "status": "current",
+   "logo_key": "avalanche",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "symbol": "USDC.e",
+   "token_role": "stablecoin",
+   "official": false
+  },
+  {
+   "address": "0xc7198437980c041c805A1EDcbA50c1Ce5db95118",
+   "network": "avax-mainnet",
+   "owner": "Avalanche Bridge",
+   "kind": "issuer",
+   "name": "Bridged USDT (USDT.e) (CoinGecko lead)",
+   "basis": "aggregator-lead",
+   "source": "CoinGecko coins/list with platforms, id \"tether-avalanche-bridged-usdt-e\" (\"Avalanche Bridged USDT (Avalanche)\"): this contract on this network",
+   "read_at": "2026-12-30",
+   "status": "current",
+   "logo_key": "avalanche",
+   "note": "Bridged from Ethereum, not issued by Tether on this network",
+   "symbol": "USDT.e",
+   "token_role": "stablecoin",
+   "official": false
   }
  ]
 }

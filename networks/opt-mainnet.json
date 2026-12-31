@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "opt-mainnet",
- "updated": "2026-12-11",
+ "updated": "2026-12-30",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -7351,6 +7351,22 @@
    "symbol": "WETH",
    "token_role": "wrapped-native",
    "official": true
+  },
+  {
+   "address": "0x7F5c764cBc14f9669B88837ca1490cCa17c31607",
+   "network": "opt-mainnet",
+   "owner": "Optimism bridge",
+   "kind": "issuer",
+   "name": "Bridged USDC (USDC.e) (CoinGecko lead)",
+   "basis": "aggregator-lead",
+   "source": "CoinGecko coins/list with platforms, id \"bridged-usd-coin-optimism\" (\"Standard Bridged USDC.e (Optimism)\"): this contract on this network",
+   "read_at": "2026-12-30",
+   "status": "current",
+   "logo_key": "optimism",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "symbol": "USDC.e",
+   "token_role": "stablecoin",
+   "official": false
   }
  ]
 }

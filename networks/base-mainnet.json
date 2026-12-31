@@ -1,7 +1,7 @@
 {
  "schema": "rc-watch-registry/1",
  "network": "base-mainnet",
- "updated": "2026-12-11",
+ "updated": "2026-12-30",
  "rule": "Owner-published, or the chain's official explorer name tag. Where neither exists, an aggregator lead fills the gap, marked basis aggregator-lead and named \"(<aggregator> lead)\"; an owner or explorer entry always wins.",
  "licence": "CC0-1.0",
  "entries": [
@@ -7247,6 +7247,22 @@
    "symbol": "WETH",
    "token_role": "wrapped-native",
    "official": true
+  },
+  {
+   "address": "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA",
+   "network": "base-mainnet",
+   "owner": "Base bridge",
+   "kind": "issuer",
+   "name": "Bridged USDC (USDbC) (CoinGecko lead)",
+   "basis": "aggregator-lead",
+   "source": "CoinGecko coins/list with platforms, id \"bridged-usd-coin-base\" (\"Bridged USDC (Base)\"): this contract on this network",
+   "read_at": "2026-12-30",
+   "status": "current",
+   "logo_key": "base",
+   "note": "Bridged from Ethereum, not issued by Circle on this network",
+   "symbol": "USDbC",
+   "token_role": "stablecoin",
+   "official": false
   }
  ]
 }
